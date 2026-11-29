@@ -1,7 +1,139 @@
 {
   "schemaVersion": 1,
-  "lastAssessmentAt": "2026-11-28T20:20:19Z",
+  "lastAssessmentAt": "2026-11-29T20:41:52Z",
   "drafts": [
+    {
+      "candidateId": "candidate-ae3bbb966d7f5be0",
+      "title": "CI&T Earns Multiple ISG Provider Lens® 2026 Distinctions for AI-First Engineering, Cloud Modernization and Automotive Transformation",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPczZNWWttMWJhZmFsUFQ5ckNjZ3pDVXJrQm1HSEdxLXZBQTAxTnQzbWd3Z2xDTmtfTzBFeWUwbVo1RG82ZV9ZNEU0MFB2SFItR0lxUXIwTFJpTENlU1EyMXlhemt1RW9RR3NtVjlCamJ2clpJSXJMVlVmZFZpblk5aDQ2TDZ2WFFpNWUxeGVuTk5KR2NITXRsNGFjY2tFNXlQNl94aXlQYy1od290OWhmX2ZoUUJqU1J6N2JUUWUtT0tocVNhcFJVRW5Ba2JNRjl6bUJ2aVRlY19sZHJBa2dSVlc4OW1DRjVqY1h4c0VqLW9WZHhveFN0ajZ6Mnd1ZERILXJ6dFdNOTJKRFhYSEhfTVp6VWE?oc=5",
+      "assessedAt": "2026-11-29T20:41:52Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-ae3bbb966d7f5be0",
+        "company": "",
+        "title": "CI&T Earns Multiple ISG Provider Lens® 2026 Distinctions for AI-First Engineering, Cloud Modernization and Automotive Transformation",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-11-23",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPczZNWWttMWJhZmFsUFQ5ckNjZ3pDVXJrQm1HSEdxLXZBQTAxTnQzbWd3Z2xDTmtfTzBFeWUwbVo1RG82ZV9ZNEU0MFB2SFItR0lxUXIwTFJpTENlU1EyMXlhemt1RW9RR3NtVjlCamJ2clpJSXJMVlVmZFZpblk5aDQ2TDZ2WFFpNWUxeGVuTk5KR2NITXRsNGFjY2tFNXlQNl94aXlQYy1od290OWhmX2ZoUUJqU1J6N2JUUWUtT0tocVNhcFJVRW5Ba2JNRjl6bUJ2aVRlY19sZHJBa2dSVlc4OW1DRjVqY1h4c0VqLW9WZHhveFN0ajZ6Mnd1ZERILXJ6dFdNOTJKRFhYSEhfTVp6VWE?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
+    {
+      "candidateId": "candidate-5ae65be4fda75a1c",
+      "title": "Penguin Solutions Expands ClusterWareAI Capabilities to Accelerate Deployment and Scaling of NVIDIA Vera Rubin Platform",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPMVdmakFESVgzVm9MMWNWelVNSl9pY2hUY2pTMUlMN3k1elRoTkxHS3gzZmF0blR0dDVuQWM1TmtJTzBkdElwWkdJSm82WFloY01sNU5VMEJFWEY1ZE5qVndPYjZHckwzbGhQRGxubFhYczFwdGtyenFZZndNdnlXdFVuMzFsdXZ4YXBPS1hvam4wWjE1VXl5alhaaWdiMUFnT2FFYnpDUlVmTDVVVkxockxPTHEyNFpDZllwUGw5TFZYeGdDeG1wLVFxaGktZ1VNLTc2VnFtUGdFNVBqdHhxV0xhUDl3WnJDa0tsNlVwZ0EyWUVaVW1RZXV5NzFmZzRMOU44WG9yZw?oc=5",
+      "assessedAt": "2026-11-29T20:41:52Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-5ae65be4fda75a1c",
+        "company": "",
+        "title": "Penguin Solutions Expands ClusterWareAI Capabilities to Accelerate Deployment and Scaling of NVIDIA Vera Rubin Platform",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-11-17",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPMVdmakFESVgzVm9MMWNWelVNSl9pY2hUY2pTMUlMN3k1elRoTkxHS3gzZmF0blR0dDVuQWM1TmtJTzBkdElwWkdJSm82WFloY01sNU5VMEJFWEY1ZE5qVndPYjZHckwzbGhQRGxubFhYczFwdGtyenFZZndNdnlXdFVuMzFsdXZ4YXBPS1hvam4wWjE1VXl5alhaaWdiMUFnT2FFYnpDUlVmTDVVVkxockxPTHEyNFpDZllwUGw5TFZYeGdDeG1wLVFxaGktZ1VNLTc2VnFtUGdFNVBqdHhxV0xhUDl3WnJDa0tsNlVwZ0EyWUVaVW1RZXV5NzFmZzRMOU44WG9yZw?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
     {
       "candidateId": "candidate-06541f44fd52f2e1",
       "title": "The Rise of AI Holding Companies",
