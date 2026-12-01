@@ -1,7 +1,139 @@
 {
   "schemaVersion": 1,
-  "lastAssessmentAt": "2026-11-29T20:41:52Z",
+  "lastAssessmentAt": "2026-12-01T02:37:41Z",
   "drafts": [
+    {
+      "candidateId": "candidate-f2ef5e1c5cfa0899",
+      "title": "Where to Get Help Deploying AI: 10 Firms Enterprises Can Hire Now",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONWJXVGg2Q1JYT2xWTGg2bzFqWVEwQnV0SmFaRjRyRzJXVkNhblhIOUNyV2EzdkZ0RlBERzh4UDV4UjB3Qkk1WUpYTGNNTlF0Q2xfRlpDR0dDUWVsM0c4cXZqV2NUdkJlcTByN1N2OWwxUk1FQi1iMWMwU0l1Z1diaXFSTEpXY0FrM2ZZenVvUTNLZU56YVh6c1NGQS0wR1U?oc=5",
+      "assessedAt": "2026-12-01T02:37:41Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-f2ef5e1c5cfa0899",
+        "company": "",
+        "title": "Where to Get Help Deploying AI: 10 Firms Enterprises Can Hire Now",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-11-30",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONWJXVGg2Q1JYT2xWTGg2bzFqWVEwQnV0SmFaRjRyRzJXVkNhblhIOUNyV2EzdkZ0RlBERzh4UDV4UjB3Qkk1WUpYTGNNTlF0Q2xfRlpDR0dDUWVsM0c4cXZqV2NUdkJlcTByN1N2OWwxUk1FQi1iMWMwU0l1Z1diaXFSTEpXY0FrM2ZZenVvUTNLZU56YVh6c1NGQS0wR1U?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
+    {
+      "candidateId": "candidate-d6ea38d91896c6ca",
+      "title": "T3 Defense Delivers Rapid-Deployment, Off-Grid Communications & Control Trailer to Israeli Defense Technology Company",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRGI2UnNzcTFhckwyVUdlUldDZThrTzJLdS1fdEdzYkNvZVJLUUpkSjVqcWpxNjZRdEg0ekpQRVBvYzVqcWNUdjhkYWJiWVlSVGZLd2ZMc2lrM2VPeXZNbDdweXF3TVp1QjRxd1Q0eVk1WjJUN0pUazZibGU4NWxkRkZnLWRUY1haQTdaRXdDSnFvQ1Q1SnlKaXVzMVhiN2dCbmEzZHJkbUFXaURHSjgtR3d5ZGk4VHpCcVpNejdyNXhJR1Rhc09JckJ5aUJWcTNIY2c1akhFbmpWN0dpY25iQ0FvdVI2YkEySTN1N1ZQRUZrMHRQVEE3ZkVBejVPcFJwOGRV?oc=5",
+      "assessedAt": "2026-12-01T02:37:41Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-d6ea38d91896c6ca",
+        "company": "",
+        "title": "T3 Defense Delivers Rapid-Deployment, Off-Grid Communications & Control Trailer to Israeli Defense Technology Company",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-11-30",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRGI2UnNzcTFhckwyVUdlUldDZThrTzJLdS1fdEdzYkNvZVJLUUpkSjVqcWpxNjZRdEg0ekpQRVBvYzVqcWNUdjhkYWJiWVlSVGZLd2ZMc2lrM2VPeXZNbDdweXF3TVp1QjRxd1Q0eVk1WjJUN0pUazZibGU4NWxkRkZnLWRUY1haQTdaRXdDSnFvQ1Q1SnlKaXVzMVhiN2dCbmEzZHJkbUFXaURHSjgtR3d5ZGk4VHpCcVpNejdyNXhJR1Rhc09JckJ5aUJWcTNIY2c1akhFbmpWN0dpY25iQ0FvdVI2YkEySTN1N1ZQRUZrMHRQVEE3ZkVBejVPcFJwOGRV?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
     {
       "candidateId": "candidate-ae3bbb966d7f5be0",
       "title": "CI&T Earns Multiple ISG Provider Lens® 2026 Distinctions for AI-First Engineering, Cloud Modernization and Automotive Transformation",
