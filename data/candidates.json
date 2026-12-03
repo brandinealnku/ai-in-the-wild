@@ -1,7 +1,1255 @@
 {
   "schemaVersion": 1,
-  "lastDiscoveryAt": "2026-12-02T10:59:55Z",
+  "lastDiscoveryAt": "2026-12-03T15:08:29Z",
   "candidates": [
+    {
+      "id": "candidate-e2f74e88d98566e2",
+      "title": "Working with AI",
+      "publisher": "Anthropic",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QQWdUV21Fa2dHR25yU2RLd3Exd0ZQc3RERzMyZFBtWWhxS0NQZjlWR21rWXZqa3FYbmRlZEhPRGhXb19XR3UtTWd3YTdDR3JwM05VTzZoaW82UDdGQWNF?oc=5",
+      "publishedAt": "2026-11-23T08:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "enterprise-deployments"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-a41a9859207a204e",
+      "title": "AI is becoming a corporate fixture, but where are the returns?",
+      "publisher": "Flexera",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2dWdkpXMXNjVndjX2YtT2RvUDVtUm05UWh4QkZxYng3amh0bk9Rd1EzVUR1VEsweWNybDFsbjNScHdDOXM1a0NyTkhBQ2RwbmtZTUtHZWd1eG9mbTRwSDZMOWtDSjM1bXpIVjFoRTlYSDI1U2JzVjByOEVtSTFrR2NsZw?oc=5",
+      "publishedAt": "2026-11-04T08:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "enterprise-deployments"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-6390edd0bcc5cbfc",
+      "title": "The AI Race Is No Longer About Better Models. Here's Where the Real Value Is Being Created.",
+      "publisher": "Entrepreneur",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZ1MwZm1HRTJ3OTJMZWx2UU9iRGJMMFJ2a2ZMWFUwcTNHMzFiUjY2OEZxOEpXalFPb0VsNTlRcU9oZDI3U0dhWU5FMXYyam90WEROempfTEVNMU1jYVlVdkdxcmtVWk04b1U1ZlE0MTB1NGRRNW5IUUp2WjNwTjZ5Umhzd0VuUU0xVjZRUTFCdW9RMnFwTW1NdEE0WkNRRjRQNzNSOUxuREtiX0pNMGVwSk04TWFtOV8tQ092NTBCV1hvNEd0MTh3T3FnTjZ3QnA0SWc?oc=5",
+      "publishedAt": "2026-11-04T08:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "enterprise-deployments"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-cf16834477e52795",
+      "title": "Physical AI is breaking out of the box",
+      "publisher": "McKinsey & Company",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNazhDQlQtVGRadVpPVHg3ZlgxVTBIeU9LREQzMkZWQUNxdXh0MTdkbEtiYWlFZzJiVzdTYmRYejVfN1hKZG1TZlJqdkxIMU5HNnNBUTdwNW53NjMtUVEwTHRFeXhXdjB6dC1ISHFrR19ROXpzNGxaRnJCUGh4cWJuZ1gtUFR6QUdLQ182dndvLXk3ZnhHaHI3blMtd29FT3hT?oc=5",
+      "publishedAt": "2026-11-20T08:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "enterprise-deployments"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-16b9096c546f01e8",
+      "title": "Lyzr Introduces a New Brand Identity as It Advances Its Vision for Enterprise AI",
+      "publisher": "The Detroit News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUW5qRkdjT1pYVl9LVGRhVE0yT1JtbEpULUdnQl9Bd0RxbVFkQi0yaXl1T0w0SlFIUlpnODNWZDZKMEZfZDAyM0FKTzdnckpzV0FuZXhxa1NEb1pYRXVBREstcmJKNjduMzNqYmg2enZBODIwaFFONTlFcnRYQXBrT3lzcFdQb3B0Szg0dVl1R29yQVpIWFZGdVphZWF3ckhwWEtaRVFTSE01OENvZzk2a01tVlo1ZVhEbGozY0JwUVZwWEtUV0hpMEZxbDJDOF8teHc?oc=5",
+      "publishedAt": "2026-11-25T12:42:09Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "enterprise-deployments"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-af6c3bbb1a9d47b5",
+      "title": "Artificio Introduces SAP AI Agent Readiness Program to Help Enterprises Move from AI Pilots to Production",
+      "publisher": "The Des Moines Register",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPT3VLOEZXTkFGc21XVW1KQm1Jb0EwcEh3MFR3SzJBcWZrdU1Mb0JKY3luOHctVE5OYTJqblhYN05yTXlVcUR6ZkQwS0RfVW9fWXIyOFI0SkptR3VLdkg5QnF0STJLUWZtYkIyYUo3VVh5U3BqNklCT055U2RmTjZzak1xS2s1Mk9ZbDJWVHhKN2ppU2dPaU00OGxMSi1TWFcxRVdXelJiVUNwMlRQVEZuSG05VWFrRVo1TmFWMVhiSEg0SUp1NzRCN3RIOUl2a04tM0k4cnFxaF9oZHV1TC1fbWVBSHBQSmNENzUyMHdyZlVyVjlPN2dCeXpJOA?oc=5",
+      "publishedAt": "2026-12-02T15:56:58Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "enterprise-deployments"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-e9e4d3144010a790",
+      "title": "10 AI Deployment Boutiques to Know as OpenAI and Anthropic Go Shopping",
+      "publisher": "AIM Media House",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOElJWkNLUVNlQUh2MWtyNWtERlB6NWdNZzZ0c2RtakZ1aWxSa19JY3NDNXBZTjNYczJHblpsQ2dQYlpLcHRMUVZ4dWxPNVJZaEctMGdveUtsVGpsMGxSRkxlU2JRMWxUR3VGVnRpdXVJT18zTmdqYkdfQ095TDVQOHdBRkxGUm5ZbEVqX1lVa01ReU9rUXg2RFdjR1dlOFJFSGFPYVRLdw?oc=5",
+      "publishedAt": "2026-11-30T16:42:44Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "enterprise-deployments"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-68b27c5f07aa0a86",
+      "title": "Eternal opens its internally developed enterprise AI platform Ether to external companies",
+      "publisher": "Devdiscourse",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOenNVbG5CeFJUOG9VdzVUVVUwOVhfbHZKeHF6VnhMOFppUi1uUmdncmhvMXFhcXF1M0s2dTNjSjFiN1NJWVIwc2VoU3ZJRzZuVTBlSVJJaHNrMHJXSnZnd3MzV0xKMDVzeUNtSkxjSGMtUll0RHRWSS14TkVibTFPN0FNN2FBcFBUazlPZnZzYjNTVjF2N1l6Q0dhT0E3b1dkZ21KWmVuRzljWjVCVVpBQl9jcVNlMmJUU25QSmkwZ05JLXpzYU1vTFQxb2pMZFdPT0FuNVU2WHlWYnFYSEhRU9IB4AFBVV95cUxOenNVbG5CeFJUOG9VdzVUVVUwOVhfbHZKeHF6VnhMOFppUi1uUmdncmhvMXFhcXF1M0s2dTNjSjFiN1NJWVIwc2VoU3ZJRzZuVTBlSVJJaHNrMHJXSnZnd3MzV0xKMDVzeUNtSkxjSGMtUll0RHRWSS14TkVibTFPN0FNN2FBcFBUazlPZnZzYjNTVjF2N1l6Q0dhT0E3b1dkZ21KWmVuRzljWjVCVVpBQl9jcVNlMmJUU25QSmkwZ05JLXpzYU1vTFQxb2pMZFdPT0FuNVU2WHlWYnFYSEhRUw?oc=5",
+      "publishedAt": "2026-12-02T17:44:58Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "enterprise-deployments"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-8e1d086c5c51567a",
+      "title": "CI&T gains ISG recognition across AI & cloud services",
+      "publisher": "IT Brief UK",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS09EWjFhR01FdGt3U2VnZXhkUGs1UXhqX1AxRWxRbmVYMzNKd3Zfbk5KZ0NhZVRKc2RmSkVwdDBZX0lickVCU3REcnZrdWNURWFqRUszUEZTYWlCNjVvbWdUR0owWmJPVU1weHlVdU9pOWtlOE5FU1Jsc1RqcGpMQ2w5MW4xQQ?oc=5",
+      "publishedAt": "2026-11-23T15:31:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "enterprise-deployments"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-79a7131c44f8b561",
+      "title": "AM Markets Need to Know: Warren Buffett dies at 96, OpenAI plans major AI chip deployment, and more",
+      "publisher": "TradingView",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNakFxWmFOV0pncTdtSThTTEE4akRjVkYtcXhHTEhHdURlMVRXTURrZV95bzNWanlYX2lBcmluZ0JYUGxuSk9oSGREdHJWb3R1RjlubjVzU0t2aUExZlNXdWtuWHVFeld5czRvNjhuMkxJdVl2YmJtNWY5UFVFakZfUUZuMktwR19qNEI5VTdDODVWb0RISlcxcnBuX24zbXZZQmFGUG9PUDNWUno1SHdCQjc0X1d4YkFKYXZ1cXdSS1NlOEhtRTVvUmtQTTR3ajg4ejE5VXRvdHBPUDgtUUV4OUxoZmhlTkdwM2lVbEZlTmM?oc=5",
+      "publishedAt": "2026-12-02T10:48:06Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "enterprise-deployments"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-338bbfa6abd5b2ff",
+      "title": "Trillion-token question: How firms are rethinking AI spending as costs rise",
+      "publisher": "ETCFO.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTUtkOGRxQThIVzA5eXBmZlRwZEdPb3VLUDU2NHVEOGZNbzdheEJNeDFkMUVrZl8zXzUwZzA1RXFPXy1Cc1pkbEVwbFZUOUsyZWlEX2ZfcER2YlhUdnR1NVdENWprbFFaWm9JSXpBcS1FRnpsaDhpNXRITi15Z0JERUtGT1pDWVJxNGFNNW02dDZVVzR4WEJzOVZfZHJZNmRfOGtkQmFialpvM09pa2FvaEQybXFZVTgyY3ZudG5FSS1Kd1Q1NzZtNXFBS0xab0NoQjFpaVh30gHbAUFVX3lxTFBHNTJEOVAweVg4cWJYTWtwMW9lY3NPSlFXbzdpYnhyT1ZvVHRhRHNWNFh0VlZjRW1lVU5ZVU1Da2FXNWVzczdkbDc2TWlXR1h1cjJ2TjdxMGRyNmN3UjVNaFBzMXoxcW5aMXFwMWFDNDFKbEpNenE2Vm5BVk9WZUNuTmVNUFh1V0ttWTd5SnlNUTY1MS1JTXhGbFk1NUFXZ0ItMVk5WkZJOTA2cUNMUEpyT08xb1EzZDJLQlhTM1JLWHNfY2hWVWFNTnNqRDhYanE0dnI2ZlhMV1dnRQ?oc=5",
+      "publishedAt": "2026-12-02T13:57:14Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "enterprise-deployments"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-781b9f7b05dd7724",
+      "title": "R Systems Names New Chief AI Officer to Accelerate Its Enterprise AI Deployment Strategy Through EXIQO",
+      "publisher": "Business Wire",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNEVWWHl5SHpsLW95djhlSVAwQTg5OEpsTGNsQ0ZCQ3pwYVhMR25HcThoTG1wSGZqQ0hVeVVQcEdHOXF4WnRWNGN2d3ZISDF0UndNdEM3U19BN1VId0lPWDRpd1pSZnZYQm9yN0JYRHVjNnFLaXlKUmx3R3M1dHZ6YUhpWGFPMzhnc2tyTHowV25XMDRTRHRZeWFZZ3FNLUk0ZlcyaU5Da2VXT19JRnZ0UHhzZlZYa0xUeTQ1NDY0N0FrckJocmJCQWUwYmQ5WnJCOUZSOTRNMXpsVHd5MTdRUHpXaWxtSGJaU2xaZnJOYk8?oc=5",
+      "publishedAt": "2026-12-03T12:30:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "enterprise-deployments"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-c9cba982c993c651",
+      "title": "HOMI AI Connects Corporate Workflows and Data Structures into a Unified System [Seoul AI Hub 2027]",
+      "publisher": "IT조선",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FeEpHdGpVYmE5SU5zRV9BRlpSUUF4SnpDcVB4bWRCVzFwazYxcExTYjc2LWtrVmlUbXBPRTRwZTRUeGMxc1NSWlY0SU1TSWU2ZEtkMVNNckxfR3FDUFhrOEZhajRHZDVNZUpSRVRxampSeXBk0gF0QVVfeXFMTkV4Skd0alViYTlJTnNFX0FGWlJRQXhKekNxUHhtZEJXMXBrNjFwTFNiNzYta2tWaVRtcE9FNHBlNFR4YzFzU1JaVjRJTVNJZTZkS2QxU01yTF9HcUNQWGs4RmFqNEdkNU1lSlJFVHFqalJ5cGQ?oc=5",
+      "publishedAt": "2026-12-03T01:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "enterprise-deployments"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-34c40e9b50cb069a",
+      "title": "AI Agents Should Be Our First Employees, Says Cars24 CEO Vikram Chopra",
+      "publisher": "BW Auto World",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTWhBaG9JUE93aUs2YW04VzNRZHNiTmFYUUVFZHJvSEo2ckJIcFFoWmpvVVFfSkpXb1BpWFp3Z0JvUDJSb1B3X1FQdDZhdkQ5NThGQWFqMWt5UTFfeVV6Sl9sWUJBcGxDdTRGLXJtVHpCRkhfdjJVR1EtQlhtVGVuM2YwVDZYdHBCOVJtcjEzdktPTXZnczF6T0Z2TzhDVWFELUFuQkkwMmZjd3dk?oc=5",
+      "publishedAt": "2026-12-01T04:14:49Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "enterprise-deployments"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-e2dfaf54f074f147",
+      "title": "AI Orchestration Market Size, Share, Industry Forecast, 2034",
+      "publisher": "Fortune Business Insights",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSNE9IOGhmOENLNnVIVmFJZlJpaVgtMl9VQUdVX0tZNnpOTEdCeW1tQUdGbURpbnJEa1NfUWd4d1F4MjRtdkoxbzY3eUFZYkJFSUpUT3VReWlxTldXVmFLMWU4RzJ6dzVZdjE2N0lmYVQ0bXppLXJLZkNn?oc=5",
+      "publishedAt": "2026-11-09T08:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "enterprise-deployments"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-9f99b700cdc8b594",
+      "title": "EnBW Goes Live with NiCE Cognigy, Transforming How Energy Providers Engage with Customers",
+      "publisher": "Business Wire",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOERlUnNXWDhqOG5JUTVoNG12Mzk4X1pqaVgtOFpqbV9PdHBjV2JvR1Y5LVFQWmdPbG5Dby1EaHFIMjNKTDEyUGpsUGt5NW5pVURvOHFOX3R4dUMtcXVhVDlTNmVqVXoxQXRzT05QeXM1ZXlmSGg4dURRYmNSelNQaVZVdnpVQ2VtOGltM0NSV3ZDRktqVEt6SWtNR3YzN3dicWVXNXV2cml1cUxmSVBCNnFrZHJTbDBGWG5FeG1FeTdsYXhzLW9Nb3BwYUs0RUxWOWhnZmNJMnpDS0V1a3c?oc=5",
+      "publishedAt": "2026-12-01T13:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "enterprise-deployments"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-02da98172f4cc539",
+      "title": "Aditya Birla Capital deploys 800 AI agents, reports Rs 1,597 crore topline impact",
+      "publisher": "The Times of India",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWlpIQWlPSzlJdVZyUUFUSHFaOUVnYmJvdUlCNllvRUlJNHdQNWpjWEp6LVdScTYzR25qRnBkTzVqUzR2QW9LNDdseWFxemt1UUt0UTJrX3pJZl9NVU1kandPQmxUblBQekRhWGlzOVpVNG9CNEI3UTl5SVVDa19WR0pRX01yRnluSGZWbnZjbGs3MlBFNDBwaUdrb05UaENlWURxY0pVMWpjc1IzeGViZkNxeFlBN09tUjl1OTlLOVJldFh0WXZNbE1ZTmkydUh4TkptSU4xTVl2c1dDbXNVTnk1T2tRbEE5U1czWXNWdERvdGdVeGZINtIB_gFBVV95cUxOM09qVU5hQXU3Tk1meGhvM0dSa0thYkpHOS1DeEhDeE1JdVM5RlVVZDItUlZZQjhiUjU1Uk1ZV1pkamQtVVN1bnZHdE1ZRDdXcmtPQk51amJwaktfbTlqMGp3dTlhdnlrU0dwVm8zcmRHZ3pCYTZ4QmI4d0NuSi1oeTVtbUU1SW1Rb3AydGVYVVJ3S3NvdFVRUFpkOS01aXBVQ2lDYlhXdnkzbkp5Z09odGhrejNSS0dLelVhSTdienotM3RfdGRGWE9aMTlxMjBNTFB5MHRId0o0UXMweFQ1OGZQeEdCc0lMbHVUTjJoRXJqa3lYU2Z2S09TRnNkUQ?oc=5",
+      "publishedAt": "2026-12-02T16:10:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "enterprise-deployments"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-c1d8352fb87ebb31",
+      "title": "From pilots to profits: Listed new-age firms scale up AI deployment",
+      "publisher": "Moneycontrol.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNFI2S0VWVkV0OWRQOG9UZncteGU0dVRUc1p3Smp2NEk1LUJwbkZ0ejBFMkJiWVZIam9DVlhJMzVxRG1kQkJHMGxyWmh3YkZlbFFsUTEtaURlNFd6eXBoWVpjSDRBOE01T1Rtc19VVjduU0NLbUtsUnA4Ykx6dE44YWV3YkNXcm1jZDV1QjZpTDFhbmM5emRHV0syQng2alVuZVlmZy1PNGxPV0tPeXVkUjQ4VFJhb0g1R2UyWlFiZWdfZGdvTGR1N2JJUE4wOGdIYzFDUXFGUFXSAd4BQVVfeXFMUHdxdzRicmJPQ3R4SU1VNm80SURFQUozZVFsUkpsQ1N4RkdzODc4NzdQN1JzMUVtM1ZSZ0VmOE42VzkwSWxsbFVoNW05TUR0THlHbzJHVVhHY2kyNUhVREF4OWZoZVZMZGcwcUozMGU0RDM2aUs4MlVabW5Za21CcXFRNW5McGhuMDBWaUtLY3NWYWtzSWR4eUtwM09DT09SYUFWLVhuM1ViTzZVdzZ5M3VmamVHQk9OdUFBRkQzLW4yUV93Mm80VWRLbFlnV1doNXdYalVxcWNjQ1BPZDR3?oc=5",
+      "publishedAt": "2026-11-21T08:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "enterprise-deployments"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-1b1aaae7d43e71aa",
+      "title": "Enterprise AI Is About Growth, Not Just Cost Savings: Jayesh Gupta",
+      "publisher": "CIOL",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVF9fSnltZmJpXzIyTkxMT0JENGFhd2xDRU94Mkg5QXJndVRyME52Z1VqdWNJOE1SUGFvY2x4eFV3dkU1UWw4YnU3MjhQRHpzenZidHlkcTBGVGNYdjNvWXZFQkEzWU9rN0RaZFlZaDdsNmJMX29jZk5ON2xHY1lvQVJXTWpmVXQwOVFxU2VkVDJVY3BqSUtSNE4ydzZIemFCNVZpaEs3Zi3SAagBQVVfeXFMTVRfX0p5bWZiaV8yMk5MTE9CRDRhYXdsQ0VPeDJIOUFyZ3VUcjBOdmdVanVjSThNUlBhb2NseHhVd3ZFNVFsOGJ1NzI4UER6c3p2YnR5ZHEwRlRjWHYzb1l2RUJBM1lPazdEWmRZWWg3bDZiTF9vY2ZOTjdsR2NZb0FSV01qZlV0MDlRcVNlZFQyVWNwaklLUjROMnc2SHphQjVWaWhLN2Yt?oc=5",
+      "publishedAt": "2026-12-01T11:08:56Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "enterprise-deployments"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Possible measurable claim — locate methodology and denominator",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-5e2b1400c46629e7",
+      "title": "Cars24 and Deployment Inc unveil 32 AI systems at Frontier ’26",
+      "publisher": "varindia",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVjNCLWlJamVvTU9MZXNzNURHT2pCeUtfLU85UEFUODM4M2hLb2V4QzJFX191SnNGejRabEE5Q0ZxUzJ2VW1Cd2xGMkYzYVNBaUU1dWVucWItMDZtV0dQcmoweWxIVUg0VnFKQnNzYUZVVlB3eEg3cHBlT21Dcl9JWEZ3QVlqamlBcUt6NmZBWC1ZdXdFbTBYLXdVc0ozc3RqSWc?oc=5",
+      "publishedAt": "2026-12-01T09:06:49Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "enterprise-deployments"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-b795735fc46ebc38",
+      "title": "Kainos CEO Brendan Mooney says government 'cautious' on AI deployment",
+      "publisher": "BBC",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqb3hhWDNaSWxQZjBINlBUcE5wbmgtMVctd3NrU283cDdmbTRnaXpUMlI1THNpZXdHbWVjalRHWDBndF9lb3JCZUlKY3M2U2VKTDlWREplams5MWlwZ0E?oc=5",
+      "publishedAt": "2026-11-09T08:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "enterprise-deployments"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-164a84dbb807f05a",
+      "title": "Mistral AI opens regional HQ in Singapore, seeks to fill 200 roles in Apac",
+      "publisher": "The Business Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNN2ZRd1hDV1pPRFk2U3MyU2g5MnJHOEZMcDQ4ZllSS2xTUElwSVRJQnZnZGs1TkVSeWF4QmZEbTM3QnRJanV1eHBOdWV0ZHhLaVJRNEJlLU5pdllFLU1XNkRFd0RMMkpta1hZakE3Q2JkTGRuWDVoQ1VQdmEzV0lPUVM3elR3aEV2TkFOa1RQTk5HckNJMHZQRjBiSGZRMURpd3VtYW4ySWU1S00tWkxGQk94STVBdnNhYS0tQlFLSS1qN2ZzUThPcnkwaUF1dw?oc=5",
+      "publishedAt": "2026-11-20T08:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "enterprise-deployments"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-e6b0719c862d5415",
+      "title": "What does L&T's new NVIDIA B300 GPU deployment mean for India's AI push?",
+      "publisher": "DQ",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX2pDWmJrRW5lbW04Q1U3djhBbmZ1djhNem1OcVV2c1loT3Q0c1lwcG5pblF5YktnQ21rZEpuS2ZROUFoUjVoSWdBQkpVZ2RHU3I0WWxuaEZtSmJEQTZEbVB6eElhRURBTFV3cVFxWkR1cW9rODQwRjdUYXpObUxNSTBEOFBKakpReVpUekRJZm1JZW5WTFZOR1VB0gGaAUFVX3lxTE5fakNaYmtFbmVtbThDVTd2OEFuZnV2OE16bU5xVXZzWWhPdDRzWXBwbmluUXliS2dDbWtkSm5LZlE5QWhSNWhJZ0FCSlVnZEdTcjRZbG5oRm1KYkRBNkRtUHp4SWFFREFMVXdxUXFaRHVxb2s4NDBGN1Rhek5tTE1JMEQ4UEpqSlF5WlR6RElmbUllblZMVk5HVUE?oc=5",
+      "publishedAt": "2026-11-25T07:03:05Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "enterprise-deployments"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-62ae337fa0d44176",
+      "title": "Tech Talk | Multiplayer AI: Moving From Individual Productivity to Team Results",
+      "publisher": "ADTmag",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMVNaSmgxWWF1ZXNraF92SlpCRWxDb0hoVkU1M3VGemp4Rl9lcW41alEycGF3emtROEE2OXV2SF9GQlo0MDYyYUN6c3VqUU5ocmN2QkQwSUZEMy16Smx6SUJnc0ZUSGtQVm93RnJsLWhPekMzN3M0LXNNOTQyV2x0VDBfbHplM0plVWcxZ0Jnd0dIUXMyb0FPdE5qYXJPZVBPSmg1MjlvLW5xYXRxeU4xeGlrRW55ckVfN2swSnV4Q3RxcG96?oc=5",
+      "publishedAt": "2026-11-23T01:50:03Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "measurable-results"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-5fdb8a4bd06f0c0d",
+      "title": "Nice CEO links 500 job cuts to AI productivity gains, including in R&D",
+      "publisher": "CTech",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zck9GSWEtLWpjell3alRPeVVBdDRXY3MzWXQxMkpRdjhKZUplb01vbVRXNFd4X3dxWHZWVS1HSE5tYUh2NDNtWGRSRG8tLUNReHRreVZPYmRoOExLVWxfZnM5Z2pTMjQ?oc=5",
+      "publishedAt": "2026-11-04T08:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "measurable-results"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-dab699dc35979abf",
+      "title": "US Foods Says AI Is Generating $75 Million in Benefits, Slows Sales Hiring as Productivity Rises",
+      "publisher": "Distribution Strategy Group",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYW9PNldVeWdSczNrRWNYMjBibkVWdGFxY1FaQl93RmVtS3ExSU9rb1BEZ3JjSUJVaW1USDlneEo3VHdlOHptLVpFLV9pOWdRNlZqZ3Y1TThneExCb051ZlVzdHFZdmVUWjh6Wm5oTUZPbzJqZ1otOWEybWRaMFhBeXFPUUV6MHNvOWJjc18xdXZMSDRyTGd5dWNtenp1ZFNZM3h1bE9xMzN4c3U4RDdPZkxxT1NzV3hnNWRDVmQtWHdSUVZ1YjNwRF9ZMmZEYmc3RVE?oc=5",
+      "publishedAt": "2026-11-10T08:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "measurable-results"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Possible measurable claim — locate methodology and denominator",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-9f667b0ef67d7a32",
+      "title": "Changing the engine while flying: How to turn AI productivity gains into business transformation",
+      "publisher": "CIO",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdm5xTVZQQmcyNnNLNEt2WWNfWEdfMXJyUWQxWmJnY3VOYVZfcGk0a1V3VmRVRkFrNU0wNUw5aEVjQ3FuamxNeWJFcS12MVJLSDQ5YnU5a1lNTFJFc3hnbkxqeGZvc0hmY2dhTHdiOHpNeGJncnBfcGRJWkxfdGJaVExBbjZSMkNabUo1SjZfeHFHVjBrdnc2dzFWb29QRjNydmdhTGVoTENnRkR3RlNia2lHTXIxUmJDS2UyallzOHhiUjNrR2xRX3U2bDJSbU5VQmc?oc=5",
+      "publishedAt": "2026-11-24T08:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "measurable-results"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-5f6426df938b8c69",
+      "title": "SAP CFO Sees Headcount Declining as AI Boosts Productivity, Plans New Revenue Metric",
+      "publisher": "Yahoo Finance",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR3V4d2ZreWcxVzlOalRzLVdhaDA1czJ2S0ZlYURwSEpKYWctTDZPREg2LW9iQnF0RVozMXVFYVhxOURzOV8zM0lrZ0lRa1BtelpOZ0d5Y240RlB5dkswY0pRS0lyc1k2VWlJbG83dEJjdXMwRFJDUDN0ZlRIaFlhX3p4RGhDUTVwTlhaUFUyRDBVQXh0SXB5ZTcwN1k?oc=5",
+      "publishedAt": "2026-11-21T08:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "measurable-results"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Possible measurable claim — locate methodology and denominator",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-6c0c9efc582feb01",
+      "title": "Why AI Productivity Gains Aren’t Delivering Expected Cost Savings",
+      "publisher": "Forbes",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYkY5eHd0YmxkdEZ4MUhEQmc3azhaQjlyVVRzM2FHcXZQVkVpU0g0ZmRINFNyX2d6N0VyVEoybmM0REp4SjdhbG9tcWxfdmFHRzNZbERwV1pSR3NOWGE1cm9sdGFyNFpnbVNNcGk3dldCZ0pxNVh3cVg3ai1RS2pGenBZU19mY3dRd2Y3V0FlemJmYmtwRkRRRGVvYk9Vd0lQMW1YUHFocU05V081N3lhUzhnVU9PS2RSeHhJ?oc=5",
+      "publishedAt": "2026-11-09T08:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "measurable-results"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Possible measurable claim — locate methodology and denominator",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-7b413f9fd039559e",
+      "title": "Questioning productivity gains from AI",
+      "publisher": "PEI Private Equity",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVGdxR1VYbDE2RkxyZGVWRWNzM0kyRzFxeUZDZ2dFT0k2RDRvNTFKX1VqcXE0WEYtSmdnTDhzR0V2V3UtRGFkR0ZqbDA3MV83a1BmMldEQ2d4ekpENDM4UmVYVWNGUWZmOU9oVTNiX1JicDMxLTVtdko5b2EwUl9Fdk00TzFlbF9GR3c?oc=5",
+      "publishedAt": "2026-11-23T20:59:38Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "measurable-results"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-593eff161428e1c2",
+      "title": "BofA's screen of SMID-cap stocks leading on AI productivity mentions",
+      "publisher": "TradingView",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR0pjSFZWVEg3UjRzTzBzcjQ5Wm1Sck5TeVU0eXpkOUlac1ZZZi1KLUo3U3o5VzJVQ2VKc3gwUWZ0VmZsQm03aExFMy0tTXpYUl92QVNscGN6ZE9IX1NlSmJwdnJib3JSM19JNkhkVHh6VFVYOXc3RHZHdERmYjZLdUlreWk2ZEFkdWlzM3ExX21ycThkaWUtb0tOR2hUVllJX1YzdktqVTZFUURPUms5T0I1U3V0NC1mdWY5aHBSZlpoSG1XUmJBQ3BBSQ?oc=5",
+      "publishedAt": "2026-12-02T14:51:51Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "measurable-results"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-4d8c20bf6188ed7a",
+      "title": "AI-washing: when promised productivity outpaces the evidence",
+      "publisher": "Financier Worldwide",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWTViV0VDRHZyS19saXE4ajQ1YUpoOWpTVmhFaWMtLVIwakVvYlFacUlLdFlVYjlOOWxBOE9RRUtmSlh2MFBVTDNERzNjaWhiUnVnOFJxTU9LeWVkRDJvU2VjSkZpazdlSTdFRjB6ejBkalVMRmNQelBvM2tlSHB2RHNYZkNMN3JLay13OW42NFdDZnB4ZDUwSU93?oc=5",
+      "publishedAt": "2026-11-10T15:57:15Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "measurable-results"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-5bfdaa4a0b55a697",
+      "title": "AI productivity is a team sport",
+      "publisher": "Raconteur",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqNVFxdXdEVU5rY1NNQURrOGlrM0V6V3NTT1JyU3JwMnJvLWhrRVNKRE95SFlNdk85QTFNaXFMNHBDckVpWXZKWkZQMzNFT0k5a3hVYVRxN3V6d1FWWWdqczNqUmtTQktEMVNFTg?oc=5",
+      "publishedAt": "2026-12-01T14:43:47Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "measurable-results"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-c4aea0b99c567b97",
+      "title": "AI in Healthcare: 8 Stocks to Buy Now | Investing",
+      "publisher": "US News Money",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQb3BaNFZQSC1mVmRGZWw5V1dkVmhWeW8xWTByRklsRlJKaEpjVzZ3d0YxWjJ3NFBIamtBSkVWc1ZfRF94VmdNcXdnZWhuckxpbm5aeW15VUlESFhLQnJ1ZFA3LW9uc1IzdlZraXBaMGdHU2N1Mm5VdVNsd3FYb3luSFIxbHpMRFE?oc=5",
+      "publishedAt": "2026-11-13T08:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "measurable-results"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-2e5d9bcaad65ba96",
+      "title": "Ooma Q3 Earnings Call Highlights",
+      "publisher": "TradingView",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZlltOE5tRkNKZ0VmOW9SM2JJbXFLeW9iZ294Q2tGV2Z3VTRTLWlEVl8wU1lCU0VIeGZGZVhTY0tIUktGOV95NHZ3Nk4xSl9ULWVtcmlHWTMwdmNkX2Z3emh0VWdyaHR2LUpRSko1Wk9xRkZnYUwtM1l4Yy1TY0NLNnlqSmNmc2tsRDF5V1JBYlFTYkJCaGcyVA?oc=5",
+      "publishedAt": "2026-12-02T01:14:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "measurable-results"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-4e161462a9fa7ccd",
+      "title": "Ooma (OOMA) Q3 2027 Earnings Call Transcript",
+      "publisher": "The Globe and Mail",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUWJLQVlXNUhzUXRjWThjSFRMN3pvckVYTnBFV2l4c1RCQUpvbWM2YnRYUVlPMldPRzJRaXAwdUVfeGJMVjAxUGZkRlpPS1FkRFp0VzVFc0o3SUQ5YlZOZ1E1ZWJsem9qRmROLTRBaE4zZGhHNzJCc1VHbWVUTGJBbW0ycWZVa0I3ZHFvWDZVNFBVUHpuajYtM2IxVHZzaEhrdlprWlpZRG0tS0ZRQjczWGtscVVlV2djVHh3N09R?oc=5",
+      "publishedAt": "2026-12-01T08:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "measurable-results"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-8845e81a96987dcf",
+      "title": "Earnings call transcript: Snipp Interactive tops Q3 2026 revenue forecast",
+      "publisher": "Investing.com",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcy1WNXc5VG9lblVXSGE5ak81WS13Z0FSVlZWZDJTbGZHa3M3R3ZpcmlEa3R5eGhUbWhrU0tkSk5iQVNpbmpYZEY2MWNRT1ZiZlZRcW1Zb2ZtRFZFZ1pibVNzX1FSbkdIajMyX1BVZEJoWDRkYWlLdTQxUW0wbTRyZ3N4bUZ4NkRuWWlISGFzY3Q4VktZd3FBSHIzdUVvU2JjcmVPejdGWkxyWDVSUTQ1NFR2cUFaQ05xaHR6MGhsWHM3ajFnUzZn?oc=5",
+      "publishedAt": "2026-12-02T22:55:05Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "measurable-results"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Possible measurable claim — locate methodology and denominator",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-251ff864ca111e83",
+      "title": "CGI Earnings Call Highlights Growth, AI and Backlog",
+      "publisher": "TipRanks",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ0doY1p5RDV4d0hUNGk3WGNkOWVlRGJaRE5HWmFpNjB5ZEhhNWQ5WlJCbHVXWUV4RGJ3SlVlcmpzTVMxRDV3b0lRM2k5WUF2LUJRUmFFdm0xMVBDUEZCanJnS19XQklDZWFQeWt6d3cyVzhua2l2eE5BS1ZoSG9BbDVqaUZnUUI1LVpHMDFhMWRDeWhDclJ0NlloRmtaVGRLWGs5TA?oc=5",
+      "publishedAt": "2026-12-03T00:33:09Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "measurable-results"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-8e7cb2574dee1363",
+      "title": "Ooma Earnings Call Signals Growth Beyond AirDial",
+      "publisher": "TipRanks",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLVFrTHlfck80V01PLWdUUDM5b05Kc2dFX3NxYmhZeHp4Z3hRTjJ3am9panpQNGxlWEx5M2NNNTdTd3Q1bE9hNm9WZEFqdUZ3dldGR1ZLYVlacHVpOVJRazJuYzd4NVFXVndJczUtdUZxWEVyMW1NRTVZdnY5TWRxV1ZvT08xc2QwTlk0RWwyUUU0bjFHT3FIelE1OFhJYVlfaUE?oc=5",
+      "publishedAt": "2026-12-03T00:09:02Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "measurable-results"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-6640847be12b14dc",
+      "title": "States sue Elon Musk's companies over sexualized images made with AI chatbot Grok",
+      "publisher": "NBC Bay Area",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOFlTY2kydnEteEVUa3NKczRzMmJLOTZZRWxVZHpfdDFDUHpibVpjUy1NMllTN3dZTmw5VU0xcXYyajh4bDhZdGdlcVNwLUhzRUpoeHVIVzdGb2JXcGY0Z1BkdDZkZ0RSaVZydzZVc19TQ1Q3cGlwaDNPMVZ3MmFSMjJqQlZDOTNEbEdHUmtCUTQwc21ZaW1NWHVxX29Ia0g3V2FKN29GeFAxX01Zd0YtZVZNbVN0aTJkc0lGaW5wc2_SAcgBQVVfeXFMUE1Ca2FaejE3Tk5TNExrWE9MdDhDM2ExTUNyMjI3ZVE2cU1yNkRzRVlCcGxRUm5FNEJWaEdVaFhpeWZ0VEdHMVVjRWhNbUMzU1JNSnk3c0NXRmtzdjBITndQbTNTald5R2NJWXhzS1B1bkFCcFF0dGUySVR5WGplb1VDN1RQRTdYUjktTU8xN3VvVHFSU2dpNHNCWlRmcUp6a3JpMmRNQkgzdzdDRl80cFk2WWJ5YlY3b1FkaG1jWmVQd2Q0Y0NpVzk?oc=5",
+      "publishedAt": "2026-11-23T17:36:22Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "failures-incidents"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-b9c744e911c6d0da",
+      "title": "Commentary: The very first AI chatbot was released in 1966. It turned its creator into AI's most ferocious critic",
+      "publisher": "Los Angeles Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeHdUMWxBNGxZclpNTGlxMlVkcS03Y0xuOGtjRUFYVU1kczczU09DM3hScjFsVG5Fck1MNnpFN2xIUC1sZ3RKTzRmV2dPTUdiblpjTTRKMWdjRDZEQm4yTGNXRE16ZGdnY3VMSGV4dFdaTmRUd3luNTdPSE03RlFCcWxGOWUwenpJYlVDS0pzVWhUWm1jSUNoUk5iSlJ0amUtMlV3UG95YTdIMGo0Zl9yYkJtOTNnMnBmVUY1UjRqdXZrOEtsU1Y4Mk1GZzBpeFJaOWJqSzlmNjNjLWs?oc=5",
+      "publishedAt": "2026-11-19T08:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "failures-incidents"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-c081b8d8bbf54989",
+      "title": "ChatGPT error leaves fireworks business facing $180k loss",
+      "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbW1tWk9tY0o0ZmhPQXV1a3pNclN0SUpVdmtmUzJseUlFS2hOMlBCcjZtaHAzOTlDUkl1MEJvRUFSOWJxYVNoNFZWeXBDMmJCNTYzdE9HYWJOUVJfN3gxMG1VbXF6TmpmMVBxOGdkTE1fbjVwU3ZEenFhN2RKWGRjbjJMV3ZZQVp2VUhGQ0pFMnZwVUtPcXZNTjRoalFjaThCRFVqUEtsU2tDT1U?oc=5",
+      "publishedAt": "2026-12-02T21:36:52Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "failures-incidents"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Possible adverse outcome — verify with primary evidence",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-4b8f60021ba4ff92",
+      "title": "Adaptive AI in healthcare: Improving low-resource systems",
+      "publisher": "World Economic Forum",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSi1ZMmdiUzJzNlNBRHFaQjRFUlZuejgtMUhCeVJZU1Vack9sM0MwYmUxWGdXVjZJdjRIdnZkallNSGdSLTQ3YlcxMmloN2kzZFU2d0hiMTRzQzVDRXl6eVhyZTZHLTFpOVZDNVNMRlROLXA0VDRRMkdIcVdyU1lLUHZaSndSbXkxSVhtZnZtQkhTSVJ5c251TFpYemwxQTBGcWFHaHgxRi1TWnc5T0xpSA?oc=5",
+      "publishedAt": "2026-12-03T12:00:16Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "health-finance"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-219e00ccff895060",
+      "title": "OCC Issues Supervisory Framework for Banks’ Use of “Super Intelligence”: A Risk-Based Approach to Generative and Agentic AI",
+      "publisher": "Consumer Finance Monitor",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUTJXOGZBQjRWNU1DVldSQUFnZ0pUMmlaSW02YTdral84V3I0Q2xOU2ZtY1VpQTRFOXZYZlJ0Y0dYN3ZYR01zX2gtVGlzM3QwWVhWVHlKM3IxVC16Y0x2Zm1rMWVUWmRCNDdEbUJkQXlGTWhwWHRLWF9fbDZfcVd3U1R6RzROQXRwcF84WEZpaXU2bkZpaUtYNnd5V3ZwWUJSNFNkZmo0allkbjJZdkJwbzVKOUQtOWJnODBUTWdTc2s3dmtFaUpBd19laDZNc2dJRkg2d2RFdDBlVEttUmd6UUdyWTZaNkJOYzNTSnZ3bWlJVUJGRTF2U1RYb2E2b3c?oc=5",
+      "publishedAt": "2026-11-06T08:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "health-finance"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-3b4db704f6088952",
+      "title": "2026: The State of AI in Healthcare",
+      "publisher": "Menlo Ventures",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WLWtISHAxQTdueDJQR3kwVVlRc1JIeGw5T3EwVzY5a1I1MnREcFdKUzFjSjA4OUM3UlZIVG5YakJMMUgxaHhvMVRjWlRWN1drTVowTUtWZTJqLV9VUUFHRGNicE1UMGRMLVNtbGs5OVo2TXdDamc?oc=5",
+      "publishedAt": "2026-11-16T08:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "health-finance"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-8b2f1bfef17e5c7f",
+      "title": "The Big Challenge for AI in Healthcare Comes After Approval",
+      "publisher": "MedCity News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSW5WcktDc2k2ZVkxX0pyR09iTUZNem82b0FxRy0yNTlZdi0xT0lVdnc1Ri1jamd0aTVDT1BlOXEwYzIzSmxlMEl1Q1pJT3J0akNRYy1BbE54ZkV1QzhRUFZYMnY2M0Rjb2V2MlMxZHgtMVdveTFYenl4dlZZeXk3czdDa2ZHOGVRbTRfeEEzMlFrVE9VNHow?oc=5",
+      "publishedAt": "2026-11-06T08:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "health-finance"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-311d6aa4197eb198",
+      "title": "AI Governance in Healthcare: WHO Principles & QA",
+      "publisher": "CASRAI",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01WGItaVgyYzBBVi1MaEVSZ0Z6RlhkR1VHdVFPZ0YtcFQ2ZXNNQjZmQUNqSjQ1VmJyTkFqWngtb251LXFHbFhqdlo4dGcwdUN2VnZCVklfWjNMWjBYX0EwQUQ5QQ?oc=5",
+      "publishedAt": "2026-11-09T08:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "health-finance"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-28f97c3c566e3777",
+      "title": "Before healthcare fully embraces generative AI, we need better evidence and regulation",
+      "publisher": "The London School of Economics and Political Science",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYy1vRXNOb3VNUTdHdTJDMDQ5SjhJb0VVQjg4S2FyemtZM0h3bWJ4MVJ1RGhOVHItQXVEVWQ5djNMdDMwM1hGbjBCY3QzaDduMUhxX0VNS3Y2RTlCMzRtN21qaXhnYnBXNENhZW9vcklDSlZaYVVJMk5BNy1FQy1JZk1pZi1LT2FrQ05lN21BWFR0RWtlU0V4amxSU2s?oc=5",
+      "publishedAt": "2026-11-24T13:50:51Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "health-finance"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-1cca0cd52b0d7ff9",
+      "title": "AWS, GOSH & Hyland Partner on Agentic AI Hospital Initiative",
+      "publisher": "Healthcare Digital",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUVFmX01Xa3dZRk5uRnQ4NVBCdDhSVW5QSTRjZXlndzkxMi1pZkprTThjRVNzM2llTWVXM0ZGbHppVXBRSHJwakwxYzFibk9qcEsyUHlSZjl5Z2lCVjFBMThyZ3JlaTJrYUFjT0JSQ19KN1d0MU5tVVlNWXgzbEpGRGZPNG4wY0NwejRKNkV3WHNCUlVnYWVhTg?oc=5",
+      "publishedAt": "2026-11-26T16:13:26Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "health-finance"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-c5bc10a703a3ee7a",
+      "title": "Schwab Clients Can Now Trade Through Claude",
+      "publisher": "AIM Media House",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSkZBY09hWmh5eElYZzVnNmVoQVU5Q2gzVlFWdFNIZ0hVQ1VCUlppNWN5ZkZhZG15azY4Mnd1Q0VFdmdjSkpQN0gyTTR0N2NSajdkMUJscUxrbUhpX0RDalVCd2p0X0JfLUpGZ2pZOFJQWlZRMDA3TUZHSk03eGllY3ZGWQ?oc=5",
+      "publishedAt": "2026-11-13T08:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "health-finance"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-d9df44bcf72c60da",
+      "title": "AWS commits $100 million of AI and cloud technology to help organizations expand health services worldwide",
+      "publisher": "About Amazon",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRXJBS1dCak0xbVhJT3ZyMG5wYmpFYmpWeEpxX1BFV293T3N6bmI2bERSNXVjRzFzQkpKSFhNUFBRZ284cmVzYU9QNUZfSl9OelgzaEJWQlVPN3R1TFJlbUJqT2ZoTFJadU9uTDVBUXJVUVNkdXc0WUJRTl9IdlVCbVNNU3dLQ0V1YXEwOUxLbw?oc=5",
+      "publishedAt": "2026-11-06T08:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "health-finance"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Possible measurable claim — locate methodology and denominator",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-ea879705daba3e62",
+      "title": "Generative AI for Clinical Documentation Market Size [2034]",
+      "publisher": "Fortune Business Insights",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMUVoUnBEWEtBZkl6ZHNkamtaWUhBQ2ZhdnNGXzVfUmtZTTdUVW9VdXFocUtYREVIaTFoTWs1RWxfeUkxMGJGLUdTalNGN0JWaGhXMDVmR0ZnSXRGRDNpRzVGdVZMVmhyN29fWTJJVTlTNTJHMUdwSS1GQVNIc0RtbHdiU0YyZGxremtlLUw2MmpraVBmTTJwM3BR?oc=5",
+      "publishedAt": "2026-11-16T08:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "health-finance"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-43c9c8dc4de38775",
+      "title": "Wells Fargo Executive Says 50 AI Agents Are Live, Used 600,000 Times a Month",
+      "publisher": "AIM Media House",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRmVEMkh6eC12Y0VKUXo2c0ttNlI3cFlNYlNsb0h1V1ozdTBGSUw0U2stSjdyc3pGZkpZUU9OajhqY2VLSVQxdmxkRG1rbjdETkVmWUlhSkNlZmw1Vy1rblh3S3BrYzdRcnpYWG5CRzJSaEcxbC1sa3d6V1RFbmt1YkswbXBhNXo5c2lnbW1uNTlnU3BEQ19XcW5QOXplR19hRE8ya0xvUk5tOTBn?oc=5",
+      "publishedAt": "2026-12-03T14:30:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "health-finance"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-6ded1f05e57938a1",
+      "title": "Healthcare AI Governance Market Size, Share & Growth [2034]",
+      "publisher": "Fortune Business Insights",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTVZueG5IMVY4NWtOaVhjeENSaGZHbkRuS1pZdllVSlhXM2lfZFZSd3hvN3FVVVBfOUFhaXdsOGExNTFoSkE5VWw1ZU9BLU1NWjBzbWd2WlpGY255ZjNqTHEwdE9nVkk5a2FDMklZcGpybmVtbXRvbzU0RUJxNDYyR2ZndU4?oc=5",
+      "publishedAt": "2026-11-09T08:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "health-finance"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-193aa69f46308484",
+      "title": "ASUS Spotlights Physical & Agentic AI at Healthcare+ 2026",
+      "publisher": "ASUS Pressroom",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaERWV1BwRldwMEprWVppZFNVWkd0czVFcWlRQU5HTVVobExLb0dfMlpZcjI2dTJHZF9zY283U05zOW9XUVhYdXFlX2s4Y0NXaDhPSTJ6eFZSRUJjM3hhSFlmZ0FwUDNhM2hEdDV0VnRPUkxUeXA2UjlMaHVzbGpTbmxoS1ZBZXdZSW56bE56NkVkR280YWhDRVBNSGJ1elJ2cTRtU2ZscmlQc0Qxd2tF?oc=5",
+      "publishedAt": "2026-12-03T03:43:13Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "health-finance"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-8ca21ca4c390a3b4",
+      "title": "MLOps Market Size, Share, Trends | Growth Forecast [2034]",
+      "publisher": "Fortune Business Insights",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DeUtQRmVQU1Zpc2gwZE03bUktUnRib2xBU2pQN1pMZ3B2MTFMNVVqR0NhWEZRVjloOTJBa0FzM09VOVZvUFZrbmRPX3lWME4yNkZHdnVOZ25aZk5DUGVJcE1qaW9FM3hBRzFv?oc=5",
+      "publishedAt": "2026-11-09T08:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "health-finance"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-67aa8f6ccb7d0b14",
+      "title": "HSBC appoints Laura Cao as chief AI officer for Asia and the Middle East",
+      "publisher": "The Standard (HK)",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdnpnVE1aeWFYampPLVF0SVlCem8yTGYxYTdiOHllTXNoT1J5c0R0YUtfQ2hWVGQyWjJhRmd2Ukp6VjdvbDlZSHoySml0TUdCSHJrNlhpZmVTOGJKOGt6aGhuUEhXZlJ2eVMwYzBuLUVqM1gxazRTTkZQcmRYUkRmeFVpY2pvUENaRlpFWnUtMzlRR3Q2MzZlSlhlX0ZnS0VJZEJ2SVFDRmxKTEthdzBGRnFIZUM1d2FzWjFMNzRZTWlfWEt6?oc=5",
+      "publishedAt": "2026-12-03T09:19:53Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "health-finance"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-7de46ada9999faf5",
+      "title": "India builds integrated healthcare ecosystem beyond hospitals",
+      "publisher": "Times of Oman",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSXJJY2I4aHFHc3JwOWlHa2ZfSG5sS3JUSjl2cjgzYkdwNmQ4TjhISlpoTll1WDJqc2N6bUFRdl8wZ1M2c3JQanduM1pqNG9SZExpcWhOczQ3OFBzNGFZQkNTLTg1dzRSQURoR2tWM1hwd3ZwOTlqa1JSWk5sNERna0UtbFV1VlNmamloU2hvMUVVdU1YVkJtNVEyemZVT2tuTnN3a3B6bzF4QUwxZHp5VnNEc2laRm8?oc=5",
+      "publishedAt": "2026-11-26T04:12:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "health-finance"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-ba30fdf4164bde9f",
+      "title": "GPU as a Service Market Size, Share | Industry Report [2034]",
+      "publisher": "Fortune Business Insights",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QMFhxUVU5aDB1cklWZDNReDhFMzhNczAxWEpDWjM0ZWdVRDVKZndXa0dURllVa1B5Q0FkMVlwRUZ5SEhEdllVR2ViQVpXS2FaXzB0MFptMGdwUk1adWZfWWxCOVJreG44T1BEWURGQ1FEaGNNckRIZWtB?oc=5",
+      "publishedAt": "2026-11-09T08:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "health-finance"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-24be6f111cbe1848",
+      "title": "Healthcare Leaders Split on AI Accountability",
+      "publisher": "Wisevoter",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUnJBcnI1UkloaUJCWHpxdU03NElneWwxSzJaNDFVOUNuV054dlV5RmJJX1E5dkRhQ2tubUlNM0NnckNVUndPSzJZa2hSTjJ4eEJqT2pYUV83T2MzWHBpckd3Q0dkZDJaMXg2NmpzRkVkLU01RTJaX1ZfY1RWbGV0YmQ0SkNSU3k3T2dZ?oc=5",
+      "publishedAt": "2026-12-03T00:48:49Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "health-finance"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-6662c64a8f5f0c04",
+      "title": "AI in Manufacturing: Where Innovation Meets Product Safety and Compliance",
+      "publisher": "Deloitte",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSjM1ei1WLV8zVTVHc04xNU9IYlo4bXozY3htb2RORU1teDczRkxMZmZVb1Y0bkVRUHdrNEk1ZmZyUWNzdEFhajltdDdFNVExMWRPMkx2bWJTaXNDYldrVnRIT2puNlhiZGdNUXFTRmVaeHBEamt2ZnpIOTBaS1ZyTVF0YWhlTmlYU19pVXV0WXBNSm9Sc0lxNVM4ODBiYU5taGFQdElmd1BiMkVFcGRQUkZfMXZpRXN0cWt5dnhwb1MtZ2NibXV4RTRBSU10NGZZNFlTYnR3?oc=5",
+      "publishedAt": "2026-11-21T03:33:44Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "manufacturing-retail"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-2b864ea8d2a4a880",
+      "title": "Home Depot Marketing Case Study 2027: Winning Pro Customers - Everything-PR",
+      "publisher": "Everything-PR",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JaXo0MlktNjFXcUhpdkZXNHl6UHlYSXlRZG9fdy1qUU1iZ09VZUhGVWxZbG1ya1JLXzZTdDk5YlNWZHk0dDBwSUNNY3F0VG8wYmdrMTlWWTFLRGN2amNYczhORkVRVHJl?oc=5",
+      "publishedAt": "2026-12-03T08:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "manufacturing-retail"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-2834022b3309558e",
+      "title": "Google Cloud Features IDP's Agent-Native System of Action in Official Customer Case Study",
+      "publisher": "Local 3 News",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQNUVwN3VxdEVFaEJnckNHOTFKRkg4WFFvWHhDSWw0VXNLUGdLVTB6YmFxanNJYnJReFRBZVo1dXhlVVZfeTNneWx3YlpkbEZvaF9uVjNhRWZmWnNWWXUtOFhIQ2RNTnVKNGxjU2NiUmw0RkJFOTZKSGhKMEExclh1UmlHY3d5TVJSZU5vRnJsdC04aTVTX0FSSnY1UkxXcm1ZbThIVDBINzhXYnpwN3RVMEtaTEQxWEZETzdMS0tqcHpTbDNzM0w4dG8zY01BZmExS0l1VFZmTk1vTGdBVU1uWU9SRF9mM0dEdHA2S2FWVzAwbFdiUHV0VzV1X0RqS0prVXNxTTJqem1WbjE3SEdTY3VDS0pFQlhBUVJSRVQzZkFIZw?oc=5",
+      "publishedAt": "2026-12-02T21:18:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "manufacturing-retail"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-466178782bfe5248",
+      "title": "Case study: How Xylem scaled enterprise AI",
+      "publisher": "EY",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUG10U25jWlNsem9fYXR4bVNsbnhzeWdPdW5kbEtIMHhTSXptV0hDbWhRY3BsWW43elRuTkR0MUtFU0RwQmtQYTJ0Zmh0TVllVlE5bjdkMWF0TUlUaS1ncjdpdTNoSkxWc1o2SEdxVHJNVXRlQkV1Nm5YUTBabWVENHlKSzEzOTBWWl9fcldpbFllSmd1aE55T2h1Q09OTTdDVUNFTWlVQzZpTnNm?oc=5",
+      "publishedAt": "2026-12-02T13:41:27Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "manufacturing-retail"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-595f839abe1f09e5",
+      "title": "Store of the Future: Staffing & AI",
+      "publisher": "Convenience Store",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeXNUR2NENjVoT1h6NXdqTHpiT2M1MjRydmJJa0ZwNldYZ0Q2dXE0MFRJY3E3cHhYcGdfMHh5NFZQdVFKcjdDYkNucEhOYVJpcmZMaU9oT245NllGVzRLYlU0cjNfdXB2RVoySDRwSG9TMnNuOS1pWTdyblVLTThCdS0xSDR3QUJDS1R0emFoZV9YeVJxOWtB?oc=5",
+      "publishedAt": "2026-11-27T20:30:10Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "manufacturing-retail"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-8151092d9a65be3a",
+      "title": "Qualcomm transforms India's vision and security ecosystem with AI-powered intelligence",
+      "publisher": "varindia",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRDBpSWxDVGo4VERBcWh2MUN4T01MRmR1ZE5fMEVTcUZxMW84OVN2TWNhLWxhOFYwV1Vtbk9Oa3hlZlQxaVc3cU1aVjZwdUVqU2NEQmlzbk84a3R2OWo5N3JWaVJDWGx0bzQ5Z3hsSWstWTI4Q0YxTkpNNHNUWVZ0ZEVzaldkazFWRkh6VTFCd2RWbEQwOFJIaGdLMzUwY3Z2TElMdkdsekNjZjVqTlZ6d2x4Y1ZsaEE?oc=5",
+      "publishedAt": "2026-12-03T12:34:59Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "manufacturing-retail"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-fb60ccb5d7232438",
+      "title": "India's comparative advantage lies in deploying AI at population scale: Ex-RBI Guv Shaktikanta Das",
+      "publisher": "The Economic Times",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOME1RajNKRWNxX0NVbkxDdGN3ODUzNEM5YVUyUXZXVXBqREdYNXhBeEdOeFhwbk9hNmpHYW5RN3NUU081VjRYdnVtc1JtNlAtdlRaNGFNSjRSekh2VVJzc2dOZ2xZbGtmVHZydFFhWVV1aDdzc1ppeTB4QldMN1Z6Q2s4bUxteWNqQml0MmZzOEd2d2JIUXdtNXdXR0RzQjVSejRLTXdvanFiNEE0bU5JcngzMy1sNjRleVV2ZlhyaUhVaXlwUEIwSDVjbGJtbDEtNWNqVEExRlRtcHdSWWNGbHFJOXh0NWZ5am9BdU9seERiS0HSAfgBQVVfeXFMTUJpajh0RWhSNVpJa3FkWlVwMFdmTXhxTW9SXy16dFlBRG1UR1YyblJ3dWJRVjdRQ1FzdzJvSWZ3OHNiU0ZaLVNZbjVBeHNHMzBpS0pXd1FITUhkekk4TlRmTGJTaTdCVXZYVmljcjEwMkEwWXZTLU1Wd2MwenY5TC15NUxHbXQtSWVzMEpuZm1uNmFXYTI1Zmh4R1JuSVJ6Y3kwUTd3cnNWWHBpWDQ4ald3MW53bWl6X3J2NjZDTm5OMURfamM3MjNEUTRSekgtbEZISVlHRnAtYUltWjRhbUtDdl9kaEVsSlpidU16NkR1M1VMNUpNSEk?oc=5",
+      "publishedAt": "2026-12-02T18:56:13Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "manufacturing-retail"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-4c8e7f6015cbb971",
+      "title": "Are Orphaned AI Agents Secretly Draining Your Enterprise AI Budget?",
+      "publisher": "Security Boulevard",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeFJuQTFzRm4tbDlpaUdGaDZiN2Q0SEF5aDY5VmEtY3ZTc2ZhSjdYTGlORDBObnlUWWVPSE9xTW9ES1dveFlPSVU5dFFuUDhXVmdLRDJnN1JTNFYzMTZFSGpXSUJQZ21NMXNIWmE1aGU2NkhZWWU0cU5NakVzUGktVUU2bFV5T001LTBOLUN3NW82elZJWnRnSTllUGE0aFB1OWVMcEdfdUU?oc=5",
+      "publishedAt": "2026-12-02T16:14:55Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "agentic-workflows"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-5a2340b92f0c2911",
+      "title": "AI agents can now personalize your brand's website for every customer while they browse with Netomi's ADX Studio",
+      "publisher": "VentureBeat",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQN0tQOE8tUDFrNk9YM0p2Vl9hOWhaOFR4Zkx5Qm9jT0JfTk1feTBJa2NjTGlJQnlrc2ZiLWZqNHBmMF9IVlN5UlNkZ2Vibmx2WEpkNUlXLXM1dGFuY0plN3AzTXJQUU15cWhxQWtzbTdJUTVlYzFVYkxrcTNjWVNvYWFib3luWGFSdWN4WVlzNjdJd3NLdGw2TGhSUXRWVmtmYnZ0ZVZiSFdOdmxwdjZLdHNNd210QlRMamhET0FyaEJzeVlqZzRaTjFkTHdRWGNjSEZhbDZFS255REE3ZWR0N3N2SQ?oc=5",
+      "publishedAt": "2026-12-01T14:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "agentic-workflows"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-e9329c391a3e2954",
+      "title": "Windows security at Ignite 2026: Start secure, protect what matters, prepare for AI",
+      "publisher": "Windows Blog",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbTNObWlvcHE0ODRraEZWMGZnelk5Q3hWNHhXYUU5MjJSNEY3X3VuUmNLbEJzODNoZjNuUC01STBIRHJUVlhXcTlJYkJncmw5R0l6ZmNQU1FEZjNfa3AzODNvMFY4UGhSZmVmTmxmeVU4TzdRU3RXbmE1WVcwbFZoZlVabGtkcDVoUHBrSjBkeEV0RGhDR3ZPTDV5bGhqLTJXREZWam1IMW1LSlk2ZzI4ZUQ0RmpPNmF2akd3aVJXR2ZYb1JEOVR6TzgydlhweGZxYkE?oc=5",
+      "publishedAt": "2026-11-17T08:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "agentic-workflows"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-b7ea06aa9f36769a",
+      "title": "Blunom Raises $2 Million to Expand Enterprise AI Governance Platform",
+      "publisher": "citybiz",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUEI2THpHaFlRaU5EWGVFNjVmNWNKSVYtLWF6WTVpUkRBUkJDTDhNbHo3RTJvYVJkVjVlSzZSd0JpblFOSDJpdTQwMS1GclAtSHNENUJ0V0JDc3RMRjlvbTFfckhLd2ZqUGlEY2FiNlZrakR1NTJzZEpUYmNXa0VEbG1zLU1wYUZOREIteXBhVGdEVFhRMDFzcERLQk1URWwtWEtBeWlFRUpHdw?oc=5",
+      "publishedAt": "2026-12-02T14:06:38Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "agentic-workflows"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Possible measurable claim — locate methodology and denominator",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-18eb9c148595eef5",
+      "title": "Perplexity Teammates Launches: How Its $200-a-Month AI Agents Work",
+      "publisher": "TechRepublic",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVkxWWVpibXNmcC14aEVtYnJRQ0pxQjl5Tkh3U0F2b0RtOFpjckJ4elduLUdPUmJTamdRbHFtZ19VVENwUnlWWWZDWFdvOGI1bmROUFlUS0FDSjItQVdCb01WTi1TMHRqaEp3Y3BQTWs3SU12c05MX0tUZEkwMjJ6WlVBakZGdy1WcG52amxIaTYtbGJD?oc=5",
+      "publishedAt": "2026-11-06T08:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "agentic-workflows"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Possible measurable claim — locate methodology and denominator",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-48273e244b842a55",
+      "title": "Disseqt AI Raises $8 million to Build the AI Governance and Assurance Layer for Enterprise AI Agents and Workflows",
+      "publisher": "University College Dublin",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV2RhQ2dPRHF4N05weHRqUHpjQWFoUkdpeTBjVUlDZk15dHNYUGVuM01mXzA3dUlOVkc2NDhveTNLZEthUVdROURxRjdHVHpQSGZmM2tTVkVsOGJKeEVBWUxjTDk3eThBbzJJaTgwZy10OWk2SDhLS1F2amt1TERWSl9vN1dhLU9kRVNQR2RtVEZLbGJRYVJiNVFLdlg5cXM?oc=5",
+      "publishedAt": "2026-11-18T08:00:00Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "agentic-workflows"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Possible measurable claim — locate methodology and denominator",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-ec44d8b9b7658e29",
+      "title": "HPE, Nvidia Unveil AI Factory Upgrades For Enterprise Agents",
+      "publisher": "Dataconomy",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVjVObEQ5RG91T2FFM0F1R092M0RyelFUZEN2X0hhR1NPSXZrRFlxZXBjd2QxS0x3UkJVeWpLM0FiLXBpR0dpRTVOdW94bjNGOWROMENFRDhzRk5mUGxtWXZvTUNqX1ZwSjF4WlVSNmh5VnRZZjV4RUJCZWRPSFJ1OXpGOWVTUHdPYlp6c3BkbXhIU182TjFKSGlB?oc=5",
+      "publishedAt": "2026-12-02T12:18:51Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "agentic-workflows"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-d029172af0620377",
+      "title": "Tech Mahindra to deploy Google’s Gemini AI across 50,000 employees",
+      "publisher": "The Hindu",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdjlpbXR0ZjZNQ3g5MDNTR3pwV0c0amoxRWFYQ3YtLTI3b0ZYbk90c1ljRFNGUldScUZEQmhwbGk0X2tGSm5aMF9IdHFZT0R2dEtUQ1ctU2J4Y09mZG1jVExHVjF4Ty0ybXZ0Uk9yR21mQnBYUXpJRjVRekxWS3BzcWJaSjFjVG9VVVhYMDZhdWNUMk5LYVhOYTBDSklRWXBVeHAzT1c4bTBsSHNRRUdsUTM5c2VBYURUVkNNV2Y3YU1adlZsS2fSAcwBQVVfeXFMTnhDcXRBNnRVaV9wWlR5U2pzbkJqMGJ6LWNldmdMWktKOHZBUXZYWGRyNF85SElvWG5FTzBFZlNQNDB6b0hISEwzQ29hbm51dWpaWkcwTDY3TTRIbnhPMUZlZkhYTGZDZ0xqNUdfdXpteVZvUTZ2WWE4X2QyRU16LW56WlMwblNiVGMtdDlEQWtHY0d1MnExUHRjaU85czhia05rY0ZwbVliMnR4NTNXc0xhOGUwaFpyVHhNUGZlQklDRld4MDM0N3dIRFFf?oc=5",
+      "publishedAt": "2026-12-03T12:47:15Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "agentic-workflows"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-e92df8d5f52716dd",
+      "title": "Coforge Unveils Seven-Stage ADLC Platform to Scale AI Agents Safely",
+      "publisher": "Analytics India Magazine",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa0Z3UkJIaFItMzJrTHByVktFbHM1UmVJdm5fMHJrT09rSlJvdmpvelBVV0tseEVWMU8wYUJSYk5DOXRybHFvbXlOZmZtUEF3WmFxUGJRWmxIN1UwM2piUGtYcEJXVG13bU9QM2x1S0NvaGV1bEx1eUR1bm1YcTB1U3BTRjNLVGd5RlNkcUxFMlNnVUhvYl93QW9QM3lDdw?oc=5",
+      "publishedAt": "2026-12-02T10:56:40Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "agentic-workflows"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-97b729dede5e826a",
+      "title": "AMD, HPE to help Customers Accelerate AI Deployment and Enterprise Modernization",
+      "publisher": "varindia",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORURsR2w4TUMyZlFERmZGTXU0UGdad19kREdqd1FHUUdXV1ctWXBOelA0eVhqRmpzZ1VLOUVMNUVOc29vMVN0MDBYQ3Y1WE5TY1lxNFJlR2k4c2VmNVYyZEI1V3hoMWljWEpGWnJ1YmRoTmFyVUtUNW03V3ptN3hoWXB1TEdWV0E2UkhTNUFBOG1pSC15ZnhDeV8tNTd1elRwbjJOcnhLQzFEX0piNnc?oc=5",
+      "publishedAt": "2026-12-03T09:54:25Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "agentic-workflows"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
+    {
+      "id": "candidate-e739685146bb9453",
+      "title": "Tech Mahindra expands Google Cloud partnership to bring Gemini to 50,000 employees",
+      "publisher": "varindia",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOVJjWmJiTXdqZ2h6cnJ6aWZDRGVLaGtjUnZmTU5YQjlqaUtkcjV4c2dSWHBtanlTVUFvcENobmMzX05NdU56RUlVVmhEUDRCMl8xaF9lTWdLdl9saS1PZUtTbFZ3N2tnS21ldzJqUDF1T1ZMUjFoU3dFd1ZRVGhyQ016OXRJZnpta1BsczFMZkkxd041Mm5PTmdLOEwyalJjLUJsVGJUX2o2Y0hhSm9nMXRR?oc=5",
+      "publishedAt": "2026-12-03T11:19:46Z",
+      "firstSeen": "2026-12-03T15:08:29Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
+      "sourceQueries": [
+        "agentic-workflows"
+      ],
+      "status": "needs_review",
+      "evidenceStatus": "unverified",
+      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
+      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
+    },
     {
       "id": "candidate-883a64bdaae0b6f3",
       "title": "LTM and ServiceNow turn internal AI agent deployment into enterprise go-to-market play",
@@ -9,7 +1257,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeWtaQTlPbmJuMjN4X0hMcWoxSkVldUVSWjY1UEVJMnhSNEpmbEcxS1c3QmtwcjczdFdhVE9EYTkxVkVhMGk5WWZkdlprQi1vZXBMcHVJQ3ltNVdJYUtpRGVLQm82U0FTS29talpYMkc3UzZZRXNDRjBtWjRHUGN6ODVPNUVtZ09XcF80aEstTWxxRDlsYVdXcHEzU3p4UURxd0FFSklfeHV3bGg3OXVTVElwa2VsbjlIMVNqYTRqbHo0Nkox?oc=5",
       "publishedAt": "2026-11-05T08:00:00Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "enterprise-deployments"
       ],
@@ -73,7 +1321,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Zd3BPLXluNWgyS0V4UTVORVV3VmM1OU0zamVFcC1VMlVMbDlTaXlxZlJsMHRxekluM091WGRleXVST29jeE5VQzUzclkwZGdPeDI4TDVzOGZTbVpDMS1FcGNQeVE0WU1KRnlCYUVhbTZVSElRX2c?oc=5",
       "publishedAt": "2026-12-01T21:25:00Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "enterprise-deployments"
       ],
@@ -137,7 +1385,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaWl5SGNOTGRvWVZwZ05kUmVzZnhWSDIxQV9zeTJTbEpFZE9DLTV6SUhZdzIyY210R1UxM1NQcXhJS3pXYUdicjMwcmFiVDFEZ2ZqbU4zdVdYM21aRGJJLU1QYjRveldNZkpFdk8teVktTDZWZ2lzZkJrV0swRFBremNvNkFOdXA4LWhlR3FUd1JpcXRRdC16Zmt2MDRWeE9nQzVFdGxLRU4?oc=5",
       "publishedAt": "2026-12-01T13:36:07Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "enterprise-deployments"
       ],
@@ -153,7 +1401,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwUVQ1VFJPT2VXZG1wTU9odE9sZVNsZWxYN0ZpYTdEdV84ajZSUlNxTzltVTZ2TzYtdjNZem1sbEtLUnFKNTFJTnhlaVpGeEJBRmZDcTdMZS1sMUd3UE5TN0ZNajRCTnJYTTlYaXExT1I?oc=5",
       "publishedAt": "2026-11-25T08:00:00Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "enterprise-deployments"
       ],
@@ -169,7 +1417,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPRXlPcEVUNW5jdW13WDFCY1phLUcxaHF3dGFOLUFja0dpdXBER0JQd0xJNmJzRWF2am5UX0dlOTk4R2ozcUw1X1ltUzR2NlY1ckdHQVc5ZVpWRWh3N3haalhNaHJrTnFxNmIxNnlvNDJTbXVSRTRTcHdwUnVYbTBJSzdXd3UyZ1E0YTlQUEJ3WFVDY19zSjBCdVdQTzB1THdWWEY0ZlVqOGxKQ1lpaDJYWlVjbUlmUUF4OEVOWU5TLXZtSllqbmxUcmdJeHFVbWNnMkxjMHpkVGpDbUhWckNYWnBIS19tblEybm0xQzdqaThfbGQyM0Q5NU16NjI4c3FDYjZBUWQxbHA5MGx4dk55NnlvN1BSWmttYmt4RE9UbF9QQmIwWVZPcXY5YXlsQXhCTEhF?oc=5",
       "publishedAt": "2026-12-01T07:00:42Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "enterprise-deployments"
       ],
@@ -185,7 +1433,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNUEVhZUNWWnpwZ0hqZGl6N1EweVd0R1JJRmhyWWwybkNaeEhxWVBfZkFtUGZJYVpJbld4UVFYaXlIS2dSOER0Wi1DNXJ4NFdfd0VuUEdYOE41OVRKOG12d3R5MTZQR0Y1aW5LVXRIWl82c29HLXdlRGstb29ReDhCUElQa29wd2NDaWdlV1lHZGZOcVFBS29oVzdnYV9rR0s2dDE3SDhOQXd2RUdHM1RJQWRWYmVuNWVCTDVhQnQ0a2lubzRhTzB1TEswcFA5NDMxdzZXeVl6SFkzaW5RN0hvVExFVmxidnBiUWRZXzFDMlBFbzY0dEhsV3BWcFNlY21DZ2NDNk83TDJjdw?oc=5",
       "publishedAt": "2026-12-02T01:00:00Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "enterprise-deployments"
       ],
@@ -217,7 +1465,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUVduTklOZW4yb0YzRVpxTDdOLWRycWxkWW90TTEtRldmaTZUREhXenBpMWhuOWVCeXY3STJFaUk4NmljMUFfa2N0SWdlQVdIbjMya0EwMm80a0hwbkw5QkU5M09JVW52YTFXUUg4Y2EzWjNQMEt3SFRaVkhSNURDcDBONzNMUjJjc3kwZWd2dWlnSmFya0JMczdpNkllczBHMkZMb0lDdFZVeWhiNm9EMUoyNXd1Uk9obnFaRzg5TDlqY1c0YWFGNGJkaE4tZ1J3Mzl0VzAzRHrSAd4BQVVfeXFMT3RXVGNMbmFxWnFEV0Y4WGY1RVphd214aDNocFUxazFPUnk5RFpuX2Rzd2ltTVdMcU50dEdTUFBJWkFIRWpOZUdYR3BFdXBiTUJ2M2k2TnVkWUJKaXlXZ3F3OWlPbHNWNC1KR3VkaVFlYjFfSFRWd2xhQXpYWjZvOVVsSzI5OVBFMlRSLUJ4M1hlNjduSEdGY2VGVDEwYUlLTFNDRmNXV3dkUXR2YnV4QUVLQUxsOVllbGN6ejhRdjVPQWJNT20yRjk0OEJxYXlTUDJkdlJvV2s1VGl4eGJB?oc=5",
       "publishedAt": "2026-12-01T14:42:34Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "enterprise-deployments"
       ],
@@ -249,7 +1497,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQUx3c3BHRF9obDZKMnhvNU5qeGNUcmRtTktxVS1HRjlIZUJmLW1NSllrZUtKNlkzdzBmLVNmMU9EWG1wdWJRM18zYW92MkEwOXFEY285MVFoLV9UbDRxRkRzT0JzcExHNUlxNTRFVVBTdnNnSkhBbVdNeWxZR2czSDk3RGVtdGJhbVZWQy1vOGxadDNER0VhSzE4eC1Eci1qR2hBcVd5UzNqUDYyZFltb2piUFhxUll6eU13NjhlLWdKLW8?oc=5",
       "publishedAt": "2026-11-25T16:14:00Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "measurable-results"
       ],
@@ -265,7 +1513,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTGdCY3E2YUc0ZGNnSHlpTHVrS2hGUEVqYzFnY3JGanJKTmxGVERJRkN1OTZwX0dPdkpfY2pUS1RrTmFaeV9QUFRXVE9TeklBekFBZmRrUnNoeHdvTk1QSFFpRFFlWTNhZV9EWEdyclNXSzlfcXp0dzVoUDVTNnRCakRwY2RmQ3hKdUN3MEV0VEFKTEkxLUxHOG9lRHpNSmR4Rm9yXzFlekJtdTlLOXBHOGxpRHZ5S1pIak1yVkJFbjZoUDhIS0ZST1ZCcw?oc=5",
       "publishedAt": "2026-11-24T10:26:58Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "measurable-results"
       ],
@@ -281,7 +1529,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOGMxZW9DUi1QOXoyd2N1Y3lnTTRBX25tanFkTFlNblVPSTU2YUhMOVBhbVc1em43bXNfRDlBWlpyeDRpOGh1djFGUGM1YW00a0RIRGYydHJJRGtlZGtKbURyTjIzd1N4OEZidTBET1ctVHJQUWxTZXBuQkZ2czFtakVjUHZDT05UNmpCYXlTOWFmOEo4Z3AwakFnY2Y?oc=5",
       "publishedAt": "2026-11-17T08:00:00Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "measurable-results"
       ],
@@ -441,7 +1689,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcm9lb0N1dTVQY3lvbUhiQTdhcHVodi1GUFVuQWpxU2x3UDFsVUlOS01hTGYwMUlSOC1lTGgwTHlLUGV2NWRsY0hldGtrLUVrNVFWbDRiYXVnd0p2STZocnRiYXFuaDlYckQ2YkUyZllLempPSnpnTDd2T0VlOUdpWWVDaXZYeHpBXzNqNTBUbU1VLXd6cWdjeXVtYV9UZ2FZSnJ5U2lDOHVBNWhoSlpZRW5TQ1ZDdXM?oc=5",
       "publishedAt": "2026-12-01T11:34:58Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "measurable-results"
       ],
@@ -521,7 +1769,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObF9tRFlzckZldXB1b2diSXRhNzZxbWVneW02NUZBZVpBTDcxU01rVjdTemJrcnU4NkdTR05fMXduYlYtbEpRZFBaUEsyQmU1NEJKT080dU91UzZIUmlxQTJHT19JdGFrTmhseC1qYVBwcVdpS3UyOTBFV0RJRXNyYw?oc=5",
       "publishedAt": "2026-11-29T10:00:08Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "failures-incidents"
       ],
@@ -569,7 +1817,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT0F0S042MGswT2lfTFJQd3hZTmdoU1hPZWhuSUVDNUhBdjRQTnRBWjJFRVdVaGNJeHVRNWN4M0hVUGVaNTVtNkU0ZFVOb2RQR2s4WkcwLWNFWXpIUEp4VWx3cTZIWFhWdWtIaUxlUlBoajhxSnZVU1VyWmJCYWItaG4wNENHMFdUTHpuS3NFcW5UUFVqczRxQk45Umh2Z2t0U25URUlMVUVjTGJ6Q1RidlFTbFlwbjlkT1Z0eEl6M3A?oc=5",
       "publishedAt": "2026-11-05T08:00:00Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "failures-incidents"
       ],
@@ -841,7 +2089,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT3JsaVpkblVmSVROSmJrQXdpSlFaejZyeHlDNXlZdFlVTWc4bnBvUW1oVXBROFJESmxjM0t2dUJndTQ5dUJ5T3ZHMXRHMDMxYzFNc0pIemZkblFSZUJhRmZla2I3Nmk4S21kcTBzVzIwcGlnYnRyZnR4REowUVNFSW9OYW1EZml1b0lGWTdRVWIybkF2YnVzWkl6WmxJSzJUNzAzTEdfbW80bUxw?oc=5",
       "publishedAt": "2026-12-01T13:10:07Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "health-finance"
       ],
@@ -857,7 +2105,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV2hGUFhzNm4tSTdCeHBSZ2phT3JXZWRpVzFpVTFSOGEtNnVwcWtxUVowY294aVFWV0ZTblg0eFVWR3gybGphN2lydjVZb0dqd1ZwM2MzMTlxRFpMQi1LU3NfZHpsaDJLVWEydFliVDlhWHlNcUZBRWdWSnRmNkZqb2dIOW1QNzdncU5LT2wxeXprQ3Z2aWE2bnVoRFN5cFkxR0UtZWhlbw?oc=5",
       "publishedAt": "2026-11-09T08:00:00Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "health-finance"
       ],
@@ -905,7 +2153,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XZDdnenlhN2ZxNjU2YllYbVZ2ZktsX1F1cEVKUVFRX0xmQjNIVUUxSVA1cldnV3VTNW1VSDZnVl9jUmtLdl9nNmU0OEhPNDZ3RWhjUDVPNmtKd2ZIb2lydk1xWTI1R1ZOWTd5UVVDS3J6dzBYdHc?oc=5",
       "publishedAt": "2026-11-09T08:00:00Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "health-finance"
       ],
@@ -937,7 +2185,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVjhRREw5R2pSclNsemVKRXkyMERwZHF4LWdJNllKclBrcWNaMTRjc0RKWUZJWWtTZjFHTW1IMDczeFEzLUEzSjZGSzdmU2tpV1EzZHpSVklrYnVPMkF4eXBNM2FKXzV5QkN4c1k0cjR0Q2hsQ0JSZ0pIRFlwNmJ5dHNid0NxMEo0OEhWTEN0N3FtNUxpXzVUNkVKYjlvczFobnNkbU5KdUNLeW0tdDNNdndhd2tXQU9XMTNOLXlzejd2M3FnRDQ2SVV1NklaRjBQb2hjb0dmNkVkLTdNMWRjN9IB5gFBVV95cUxQdXY0eThNVjNXODdOM2FUQUlTX2dpb3YydEFtMXhuek1hMmJzdmxBUlVoSUU4bDlyR2U2NFFPajBVbUphVWNUaVlDa3BqNjVrQUZ3U29icXBKVGg3blpEWlhfc0xzSHBYVDgtYnJ4ODBFMTUwZ1ZUVjVEZWtLSGZ4eWhUSzNXU0VaaVdGZzViZ3J1d3hNN0hrZ244bVlNNm5BQWU5bXFtYTFzeml5c3VCY0FLWnNsUi1ONXQydE12dkdfSzh3eFRCMkZPX1J3ZUhROUZObVBuMGN1VlY4WTJNTHVYcGNCQQ?oc=5",
       "publishedAt": "2026-12-02T08:09:11Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "health-finance"
       ],
@@ -953,7 +2201,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fR3psb1RQdlRkdVRHNi1tUWQ1bjk3c0FKSVJTdXR0UEp0MzZYMFNQMlhHQ1dwdWVFUXVWeFc1SDdfanZJUk9lZlczOFVzQzR1Y1hZQVNzVzdGVGhmQzhxSXZidEl2NFR4V3dUVkN0VUZBUWoxWkdVUTNMOUQtLUE?oc=5",
       "publishedAt": "2026-11-16T08:00:00Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "health-finance"
       ],
@@ -969,7 +2217,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNUGF1VXdGZ2hFUjRDNEk1WnlEREpwMU9JUlctUy1sUGlpeFRJQ1M5OVRZdWlLeFg2U29mQjdHa1c4Yk9vUzhGQlhDMlNUdWFaamJOR3NGYXo1UlF2YkpwMmRpeVlCVWpfS213WmJn?oc=5",
       "publishedAt": "2026-12-01T16:26:55Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "health-finance"
       ],
@@ -985,7 +2233,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDT3V1V3ZVOG51eThjVlZUamlmLURNSUNDb3otZjJpdTRsa19iRV9KUlpGcTJmakZ5b0R1aEJseFVwTDdDM2ZoMldtREJURVM5ZnNLaHZabTAwMVBaVkdkUm9aXzd4aG9CT0p4WE5LejJIbHNrdVkwSHlR?oc=5",
       "publishedAt": "2026-11-09T08:00:00Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "health-finance"
       ],
@@ -1001,7 +2249,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wV0s4c3dXTy15V2RROXZHdWdyZHFhbzRTVVhoeWtNaUVFQTFZUkpmNU1DWWstMjVCb1hIak1PdWNES1kyRDVjTjB1WkhHY1EwQjd0VTZvZ04xc0k3Vk1MaUhhSDJtUFpiV2pOZ1FPSHVoWHpIQjVSRk5ZNEJPbUk?oc=5",
       "publishedAt": "2026-12-01T15:10:00Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "health-finance"
       ],
@@ -1017,7 +2265,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ3VBRFRQTWJTaXgzSjRVV0pYd0tLcXFEX1FRVl9kaGN5Z2F4QlNRZnRacTFzdU94Sm1yWDhDZTc4SEkwSGpqVjB3alIydl9jSkNHd2pxMi00M3lzYjhPU29LQ0FqRklUNTVwbW1oLXYzdzJYU0JLSzhtejN5Z2RsQWh1RFQ0ZFBDdkl6RHJnQmY3N2NqaUVGNmhTVXpUZkh2Q3R2ZGZIenk2elRJM2c?oc=5",
       "publishedAt": "2026-11-30T22:27:49Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "manufacturing-retail"
       ],
@@ -1033,7 +2281,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGODRUNmhYOUxVS2U0N3VxM3FyZXQ0YWZNV1FKeHlNWWhubnc0ODVsUkZhSlBubFdnMmdvYWszY3E2YzVoUWxIMVNiZUd5WWRrTDljR1lhWUl5Y0kt?oc=5",
       "publishedAt": "2026-11-12T10:34:37Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "manufacturing-retail"
       ],
@@ -1049,7 +2297,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS0VfS0ZXRXloelhpT3hxX2ZXQUZ5eE9kMG1id0J6ZXZwdUE2TFNGZnN5ZFBBaVFnMXRTSEptalRZcVNVOWxZcWpyYzZGbTk3ZUd0d0VSSmEtSEtGaVoyM3I3bjczeURIdExZM3hyaFlCNEpiNE0tSHNGcEpUaHVTbm1hcWlsZ1hqb3RGZXVmUUVoc1VKUWxvWFNyWWh0elQ2VGkyU3ViWkxzcjh2U3NtLURjclZlR0VsQ2ViMFVENk0?oc=5",
       "publishedAt": "2026-11-04T08:00:00Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "manufacturing-retail"
       ],
@@ -1081,7 +2329,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53UFlDWDNpbmpRSXJsZ3ROOFlpX0F0Ymc0eXVYd2xnN0k0ZGh0aDZoMlU5ZHM3X014UU40MnJONXdNMkdLTDZyYnU5d3FKdG9vRklPMXRFRQ?oc=5",
       "publishedAt": "2026-11-27T23:34:09Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "manufacturing-retail"
       ],
@@ -1097,7 +2345,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRG00bzhvaHZ6NE51T3p3RjRIZlp4eW9ZUzhLT015XzNLcE1IcUFMWkw4V2VlUUs5RlpDR1J2czFlbnp4LV95SG5BNUs2VnozSHQ4Qzk5d2wzUVVrMk85UFVjVElobXdhVGNuZF9lNnNwYXAxRGZiN2dqbW84OUtGM2ZSTVVJRXlDYlhaLTM3am9MMVB2TkhmTkp0dE0zWHBTbVgzOFRIcF9nTFppSGNR?oc=5",
       "publishedAt": "2026-11-05T08:00:00Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "manufacturing-retail"
       ],
@@ -1161,7 +2409,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1YME5KUzFONXBuV1U4RHdMUHhmZDBJaXNRSXQ3MXNuM0tjVGc4c1ZRZC1YRGdYRndROW1KN3h5ZzdoeGtCSk9WdWZwYm02SjQ?oc=5",
       "publishedAt": "2026-11-18T08:00:00Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "manufacturing-retail"
       ],
@@ -1177,7 +2425,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hQlpzc1Bab1gwZjBydzBjSnkzZGIza25uSVh4RTdQS0o4ak5tX0txVTh0TF9vaV9uUG5XZ2hjRFRybXY0aXdXYW03ZGpacGd2MGxvamdXeHczZWJZUzQtSy1JTzh1dm5iSHgzMjBFNzhLTXlTanZrQlZENTY5bGfSAZMBQVVfeXFMTWFvdzZ5aThTZ1NmbmRRbzVsMHV6a1BqZEh0cXh2bEFCb2U5M2x2MzNqaUtsVkJuenNGYzBzRldhS2FLaGJVSGVHRkduWnFfblFXU3hLRFNWZC15dW1xRzc4RjNpUjZOQ0hKUnM2SUVLTG8xS3N1b25QaVVqSzg3SktBSzNxcy0zTm1JY0xHRHhvbENv?oc=5",
       "publishedAt": "2026-12-01T06:20:00Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "manufacturing-retail"
       ],
@@ -1193,7 +2441,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaNFNSTHp1LUQ0NzJTR0RKa3BDU2JwYUJJOTdBTXZpUWFWRk9lNXZmbDNnbUpMWmtybmQ3b0JOdHkzQUdJOFJHeWpuVkFKN2F4WmlpQl9LYVJ0ZVVwMmg3R2RQYzJBQ3VSSUZIcTlZOA?oc=5",
       "publishedAt": "2026-11-20T03:14:09Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "manufacturing-retail"
       ],
@@ -1209,7 +2457,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ21vN2tsVXYybDQyZFRJb2hDRWJjYU9jV1BkeF9iT3ZKTW9wQ2JLckhDdGdreXRtTlY2Q2JTb1dVMk1hc3Y4cHJrSnFMaXVXUEJIVVJodU5kdm9TWmV5czNTTHJrRVJZay1CREswVzBmekpLM2ZmdmxQdnRyVTlFS0lqTGJSMUxMUTNCMTZJV1k0VTRjcnZweS0tSXRXVTQyOGdFbGdXM3VkR0xyN1hESFprdENlRXhPbUNIanJPTnVCLTlSR0hNeA?oc=5",
       "publishedAt": "2026-12-02T06:49:33Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "manufacturing-retail"
       ],
@@ -1225,7 +2473,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tZW9GUmhqTldzVVVjR0hWV0JqaURoeWtqZU5HVzJzNklkazZ6dHM0d2FVVHJCalhHTF81ZjBBdk5hWGk0X0dnM0JLVFJpSEIxV2tCN25IMjk0Yjl6RmNyR05rc3ZzSW5zLUF1UnBB?oc=5",
       "publishedAt": "2026-11-11T08:00:00Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "agentic-workflows"
       ],
@@ -1241,7 +2489,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSXFtTlZoQ0IyMFU2M0REX24yN3FWYVppZnBHM3A3bHF5TVphWFp0X254WHc4Z3N6V2EzT1BSX1Q1ci1mekQxdkp5ZFJXLWZKSm00OWpmVVRuUC1vOU5FYzJTUWZWZkhIWkstOVpOUmc4WkVXSnNDc0tyRHhDQW1fVEhjcXBYel9JWDZ3TktyeXQzTUNEZnNPbjB5TDV0T1ZmRWwzTHNaWHF5Y015aTB1Uy1xSEl4M1BLVXpXdjBFR3oyaTI2aElYamQ1RUd2OE1jdGR3Tm1MQnRqeW5XVnc?oc=5",
       "publishedAt": "2026-11-12T08:00:00Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "agentic-workflows"
       ],
@@ -1257,7 +2505,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54XzZ5SHEwTGtNNmlkUFhmX0tjNW9lN3dRS1Npa0s3bGZKRUJYMnBlOFh5MGRxVnM2U3UzYnowTVY3UmxKaVJ2OElndmRWSHdhaURmOV96TExSdXBQM0FHOWlFUkQwazJNaEhV?oc=5",
       "publishedAt": "2026-12-01T11:15:00Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "agentic-workflows"
       ],
@@ -1305,7 +2553,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUFd1S0tKb0xRNEJaUVZMOWM3Njl5VUl0VTlOZU5qbFRWTjFuWEdMNFFhV3pvby1ERTljbWdnaHAzWVZ5SU5nSnp4eTdJMGdiZzZnOUxBelJ6eEoyU045RmhXWF9BZVZGenM5VldPVVY1eVZ6VVlmVVYyaUVFdnMtaXhibldpRHBOSU4xY1o5SjlET0lENXRuOXRtX2F1Mk9ua1gxT09EcE9BZlNHUXhXWtIBtgFBVV95cUxOeFhUYW9WVXVLN3dMVWY0U0ROazRWcE14ajJqOHpPNklMTEZFRjVSaTJLeW1NTWNEanRjUklkbGxLRy01aUJrZXVTWTFYRXA4N0FPMG9NY01VbGpiSlo5OC12bEtKMFVPUzJ0bDdhUzBBYkxYeGVYV3JHQTBPN3dJSm1yZGlCRlhDZC1pQ1dGRUg0YjNfcW8zUEFBMnFGMUp6X2pUVlFxVTNNY1VnQS1RbDNteWc2dw?oc=5",
       "publishedAt": "2026-11-05T08:00:00Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "agentic-workflows"
       ],
@@ -1321,7 +2569,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUjRBQ1hDSWstN2hLMEVMT1BVNUFWdFZsaW1DS2FoeDJ3NXlwQUdHUVE3NUx6M3BXaE14Rzg3WTlTVmtIU1VNUVlYVi1CWEZkczhvR0YzN093WjhyOGs2VEYtbEs2cUE1QnRIWUFJMmQxSDBPVU9MSDNnWk9XQlZ5czZWaXo?oc=5",
       "publishedAt": "2026-11-12T08:00:00Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "agentic-workflows"
       ],
@@ -1337,7 +2585,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS0k4ZERTOXN1QkVIbGFNN0FqOWdVYkNZODVOdFFzcVNtQ0hwY0V5UFI4VHB4c1E5czFXN1FjTDNJbVZycFpDVjdZYThOZFNNb2N2VUJJS2RIaWlPNXNia0F5bi1MT1lWUHNTU0dieXNJMGtOWDM5dFpSSUFIbDRnbGNYNDhGYWU0RXZBcHZob044YnNmcG9Mb2s2T3ZSVWkzeTZvcGd1eUJpMGxv?oc=5",
       "publishedAt": "2026-11-12T08:00:00Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "agentic-workflows"
       ],
@@ -1369,7 +2617,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeWJrVG9vVktuUkpyZWxOS0lqUmpPRGUyRlk3dUJxXy1oYng5cFRZTGhUelNaa0lCdkxEWUk3QzNRNWxLakFHTUp6bUFhMENfUnpHQWY5bzExVEUzUXR3M3NKVWNGODB2Zl9aQktpbUNkMzFpbmJZRkFNZkd3ZldnUU0zTEM2d2FuUGpkSTlHRmVHaFNKYWEzcmpCVUpvY0ZIOG1WWU83YXJmdjF6TVhHSUN4XzRLb2dGeVo5M3Byc1JuNWx0YzVHQ2tTeTdEZnhGcGxOdWFtVGRmSEY2aWFEOGpEdHhEYkZodVhodXFn?oc=5",
       "publishedAt": "2026-11-10T08:00:00Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "agentic-workflows"
       ],
@@ -1641,7 +2889,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZWZiSzJSV0RBTWhXUDY4M29WZHJTTjlkV252TE96YklmOVFGNVJiczBaVEVHclBnVmRQUDdFN1dzQTB5ZF9tbUI2a0ZrYmNMSGZ6X3hOUFd4T1hlTG5WTDhPTTQ2MFNsMzhEZnZ1NlphNGZ6cjMzRzc3TEdlOTdJb25ka29KUHdETEFOUUJoSF9SbVdGVDItMUp2MDRLbzlLQ19SUU9hTG55V1A0VmxMY21pWWhhQUxqYXdVbw?oc=5",
       "publishedAt": "2026-12-02T06:58:45Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "agentic-workflows"
       ],
@@ -1673,7 +2921,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NSGIxR3RLZ2d1bkw2bUt4V3hsNlYxNTNXRXFOY0k5bEpiNGpDRmt0ekxiZklRMnR4em1PN3Rmc3FzaWtwNl9pdkc2bXNFTDZpV0xISFl0X1ZkZll6RDc1aEpQbnBNR2tUNTdhOG0yNk4xcXJFVFdFaWxqTmxNdw?oc=5",
       "publishedAt": "2026-11-18T08:00:00Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "agentic-workflows"
       ],
@@ -1737,7 +2985,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObWNiaGZjS0Npc2hnc2pHcFJjYjY0dGc1ZS1OSkV5cjBLUDIxb0VhcTdZRUtlNlBLYVpoVTlLZkRqYmdUY29nRm5XWXQ1QzlUX09XNGRScnhDQ3FvSWo1VmRNRThPZC00UWl6UHJaWkxfNllUWUxrRk5NQ09IXzRtMU82ZjM1UzhpMkV2Rm12ckZwNTEzV1N30gGXAUFVX3lxTE5tY2JoZmNLQ2lzaGdzakdwUmNiNjR0ZzVlLU5KRXlyMEtQMjFvRWFxN1lFS2U2UEthWmhVOUtmRGpiZ1Rjb2dGbldZdDVDOVRfT1c0ZFJyeENDcW9JajVWZE1FOE9kLTRRaXpQclpaTF82WVRZTGtGTk1DT0hfNG0xTzZmMzVTOGkyRXZGbXZyRnA1MTNXU3c?oc=5",
       "publishedAt": "2026-12-01T08:59:02Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "agentic-workflows"
       ],
@@ -1769,7 +3017,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQy11amhEX3RnY202WjgwWHVGY3RYZ2MzVzFIdkNSRXQ1Yk5ZU1ZnUkJRUzlfb1YxREU0aWpsdGs3d1dWU2x2cExmY2MwY19FSVlmYjV5OHRJSWlKVWExeEw4ZVZMTGFvOG9ob3VJUmZ3WEt5N3Rabk1waXEtdl9yMUU2aTRpMDI3Q3JLNERaVHFvSDFpTm9TSl9sTS1YelRVQWV4M0dQbV8zLUsyYjEwZ253S1FkYlR3?oc=5",
       "publishedAt": "2026-12-02T06:22:23Z",
       "firstSeen": "2026-12-02T10:59:55Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "agentic-workflows"
       ],
@@ -1849,7 +3097,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRTB4S3VBRVA3WENNZUk5YXFrdmhkUFFyT0d5ZDZFekZXZkcteUx0RlZqX1YwaTdWMWlXVnc3TGVCRVhOTjhDcVd4ODhxUUc5LUhBem5ueWpSMWpGQnN3RVZ6SE9SYUlBREVOd2xUOGZVam95eGpET3BfVEtiWW83YkpMQ1JIdVdndnc?oc=5",
       "publishedAt": "2026-11-12T08:00:00Z",
       "firstSeen": "2026-12-01T02:37:38Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "enterprise-deployments"
       ],
@@ -1865,7 +3113,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONWJXVGg2Q1JYT2xWTGg2bzFqWVEwQnV0SmFaRjRyRzJXVkNhblhIOUNyV2EzdkZ0RlBERzh4UDV4UjB3Qkk1WUpYTGNNTlF0Q2xfRlpDR0dDUWVsM0c4cXZqV2NUdkJlcTByN1N2OWwxUk1FQi1iMWMwU0l1Z1diaXFSTEpXY0FrM2ZZenVvUTNLZU56YVh6c1NGQS0wR1U?oc=5",
       "publishedAt": "2026-11-30T16:42:44Z",
       "firstSeen": "2026-12-01T02:37:38Z",
-      "lastSeen": "2026-12-01T02:37:38Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "enterprise-deployments"
       ],
@@ -2009,7 +3257,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPajdlV1lRYzRicnlleDcwOVlmOEt0bENNSXRBTUZSSDdvM3Y1UE83NDEyUF9pRTd2c0g5UjFEMUtvM0E4c01pQldwa1M0ajBFU21Wa2d3a3pFTHJxcVItY2V4SnlFVktoX3ZUSXpGRWZjd0JmU3V5LVNCZnltYnJWeUFfbU1NTTRRdEVyMkxhdWFDWDRVZWpzbXdMZ2swakZqV1ZoLWFjd0ZENUNkbW5yNWdUbEZRaWpsSWpwY3FfeWxMd0pESlFSeW1EQ3B3TmoyOFpEZlZjLW02eVEtU3dLZEJjd0UwSkR5N2hkR0laWGItcWRhSEFZVzh4WkhKWHZoSVc5Wmp3?oc=5",
       "publishedAt": "2026-11-30T10:04:32Z",
       "firstSeen": "2026-12-01T02:37:38Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "measurable-results"
       ],
@@ -2073,7 +3321,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeEZFLTNQeGZkRkwta3NubGxNalJIbEw5aVI3OEp2TXhqMmJPRXJpVU1Yc1EySWhOeXZ1d2FvQ01uVC05TlExdjN0OXc5VmNFbXBXU1BvaUZXVTBwTFFlQW9MbEdpYk1fX3ZmUm45VW9LaTNrXzlJQ2Q2M3dHc1dxbVM4cktQY1lBT0QxS2o1aERIQnFtNU1WSEZNbW15bG9jRy1zY0NlNk9JcFVpZVM4TzdSbHpCaGxQc2RHRGtNUS1YbERXZGc?oc=5",
       "publishedAt": "2026-11-17T15:58:56Z",
       "firstSeen": "2026-12-01T02:37:38Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "measurable-results"
       ],
@@ -2665,7 +3913,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HY2RXNTRHQjBmQmxLRWttcjA5MkhlVHB4ZFpkemJQVHpJTjROR0hsbk9fbjczdkh1YnJkUEdmUTdlOFpRa2s0ZnV4RGFoSHR4QkF1Vk04OFZXQW1VNDNDblJpNzA0M2RQOTJ0ajVZVUxvZw?oc=5",
       "publishedAt": "2026-11-30T07:16:04Z",
       "firstSeen": "2026-12-01T02:37:38Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "failures-incidents"
       ],
@@ -2697,7 +3945,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQlJuM1NaYzRhUEMzQ0pVYXZ2ejZfa3A2WjZ6VzBxbko0dFlMQTZhaVBLRnBBeDdmcl9DT3FaTUYyY3FJb0U3MlZMR2RxNTBkTXpUWWJjYk44WFF3azNMZWVzbFM5b1FVTWxDRy00Y3lEeldDWW5QX1BMTzBZNEhWb0h0UnE1S002cDRFSVFxVk9VSDNxLTlqSjNvUWJBc1NSWWJrY1gwLW5reXllNlJQeldJdnZHczlRekVNMlFTWnVwQXZaOWd1ZGVWbHNoeU1PZlI2c3Z2Yw?oc=5",
       "publishedAt": "2026-11-18T08:00:00Z",
       "firstSeen": "2026-12-01T02:37:38Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "health-finance"
       ],
@@ -2953,7 +4201,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVGVDdXZmS1ROOGRraFdxcHBjZDB1bnRRd0dncWRsNG40OFdsa0VXWlFyQ3ExQld0M1NoandTbmhJRjhCRHJNVGJ5MDJEYjQxOFNIODlxb2szeUUyTXZwSjVTRE56bFNMWWd4ZkdhcC1DNWNCS2xsNkpvX2wtVlMxUA?oc=5",
       "publishedAt": "2026-11-02T08:00:00Z",
       "firstSeen": "2026-12-01T02:37:38Z",
-      "lastSeen": "2026-12-01T02:37:38Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "health-finance"
       ],
@@ -3017,7 +4265,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQN3l5LWZxRXVqOHAzVnpLUUl0R2g5UjBfdmlxNi02QldOQ2VsOHd0N3RNS2hvM0U3Q2ZQUy1ObFJhSXEwYlVoakQ2Vmg3TnhhcE9sMGN1Q2dfaUFlS3FPdW1yOGtPekVDQjRNQUR5bkJoYXhJcklINHhaZUpuWjh3LWVfY1pyOVBIWlRsalpDdnNYTlQwT2xEWktiQnB5YkJuZXNfaXdHWGc3YV81VllJZlZzVnB6dFk?oc=5",
       "publishedAt": "2026-11-16T08:00:00Z",
       "firstSeen": "2026-12-01T02:37:38Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "manufacturing-retail"
       ],
@@ -3033,7 +4281,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Mbkhabjc0bUxmVjNhWGRQOG53aVZXb25fQnVKOTJUVEhFNnFoZ0Juc3c1dkNpMHNfaE1KNHNmeTVZaTgtd3lYZHNKWGEwNXpMYm9pNzdHYnpBSW9VbF91aGN0dXlFQURjTFU3OTQwd2hFLVRk?oc=5",
       "publishedAt": "2026-11-30T14:00:04Z",
       "firstSeen": "2026-12-01T02:37:38Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "manufacturing-retail"
       ],
@@ -3193,7 +4441,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYU56U05DRnM0VkdnejQ4S2Qzby0yajJITV8yN3ZZMEVXTnZtZ1hMb2Z4NHRXZ1JIdmtoSDB6VXJYU1RzYXZQWk5WclNmRHlEWWpTUlpYcXNuWHlaV1pEU3laNHY4WWItLWZiY3RfVXQteHdLY3kwSFZ1LVBaTWo2Z21fUHIzRE9GRTBaRFNnb1lTajhGYm43VQ?oc=5",
       "publishedAt": "2026-11-30T13:15:56Z",
       "firstSeen": "2026-12-01T02:37:38Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "manufacturing-retail"
       ],
@@ -3225,7 +4473,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR2dRNWs1OGlzMmx0TjhnU3Z3M1JmZ3UySzZ6LTBMWVUtUkZCU1VPbWFicjFsTWY0NmludFlwNUpPb1FjWjZRdUl0c2hJR0NRVFJZdGlSSnp6emQyV0pMR0NxSDJnaU01Rm1adkxhblFfcXQyVUszVUszNmlxZWtvcVVDaGRLcWYyanpYbFdRY0dhWHhvRk9RWHFFMUdLOEV4U2F4SDlqTTFkLW1wQjVTMEJteXdCRlRj?oc=5",
       "publishedAt": "2026-11-30T10:06:04Z",
       "firstSeen": "2026-12-01T02:37:38Z",
-      "lastSeen": "2026-12-01T02:37:38Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "manufacturing-retail"
       ],
@@ -3321,7 +4569,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOHQzSFJ4U0VYMldwYjhnbDZFMnFaRkM3eVZyX0NBV1Y1WUlxQjYyTF91YW81Uld4WUt6empiUlZOU2Z2VHc3cDd2YXdTMHM5b3NkTGtYRnRZbFpLX0hkdWIxQkRTYk5KNEh5cVZUczRzajFvSk9XMEZ4a01xaXRpSXF5eTNleHc3VzMxQ3dfN0tOMXd5TWloTUZvUGloVW5vTnZZRVRxQWhtU1F3b1RmamNaSm1NYkFhVU1OYkdBOGJuRWtH?oc=5",
       "publishedAt": "2026-11-10T08:00:00Z",
       "firstSeen": "2026-12-01T02:37:38Z",
-      "lastSeen": "2026-12-01T02:37:38Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "agentic-workflows"
       ],
@@ -3369,7 +4617,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wb24tUU9STjdISS1QSHkxVzdZbi14V2ZnRl9kZEpvZGQxMDl1ZGxPMFRfdGhrNFNVUHNKYXpxVnFMNEdKbm9ESlpGOTFvTndBOExEek1JNFlxTEpXbEVYc0NkOHE5dHZjVXUzWmtwbkRvOHVCOEVGU1RIdw?oc=5",
       "publishedAt": "2026-11-20T11:40:00Z",
       "firstSeen": "2026-12-01T02:37:38Z",
-      "lastSeen": "2026-12-01T02:37:38Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "agentic-workflows"
       ],
@@ -3385,7 +4633,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNak1LVkNWUlZGb01RVlNhaHhxd2FuN19rdU5hUGtBTDZIT0dHbTdjTkduTGNfUFhFWjJxbkxMU29WaEJ0TW5ISzZleWJGdmtqeW8tVmI0TFZQcGh3SVVWbks4QzlocGEyT0NNTmM4VGRSOHR1clIwLTdNVFdXUjRPUF9hZ2FEYlc3LUt2WnNMNDZVVXpLSm9Ld1ZyM0Q3YkNCcHgzSzBB?oc=5",
       "publishedAt": "2026-11-18T08:00:00Z",
       "firstSeen": "2026-12-01T02:37:38Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "agentic-workflows"
       ],
@@ -3417,7 +4665,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWk1kTUhzYWxBbVFYczBiNVNZS3d5QXNFSVB1WERyVFpZTzQxSzVpQXZjR0M2cUxoNWI0bmNYVzJORUxUREFsNFpwR1Q4WVEyZm5ZYU92WUNnbVNuaFhYVUw3SG1HMHB5eUhTSm1QakRqdFc0OEZNdUZGT2p2SlN6bQ?oc=5",
       "publishedAt": "2026-11-20T08:00:00Z",
       "firstSeen": "2026-12-01T02:37:38Z",
-      "lastSeen": "2026-12-01T02:37:38Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "agentic-workflows"
       ],
@@ -3481,7 +4729,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcTVBaURmOUxCd2JjcmNwLWJHLWIwS3E5REdiTVd6ZzJZWHhsUGNYUUd4Rm5SN3FpczdFX2dad3QzWWI4M3liNWhZSTZGWTBCbXpmUjNiQWRHbFVfcVRxRnhOekUxRWd2UWJoS3F0TzQta0FpT2ZqZVhNVGRNaWNRNTVQak1SYkdpV2xIdVVLWXJOMkY4UW15aFZtY1VTRHA5a05UcC1ldXM5NHZOYWFVZHlMVkROZjBZMmgwQlZYUHIyRjcxVTYzS21wUVpuakdFRFBLc242SjhBRk5tc1p6R3VQZDF2aUpVeWc?oc=5",
       "publishedAt": "2026-11-18T14:00:00Z",
       "firstSeen": "2026-12-01T02:37:38Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "agentic-workflows"
       ],
@@ -3497,7 +4745,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTHk1VXVYTTRzLXhCamg2UTE4Q2JkVHRGZTVEVnhkU3cxZkktVVVGeHpVMXBrTTNSVUM1VDdpeDM1RVdWNHZ6dzRxM1VhaV9CWlFfX1BDM0s1d2g3RDA0ZUhzUlVPWHZFdDZxYWdXNzBlRVJMV0s2VF9tMmtnTk1Qd2o1cXVOcWcyejFmLW9MUHdpQms?oc=5",
       "publishedAt": "2026-11-09T08:00:00Z",
       "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "enterprise-deployments"
       ],
@@ -3529,7 +4777,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPMVdmakFESVgzVm9MMWNWelVNSl9pY2hUY2pTMUlMN3k1elRoTkxHS3gzZmF0blR0dDVuQWM1TmtJTzBkdElwWkdJSm82WFloY01sNU5VMEJFWEY1ZE5qVndPYjZHckwzbGhQRGxubFhYczFwdGtyenFZZndNdnlXdFVuMzFsdXZ4YXBPS1hvam4wWjE1VXl5alhaaWdiMUFnT2FFYnpDUlVmTDVVVkxockxPTHEyNFpDZllwUGw5TFZYeGdDeG1wLVFxaGktZ1VNLTc2VnFtUGdFNVBqdHhxV0xhUDl3WnJDa0tsNlVwZ0EyWUVaVW1RZXV5NzFmZzRMOU44WG9yZw?oc=5",
       "publishedAt": "2026-11-17T14:00:00Z",
       "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "enterprise-deployments"
       ],
@@ -3545,1255 +4793,7 @@
       "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBabGV0dnBGZUtYTnQ4UnZ0X1BySGZOT2poSVhHcnJKYUhpVkpOSEljZjlCUXJDTXp1VGpXSGo5bXRmV3daNEJwdHFWUGo3b3MyYlVSVm02aW1IY1VScnpRaDZiaTJJRGZUbzR0TmdoRFNjTm5HWFpHVEJ3dnVmdw?oc=5",
       "publishedAt": "2026-11-02T08:00:00Z",
       "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-c59cf58b6463dfd7",
-      "title": "Cars24’s AI venture Deployment Inc. explores $5-20 million external fundraise",
-      "publisher": "Livemint",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOelo1N3hrQUg4WmYtRnZkQkJwYkVpRzRLYWJuX01tdEVadUV2QjMzbTEzTmstdGpOLVZFb2UzZjMxU1pKWGw5UUVVZEFGM1RkdE5TSXRBSlBtNE1MYWxfdzAtd2djM0l5Ynl3TThJME1CWGpMZ1ZFUnBvcjVSWmNweXRiekROUVJubmEtcV9wSEZNNFM2R1A3RnNaMkJld9IBowFBVV95cUxOT3RZUHFzbE02d3p0d0xqdnVScE1QSjZNYXdyTWh1cjBibDJTQ2NTZW05V0ZYaW1qQnc5U29lRmIwd2NoR1A3MFJNSktVNm9xRTJxWV8zWEE3ZUxNcy0zZS1reFpHYVoydlQzVFNSUWh3d2FtVGV6bnl2a1I5MWRndENHdXVQVHZBd3h3Y25ZT1hMM2F6MkNLelBSV3hwZEtpLUpn?oc=5",
-      "publishedAt": "2026-11-29T14:43:41Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Possible measurable claim — locate methodology and denominator",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-90afec411d2812e9",
-      "title": "Companies are not saving money with AI, Gartner finds",
-      "publisher": "ESG Dive",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbDNaVnJ4VVRaT1Y1b0VsRUFoTkJ4UU9Dc3ZFbWRLckM3UDZNM1MxZU1ub1dldVVHTlBDalRCZW9YNGdCMWZpeDl4empRRE1NRlNYYy1QZ1AySmtaeVoyallqNk1vUVQya0VreEkyOXNpM2c2c0Z1UEZjSGRianBVTg?oc=5",
-      "publishedAt": "2026-11-04T08:00:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
-      "sourceQueries": [
-        "measurable-results"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-1775f63e8bec0e9a",
-      "title": "AI productivity gains to slow headcount, SAP CFO predicts",
-      "publisher": "CFO Dive",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR0daeXFxLWlHSnpDQ3N0RU5MUm9VaXNpVXU2YW5PSjJUZWFMaFl5VTlzNGgzZklCRDhNZnNzYTcweTRGaUR2UFh5RzNIczV2TzJrdWFhekxhbWRTcTgzdWttcUt5QjlrN1VEYmhSczJXcDZMbzFReGg2UTNDbm9DcDBlZXV4akNSVkIzbnJDSUVsUXVU?oc=5",
-      "publishedAt": "2026-11-23T21:38:12Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
-      "sourceQueries": [
-        "measurable-results"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-60cf244e8139cef6",
-      "title": "AI helps humans ‘remember 35,000 decisions’ a day",
-      "publisher": "London Business School",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kTG5tRTY5cmhoS0VlcnhuQzE1dmV5OXBoa2I2bXduOGQ4bkhEUlhrMl9VQjF6WUp2b3dkOU5ubWRqWXFiVDlTa3h2aVR0WFk4TG5aREtpcURSQmc3ek0wY0huMHdFMmZNNVVB?oc=5",
-      "publishedAt": "2026-11-12T08:00:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "measurable-results"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-471ac629a4ab1e4b",
-      "title": "Learnings from Earnings",
-      "publisher": "Goldman Sachs Asset Management",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KR0NvMWptNXZ1VDZwVWdzYjdUeWdGZU51Z0tjQllVWTlTXzFkQjRxMEd2OHU4RXFfdGZrcnAxYmlocXRLOGRrWWNJMWdKRE9qYzV2NERUdHJ6WG1sNVdqN2FLYnNiRDlmR2hUMHBrLWZjV3lsZ1pJRjk2bDhlQQ?oc=5",
-      "publishedAt": "2026-11-10T08:00:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
-      "sourceQueries": [
-        "measurable-results"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-deb72f6d63126936",
-      "title": "McKesson Credits AI, Automation Investments with Improving Distribution Performance",
-      "publisher": "Distribution Strategy Group",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcEVpdWdzT3cyLTNqdnZRZjdGSzAyaXJBYlJRMTJtbElXNjZvdVpGc2FwOUE2dG03dHhOQkNENlhqUXl0b1VOdkRsMEZURHZqZjhMNGpOVExFRjY0aUdINXpQQS1BbmlXSzZiRWdmVmp4eUpoUkxBODVVdXBKZXQyR1pCbHpYQzNIaUdieUdYdmM4eUgydU1kOW5KM0VCdlA5RmNrRTF5NEo3RTNTVmVxSXd4bTdFWkgtOUJ6M3lWSlVIdw?oc=5",
-      "publishedAt": "2026-11-10T15:04:40Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
-      "sourceQueries": [
-        "measurable-results"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-f20cbe20b4eab613",
-      "title": "AI productivity gains should be shared with employees",
-      "publisher": "The Business Times",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbkF2RktZcmJYb2FsTGtrQVN4YVBEaTlYSGJNOFdVY3I2ZWdmbmdURndJRGVmVlhoRjB5RWR0LXNpOFVOR0UzcjZkUFB6NUU4S1Jldk8wTm1mRENrNXE4VFhWbmlFcGpwVndkVkFqUmg2ZC16TlViV0taaFFjTnRfTmY1c05sNWItZmxmc2toRHlSVTladzFXYXRvNGI3aE0?oc=5",
-      "publishedAt": "2026-11-05T08:00:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "measurable-results"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-91950fd5f04b5cf3",
-      "title": "Just 16% of AI-using healthcare organizations fully document model checks after launch, CHIME finds",
-      "publisher": "MarketScale",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQclZkZFM2aUNORF9XdC1TU0ttS2VPLVJUeWU5T2hHbE02MVZ4VnZDSk9UUVIybGpCd0poWG5LTHdQX0xPQUNYYW5HOWNtVFZLc2xlaDl4c3R6MXk5eXJVS3RZS1VvcGc0TDUwSmhkY2RQLTZpeFZjb1BJcU9aU3VJUFlScHF4MlVHRndPWXlNM3dmcHZmU1dpa3FqWERRUGVTWDN6QjQ3eDc5LWd6NTRnVS0wYVdlTU5KZmJ3X1czNF84Z1NtSFlsb0ZFVGpfZTNOT0c0?oc=5",
-      "publishedAt": "2026-11-16T08:00:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
-      "sourceQueries": [
-        "health-finance"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Possible measurable claim — locate methodology and denominator",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-529c18a109a5e227",
-      "title": "The Rise of Agentic AI in Banking: Use Cases and Benefits",
-      "publisher": "Oracle NetSuite",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaU1WV0hhLTlUYVBZRzZaZ1lldTJJNTFzcjNJREV4SDVxQ0tybWRyWVAtdEtzMkJxTkRXOXRDcmJLdDRhZEZfY1B3dmJmNmtpQ0ZFV3RIS0pYLWl4dEFnNHlJcTIyb0ptclRlaFVON3o5Xzl4bjlHNWdYNy1UWEMyWW9mQUducUVVNWJvNUVVbU1xU3FmcHBOYndQVQ?oc=5",
-      "publishedAt": "2026-11-01T07:00:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-01T02:37:38Z",
-      "sourceQueries": [
-        "health-finance"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-cf501b8ff5813d1e",
-      "title": "Outside AI Agents Are Locked Out. Software Vendors Want a Toll.",
-      "publisher": "AIM Media House",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOak9hSGZQVzJacllDa1pGYzZxaUwyTkJLMzk2c0Y5dzd3VHlpczA3X2hrcV94WlBvVkotYmNNemRuY2laUkhwOVlXdG5aY3E0b0cwN2g0U0IxUjVqS1ZGM1ZsUmlYRzJEaS1vRFJaOFZ6UkI4OVNxRXBiOWpFR1Q1c0FOS1J0Rk0yakYxMm1TSXJjb0phUW1qaTZqcw?oc=5",
-      "publishedAt": "2026-11-12T08:00:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
-      "sourceQueries": [
-        "health-finance"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-0872ed862444c7ac",
-      "title": "African banks boost AI spending",
-      "publisher": "Africa Business Communities",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT3YwUEdCcUFtWC02TUJCQWo0eEtsdlJaOE9obkRkT1prellnZU9zbjZYeFJWd1o5bG5nblgyWFNHdlhWd1VzQUhpT1l0WnFHTG1jRGM2Y044ek5GYlFBbEtpRS1tLXVVTWNuNElySTJYdnFYVFRFSVE4TlZFT1k1OGtuTHE?oc=5",
-      "publishedAt": "2026-11-26T04:07:41Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-01T02:37:38Z",
-      "sourceQueries": [
-        "health-finance"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-09ddc063c52e920d",
-      "title": "AI-powered application development — Forrester report",
-      "publisher": "NTT Data",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOS1RJc3VsdjF5VURDNmJsWUo5YzBWVFFPaDRYSmNXWTVNWk1GWTREVHZEeW9Mbm9TdHhUMHhPdkxOTnBYa3lXU2M2SUJEQ1NZSWZwOFlFdGVWcm1sdUR5RkpxYXRJOVhLaDY5WFNTTFloR2RoNkxacVd6MURNandBWmRRa3NnZw?oc=5",
-      "publishedAt": "2026-11-08T15:49:14Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-7199d06c346da30c",
-      "title": "AI Agents Take the Grunt Work Out of Pamarco’s Close",
-      "publisher": "PYMNTS.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQW4xVlhURmRncFQycV9oRWFPVGhySlV0LThiQU9FT1ByYW9qclZUd3BFaFlMNl9WMzFnSzQ5UXFsYkNhVG1mXzhJaXUtM3Z0eXF4TmU2VzdvbVhnSkNpWldVeTJvU2UtbVIwc1k0UjVueUdDVUFSMXV3MW1XeUVSTDUyM3VxMmNwTzkzUjFVZGJwM2Uxd28zOG9WS0xXVUNMbDJnMzNUWHFLczFFaEE?oc=5",
-      "publishedAt": "2026-11-02T08:00:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-01T02:37:38Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-afbe3e0f24bb2413",
-      "title": "Industrial Study Demonstrates Multi-Agent Architecture for Smart Product Service Delivery",
-      "publisher": "Bioengineer.org",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbTA4QmtQNmtHejJrNE1La1J2QWQ5dTkxaF9jNlUyZ3hXd3FWRFAwdnJjSUFCbHA0cU5RbXlMdHZ4ajRmYlhzS2pEUWVUQ2xodm5TdHpsTzJqdlJ2TzhSc3VEX3RRR0lLSmMxQTJYMlhUcWJoQjJJTGtzbDlFZVRjZVJEdnBvWU5Mc2l0bkdUc1FWcU5LWnhOblM2ZUlZYUtfb0gxNFUxZWQ1VXBzSGxtNUtlWXQ?oc=5",
-      "publishedAt": "2026-11-23T22:16:43Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-feb09aebfeaa7d51",
-      "title": "Bynder, Movado Webinar Focused on Where Peak Season Content Operations Stall",
-      "publisher": "Retail TouchPoints",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTjBHX3VEWVBMa21uazdPRkVQVlQ4ZVdjRWRoRnFHY0lDZ2IyQnJFN0tfME4tNlNfUlN6bkdDamN2VzhyT0FzLXBXeUR6UnhBSXRCaW5RQXc1SEJTcEdUUHFfNi1kaThydGdZdnU3aVg2Nkd1SVYybTlJeW55VG1oQnE4S1JEazRJT25Lekd0LWZ1LVBLc1ZJOTgyZzZqZ1NuVzNudEVzNFhHS2FJV3RxbXlPTkctWHdhR2U0YUkwMA?oc=5",
-      "publishedAt": "2026-11-02T08:00:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-01T02:37:38Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-b869ab59e417bb85",
-      "title": "Mexico’s Data Center Boom Requires Sustainable Engineering",
-      "publisher": "Mexico Business News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMTJ3ZWRRZFhMa0tLdlVDS2ZQSHc2UHBNV2NDa0FhNXFxQ0ZHZlRjR2xzcVRVX2o3dC1Lamwyd2gxTFRLb2ttem5sQ19ObV8tQlB3VlRDaDEwRU4xbUpucGpGbjBMbTlvNEc5QXMzcngwNGhjc2JMbkJnOXZmTktqRms1WWtHbzI5eUp5S0M0RGNfdm1uYWtHbzJGMnYxbWItdXh0a3d3?oc=5",
-      "publishedAt": "2026-11-04T08:00:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-01T02:37:38Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-a5db7f7954135ac6",
-      "title": "Small-Format Retail Marketing 2026: How Smaller Stores Win - Everything-PR",
-      "publisher": "Everything-PR",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45X3RtNnN5Xy1qVjJHOWlmbWdOZzRZWmVrS19kNVRrS09LS1BqcU92M093VV9LaUt2UmNKQUJYMWFvUXRjQUF4M1FqZG51S3J1bEVldHdKZkpJdENmX1BLMnZTc01TZw?oc=5",
-      "publishedAt": "2026-11-28T11:30:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-8bf1e6cac6eb35d1",
-      "title": "Best Agentic Commerce Cases: 10 Cases From Amazon to Walmart - Everything-PR",
-      "publisher": "Everything-PR",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Kc1BOc054VmtYTUpGWHI0QUtiNzdCX2RBRVFONzktQzRRang2X3BqbGM4a0stYU9uTEtGWGpUTk5udHJ2eXhnSm1aQXgwdUhlVkduWW9YckdINDg0Uy11RENkWQ?oc=5",
-      "publishedAt": "2026-11-02T08:00:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-01T02:37:38Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-f758464a9b94dd96",
-      "title": "Meta's 'Muse' Moves Into Shopping: South Korean Retail Industry Seeks Joint Response to the AI Purchasing Era",
-      "publisher": "BigGo Finance",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95VFVyX2tZQVhhM2xHRkJiQklLQ21seUJKV2tXdXJTOVBfMHJUWDZxNDBPbWEtUkthUXlRMWVQeDZhdHc3MkhkNXZQZ3oxSU9DelEzNkN0SUZEWVFkVS05bUtJOFRKMTNvRmQ4aVRLakQ2R2MtQWc?oc=5",
-      "publishedAt": "2026-11-12T08:00:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-01T02:37:38Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-36aeaff0b9959280",
-      "title": "From Fishing Hooks to Enterprise AI: What Ayush Pandey Learned About Making AI Pay Off",
-      "publisher": "Grit Daily News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93dWkwWExPV3pxSTlHU1NMM0hyVHdYSkJld2hfdDZyNnlSUGdISTNQbGdMMUM1T1ZCaGlHbk1UZ2JYMUFSNDg1UmRFOFFqcno2VGZ4OWh0LUZ5cko1QXktdVEwUzdEdlhYa0l3Q3FzeGk?oc=5",
-      "publishedAt": "2026-11-16T08:00:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-01T02:37:38Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-cbd8ffbed4bc8061",
-      "title": "Publix PR and Marketing: #2 in ACSI, $62.7B in Sales - Everything-PR",
-      "publisher": "Everything-PR",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3cXJKalROck8wdXUtWmZDVlBhLTlnLVNyWWFxVmVyNUl1QUJBVWdLT1BLbDJCTmp1MzBfUU9WajZkRks1TDRuQldJSDZ6bHpROVJCZlhCYVNVUQ?oc=5",
-      "publishedAt": "2026-11-10T08:00:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Possible measurable claim — locate methodology and denominator",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-066e077523d77bd9",
-      "title": "Nike Digital Marketing Strategy: Apps, DTC and AI Search - Everything-PR",
-      "publisher": "Everything-PR",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNajZzWmw0VzZXM1VGMnpKQ1ZjLVM0UmFrN0M4enNyblU5NDBMa3k2MjNxR05zcTFCdzluZUlGVjluSm1UelhsZUZfSE1zZnRKNEZKWjlqcXp4WmNTcDZ1V2ZBYXRxN1ZmNFhIXzVCNW45eWYteEgxSWo1eVdTcm5EMlVxTG5kNmJ4WGlFNnJwbUVocHctalpKcVVKM3V4cUhScElLRERVMnRLQWc?oc=5",
-      "publishedAt": "2026-11-16T08:00:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-01T02:37:38Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-a50d5df8db1f6a4f",
-      "title": "How Boehringer Ingelheim built a connected workforce using ServiceNow",
-      "publisher": "EY",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT25GWDJiSUpQUDBmbnEtcTNCRHhNM25tYzVLNG5pcHZoWk9Udjh1SDVMX21iRUVrUjkwV1lsbF92N1I0ZnItMUVSWkFsTnhVNU5ORFVWTU1RQlgxWWFDSTRUZTFpeTZhZXVMV1pTbV81dDJrMVRhb1Rsamg0TDhETkVhS3UxLUNpOXh0d0FqZGhxc0Fmakw0cG8yZFF4T09CVW9KZHNEUUZaSVpGMTdPd2o3djk?oc=5",
-      "publishedAt": "2026-11-06T09:18:09Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-a7e79cd752f3fe99",
-      "title": "Google Gemini Image Generation Crisis: A PR Case Study - Everything-PR",
-      "publisher": "Everything-PR",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05ZVlVQW5HTFV3TFowQjU5b1UzRnpTd3hNa2wxenN2SnVUblUwSTU2aFJoSTRNZFR2V0lsaUJvNHZtTjY1NGtkd0hVOThsc25TTEpTTGxXdk9PZmRaaDdYM1NkejlkRXM?oc=5",
-      "publishedAt": "2026-11-28T00:40:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-01T02:37:38Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-3f75d5805e8e0ca2",
-      "title": "AI Lowers a Broker’s Cost per Lead, but That's the Problem",
-      "publisher": "Finance Magnates",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRXBhTE5RbDRraUsyNXV3RjE0RGlTM2d5ZHBJWWdzTWVIX3JhcGNvbXFnT3dteUh5NkIxTThrSjVBeTJzZjRTZE5JTmFYUUFSbE5DbEQ2RVZFdlNRc0MtZEJidDFYSnVtcV9Cb0VkTjcwVkVJWk5ZRTJuUmdjQnJCLXZ1bFhEMldHWWhBUkszcHpWMVA5OVg4SzlR?oc=5",
-      "publishedAt": "2026-11-23T05:44:42Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Possible measurable claim — locate methodology and denominator",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-8c0f20d071e9cfbb",
-      "title": "Avicenne Energy, Li-Bridge Standardize Battery Readiness",
-      "publisher": "Battery Technology",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaXpPTWRxcF9UNG9rYlNWVXRSdHJsNHdKa2RST2VxMVdiYjFFMG5GazBkckNrT3l6NkgtdVpjR0ZhMk5XbnhSUVlYMF9XUmN6bEpKYmlyMUE3Ry1VSHNiNHVPTDQ5U2xiWmFuaGdZQkNnZWoyZG5LUlZ0YXVCUnBuUjFQbFZGQ1IwMjhndFlsUm9NSU1WYV8yc2FMZm5LY2E0cXc3QzZibUpUUUN1WE82dzJWOF91RGFJVUV5Z1UtZ1RaRFk?oc=5",
-      "publishedAt": "2026-11-06T08:00:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-a74fd1c9fb98558b",
-      "title": "Top 10+ SAP Workload Automation Tools",
-      "publisher": "AIMultiple",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JNUZsenV4aTlTTjU4bkoyd2xMeGhIWl9vbm1vamJldDRBQmJPZkxIZEdYeGl2Z1piM21hNHl3eTlxb2tOcFlxOE9NSWFwSWk3U3pHMnRvcWxVdw?oc=5",
-      "publishedAt": "2026-11-24T08:00:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-01T02:37:38Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-cf79b950ed774969",
-      "title": "How AI is changing India’s manufacturing sector",
-      "publisher": "The Times of India",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVGcxcWUtWXdyb0NqRkd2aTFMUFBLcWFQRm10aDd2d0Y3UnhuODk4RTcwbUlKYjRhMkdVZ1A3ZTVpeFo4LXpUY2lVUHN5TGFGSUgwWENDTzFDRzFob1JXNWFpdFRHSVE0c3M1TmJCNWNqNFE0RU45VG9zdm9SeEQtZmV1OVZYa1hnTUwyQ3NMaDFyaFRDdklMc1RVcEY1MXhPc0VKdFo4c2pTV3ZvaEpqekJtQXZNZ1lCU2ZFM2RGQXbSAcYBQVVfeXFMUHE1bFFUM2RDOF9LUVJZS0tJbGlFQ3AwbDhpRUxQUXcyN2hJWF9IQm96bkdXRGgxVXhrT2trSEVhU29LREVvS1lHeXFSRHRtY1VvdU4zbWNYeHpUTGtZZUlkS0tXbmdyYmRQVmh1WmNGX0oxSmwzLWhNTHdBNzBqX3huWUZVTU5CbzFza20zeE1NR3UybU5feHBTRjBPN0VLUnc4c1d6MDhESzBGNkc5eXFDMktXbW9LN0JhRm8zeFUzdm9QdXpB?oc=5",
-      "publishedAt": "2026-11-16T08:00:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-1eb840e08449338a",
-      "title": "How smaller businesses can use AI to improve productivity and cut costs",
-      "publisher": "The Times of India",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMFF6NlBqT0hmQ3d1cDlUSXFSeVhhOU5tcG50TEVLWGZBZ0liaDB6MUJydFdEa0UxT0QyVTM2aGtkQzA4bXZFd1dSMGN1QXhPalZacklSMFB0YVVXTHVvSXFGaXBUSXFIbE5WZXpGRklvZlJFZk9uZlhTTVVEU0pndEl5cDdybkp6eWdWVVhmUTR2eGU1bUVPUDMyQTFvbml1Unc1ZVNiTElKLS11ckdTaklQcFhyYUhmZ1d1VnNxTk9hc1lKeGRodWFqN2hvSFZrV3Bic00wN3pHNDRFN3lLaUtB0gHnAUFVX3lxTE9nTHctMmNhbHhCRGdiQ3JkSmRmc09VU2FxNVhYX0x4eFlMTzBIT0VfaWgza3J3SDhEQzVSSTNTTGZzdWZBY25tYUhscm9lblRjU3BfcHdRS3FlNkh6ajU0ajVXTjJORjN3X3VLc0pveVhVZk1wc05ZeEtoOGdfZ0s2TG5VaF9HTnlyX0IwTkpWRjVaUTdFTndkelR5WGpVWVE4RmY3VlhxRHZYWjdUQVdsZEt5di1mWXBjVXduNzUzaWk1dllJZlNtNjN6VmtDT25IOGlXVEMtdE55OVJjc2FuVDB1WnRaUQ?oc=5",
-      "publishedAt": "2026-11-11T08:00:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-01T02:37:38Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-af443ffb8d3cb2e2",
-      "title": "Smart & Final Northeast Cuts Planogram Rework by 50–75% with LEAFIO Shelf Efficiency - Springfield News-Leader",
-      "publisher": "Springfield News-Leader",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMHhsZjZaQUZxVTNna0xOckpYQjVIMHZ5dWZiYlRYc2lkbDRKN3M0UjBWLWp3WFJCTmd0MC1jQnlfUmx1V1lFZkdjRllSWFdtakFLNU1qTi1tcWdLOVIteFFPRmJWM1NSaDVpNnY3VXE4ZTdjWEVGWVZkWmFULWlfMTY0NWxWOGxJQ3M4SlFrTmk5RDhWVGE2SWdzZTBJcVpRQlhvb0pIdjZrTko5OEo3cTBaZkEtMnYwVW1HSnRFTU8wTEsybGhrS0RSZzBtOEZ3Yl9B?oc=5",
-      "publishedAt": "2026-11-23T11:00:10Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Possible measurable claim — locate methodology and denominator",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-b2d119a4d4740a31",
-      "title": "Skims Apology Email: Retail Crisis PR Masterclass - Everything-PR",
-      "publisher": "Everything-PR",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX3NINk4wUUIteVFFTzlELUhfaGZ4QzRndHpqNkdvZnhhUHJGUGZialEzOHBucmdFcVkyMVhEOWpXYzRUU2VScVd3SjRVTHJBS0ZGRk9CeXI0OFRYaG9GMUtnN2lwQjRhbW1taG5ocUQ5aTVHbnJRN3V1dVl1Ym5iX0ptM2NCaUpGTk1ib3JqdU50UVRLTV9SZjFOZVFSVDQ?oc=5",
-      "publishedAt": "2026-11-09T08:00:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-01T02:37:38Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-5f8b545151afe5a6",
-      "title": "ReelShort vs DramaBox vs GoodShort: Q1 2026 Revenue Ranked - Everything-PR",
-      "publisher": "Everything-PR",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIbENjQi1lMWVNblpVSFQ5b2k5cDlXS0p0SDlLZEJ6NE5wcFk3SVluYjVNa1ZzcV9Xa292VlVyMkplWEM5VWZDSGVuVjUyOFdBaENLcmFRWFliTXhKZVhtb3dXYXV3UGdlMk1zUA?oc=5",
-      "publishedAt": "2026-11-11T08:00:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Possible measurable claim — locate methodology and denominator",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-9b6bde2d57bec3fc",
-      "title": "25 Best Black Friday Marketing Campaigns and Stunts - Everything-PR",
-      "publisher": "Everything-PR",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOcEt2MzM5ZHo2VVpyODRLaTgyZ1F6YmxCckZJMWVxR1I4NWlnUjdrQ0tXV2xIWkZBU1B4R1RyakZZUHdlNXJyUnM1NV9SMzdpNkFTTGZ6c3NOUy0wN2x1d1RwRXhKdHMxS2c?oc=5",
-      "publishedAt": "2026-11-09T08:00:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-01T02:37:38Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-b176b2154c67c080",
-      "title": "AI Trailblazers Initiative: How Companies Are Using Gen AI in Singapore",
-      "publisher": "Singapore Economic Development Board (EDB)",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSldqd3RNN2hIYzQ4bU5kUU5jV0Jua3hCcGJfOFdXM0p5dVVESFQwOV84N3Y5UGtTRVlESjY1RDU3TlQtcnQ0NHV3azFxM3FCZnZ6SVNQbUhDVjlWVTFiMng2WUNHTW1IRmszelNZUzQ4c3R4Q2pDcG96UDdPbDB3T1dDdTRQWHkzUTd5dnRnUmRrd1FBaEFORWNlNTdxM09KcGMxSFBZYzFiTGdlTXlEMkN0MUU1SWwwdXBtcTJ3?oc=5",
-      "publishedAt": "2026-11-25T08:00:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-992f9e147b698b54",
-      "title": "Sneaker Resale and Drop Culture: Scarcity as Marketing - Everything-PR",
-      "publisher": "Everything-PR",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5dU5JalpwVEZjdWdjU3VjMEVpSkFuc204SFBvYXFkS2xoM3hOVU1aSDNZbXhPWDRMUmJ5SUFDLWU0X1B6SVhwY1R3M0lhalUzdGNpMVh3VDVSd1FIZncyM1Vfaw?oc=5",
-      "publishedAt": "2026-11-27T17:00:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-01T02:37:38Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-43362f080d4708ce",
-      "title": "The Apple case study: Building a premium brand in a price-sensitive market",
-      "publisher": "afaqs!",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcFBibmlOcGNndGlYS24wcFBwUGFjMHNVZTlVQjZ2YUFYMWdUSHZQZ253amxEQUJVWnhDME1hUUlmZ2RJSWFVeFRHeHM0Um96b1gyelc0RThDUjd1YTZCWkdtRGtWYzRSOFdyQ0xmMUxWTEpQTHlObDhFektFNnR0VXZEQnQ3M21fN3M5TU94eWhsaXc4alQtX2ZwRGtWd05fQ0ZQRUthcVpKM0RtSENHN2NtN0F4T1k?oc=5",
-      "publishedAt": "2026-11-12T08:00:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-01T02:37:38Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-2ec0e014a7cf5706",
-      "title": "How Indian enterprises are building smarter AI-powered business operations",
-      "publisher": "The Times of India",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUnZPcU1HNG1kTlpSNUU2RVFKZE4wNm5PdUVXTVFGZXFlU1BLaGFQbURzV0REUk1pMUUwUEFrZ2FPWGdxQUN5cmJVaFZEZThBX1NobGwtX21LeUpzZ19Jb0JBV0ROZm4yUWU4Vk1ON1pMcWI1aEtHamNRWWpNN083T1NWMlJSNDlqdElJSnMtTENBUzJnQlFtLXBYMnZ2TWs4MVk2WWt6YzhpSG1vaTBYTUlBMGg0M0ZHRllHaVI0MXF6NUpTdG0wYWNHdEh1QnVzU2FZR0Z6TEloT3VVYjJxenJ6bGZvUdIB6wFBVV95cUxNN2REbEpPQjZVc2NKcmJhNGsxM3djSy01V2NjVW5GZUQ0MTZ4R09XcThOcGFDS2h6ZncwanI5UE9sTl93X3VUNTc2NWJ3eG8wRlFobnhhWDc5elRSZlpJZFlCeWdxd3hVOThaWkZHdVk0R0hDTWVra1Y0WW1qMzRDa09mT2FWUGdsN2NDSEtpc0dIQ2hKNzBzWjRDX2lLVkpHdGVfQVprUnV2TVhoelZiNGw2cWQxaEoxbDktaUFpMGk0RTJ2OEppdi1pa25jM193VjhrRVZPUWdSOXpROTQ1UDRfNWQxM01UazVF?oc=5",
-      "publishedAt": "2026-11-10T08:00:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-01T02:37:38Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-ce3562a8e5058e15",
-      "title": "AWS 7-Layer Agent Architecture for Production",
-      "publisher": "explainx.ai",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOVZ3NXVGNnFoa3d6RVE5THpqLWV3eDFfa09qdzZSWEJBdUR6azE4U256ME9NZFlDdWNxLWxnbGhDVm44RW55NktjYkxhNUcxaGE1MlluRmYxcjhMTW4wU01NazltaDlnQmRDYThXbEQwb2p3TzlyY2xLbUZJM3UyTFg2eWV3VlczS25fdkdSM3VrLWFUUEpPM1BQSQ?oc=5",
-      "publishedAt": "2026-11-09T08:00:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-79d8d82cfb49cf91",
-      "title": "Rezolve Ai Customer Intersport Elverys Grows Online Revenue 42% as Conversion Jumps 58%",
-      "publisher": "Rezolve Ai",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYko1U09sc1NMVjhDNUJWcU11ZFV0cXk4TThJV2pHWE55R0VNRlVfR251ZDBsQzNkZHRFVGxYRXpYU0MzY3pZR1N1eTc2dFhvdE8xYUlTUEZDWDdENGNMcUpFVjhxZVZURlQ3SUh2WjJzdm0yUTBQdHpXaWpEVWFrdGI2Zy0xUUIzTml6bEdiN2laR2kzTUpwbmNhZ2hBNGE5cHhmNU1va3BUdk5qT0V1T3BObzU5U0NQbHdDZUhB?oc=5",
-      "publishedAt": "2026-11-20T13:48:09Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Possible measurable claim — locate methodology and denominator",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-55bcab1fec942329",
-      "title": "The robotic job market takes shape as the race is on to prepare the factory floor and its workforce for humanoid workers",
-      "publisher": "Process and Control Today",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUzd3U015aUd4M09FdHZ6VldYTHVxbXhHZWROMHZOX3FudVhzMnZLRTBSc2d4Q1BqanFaQjdyWHVSZk11dWFldHFLZW11UmMwVGZxTElvcktmN1dOaHBoYmlWOVVERG5EYzlXbUY5SDFWdmJZVTQ1RXZaVmo0S2I5QVc3eU10eFN0aDZaZkhXUzZTdk91SVFEZVlFNmxYdXpWd1RFQTU5M29IZkJYYVF6YTlPc0YyOGxscEJoZDY5QWFfUGNvOHA0QkpPNnhLOWtZQjNPei0wTmF5TFlGdWpfMnhn?oc=5",
-      "publishedAt": "2026-11-20T05:01:38Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-855d44946c7227e1",
-      "title": "Samsung to unveil precision manufacturing humanoid robot at CES 2027, targets AI factories by 2030 - MoneyToday",
-      "publisher": "머니투데이",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wRTZWcGZIa1BaemtVbE1MQUZpbWtvdTkwbGNKWXcyM2RySDdCSEhSWVVUQTRVU3JESVlrZWhFaWQtdUhNSmk3VVJteGdhRUlDUFluekVENGlGcVlVTE5ROVQwVUR6RVIxOUZ4ZU85OUM?oc=5",
-      "publishedAt": "2026-11-29T02:20:04Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-027eb7517a26c51a",
-      "title": "Bahrain's young AI innovators take the stage",
-      "publisher": "News of Bahrain",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ3JWemVydGYyQ1JXMFNPU1ZsQWxUdVNXa1N2SnZyYy1PWDBoTEZIaGtMaXE3ODJFYl9KN3lPZF9kNzBkSFNJVFRoQ293RUhBQXNSbks1akQ5Ym1JZGlibkdibjl2UkxTRjE2aHFYMkVkMVNRcUNScmplZFlZbVA5aE9RODl3RzFLTV9QbQ?oc=5",
-      "publishedAt": "2026-11-21T22:04:18Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "manufacturing-retail"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-5bd343c1d6479168",
-      "title": "IBM brings 6,000+ agents and assets to Imagine Enterprise",
-      "publisher": "MarketScale",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQR01hbHZqSjEzZmUtLTdpWjIzbmN5YlVORUoxRHE5bkZqU0c3ZTQySERHNDg1NmtPMGVBR2JSeHFpQ1R1VUROakpleXd2TmlPajVoUlUzQUhKdEVJLVF3dzlXV3RmX2tPMHRIUWJPV0VWam9SeTRFa2ZWUExLOXVaYXRDc2xHUFFKMHFMSHYtOUdlUmc1dXdoLWlVcGVueDFCYWc3NmRDd21nYW9GLW5Ra0hVSHB6dzZxMkFEUUY1QmRrYmRlcnIzNTNJMDNTUVdxQ1Y4Z0tNOTBqMDdOWGpKZElaT3BQcEk?oc=5",
-      "publishedAt": "2026-11-16T08:00:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
-      "sourceQueries": [
-        "agentic-workflows"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-0eda20b613eaaa32",
-      "title": "Build an AI Voice Agent for Real Estate in 2026",
-      "publisher": "Appinventiv",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6MTlkVFR1VVBlWEhNTWNFTW12cm9oQzNKdHg1TGtVMG9tTmdJUUtmWjZYRXF0anJHRGpBTllTTDFta3VXNk1JVTNMZDlicjVPS21DYk9nLU02SkNwbWFIR2RLZm1seXVwTlZtOQ?oc=5",
-      "publishedAt": "2026-11-17T08:00:00Z",
-      "firstSeen": "2026-11-29T20:41:50Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "agentic-workflows"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-06541f44fd52f2e1",
-      "title": "The Rise of AI Holding Companies",
-      "publisher": "The Harbus",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tZGlkbHdqV0ZBc21QYU5HbWE3TWVaWFpnejJ3aWJ6OE9ZYmxJM2s2d1NWNlptYUc2TEEyckhNaHpQUl9fRllRSFVRUm5YeWVZWnExOFI1cGhfdDVYeEZERWRxWUVFTDZ2X0FHWQ?oc=5",
-      "publishedAt": "2026-11-04T08:00:00Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-a7f3c77a6e7bf27a",
-      "title": "Leobit Research Maps Voice AI Engine Strengths for Business Deployment Decisions",
-      "publisher": "Courier & Press",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOXBsS0xLXzQyd1JsOUxWRWlHaFRodVBId1dFUHdFeDdFNm9aQ1M0VWJHcDVqejUxWW9BSnlvdkV6dVNXYUFQNk01OHcwRjQ1STFhNUhndFljRkVLNHBEZFRMSW1Oa0RUank3YlFJZnpnRnBZSXhtSGhYbjY0MVNnN0stY0FJRmtUelFKanlCT0pnUkx5ZjFtU2ZBby1nTDEtWVl6eDlQWEVTY25UU1VIWFFTdk53VE9zVHZIMVdVSTlIQ3F5enVLOVUtS1EzdHZQQjU0?oc=5",
-      "publishedAt": "2026-11-19T15:04:47Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-e4245e7c8555f414",
-      "title": "CNTXT AI commits $50 million to robotics training and deployment",
-      "publisher": "FWDStart",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOF9ibi1lZ1VsNF9WSGxGek9jSkhSSlJOaktneVRCTWFETHVRb29QenVOR1dEem5yc0taNi1QTmhlN2dScUlvbmtSUjVDdkNOcFVsaWFUZ2FBNXQxNTJPdnl6MDliblN6RlJuSXM0UE9uT0I2MklqQnRFTTFHTlVqSG9yTHk3LU5JbW5OYmc0WUZSNlU?oc=5",
-      "publishedAt": "2026-11-19T13:48:22Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Possible measurable claim — locate methodology and denominator",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-d2eab0480adf4447",
-      "title": "Open-source models gain ground across Asia-Pacific",
-      "publisher": "China Daily Global Edition",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQckxJbGp1Y1BRMmE2U2FUb1pqZWUxMFd3LUp3ZFVnTzNGS2JCQW5UTU5fbmxKZlo2ZGJnNlFucEVLQVlLOUs4dENnLTJvTXhQQlN2VFdYMnZqS0V2Nmx1STJzNlk4SUotckloWjgtd2J2dVJBNGFQUzZnOFp3UTN3Ymp3?oc=5",
-      "publishedAt": "2026-11-17T01:20:46Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-f1899fbb2852c3d5",
-      "title": "Palo Alto Networks to buy AI startup Applied Compute in $4.5 billion deal",
-      "publisher": "ET Enterprise AI",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZWJmY2pBOU4yOUU3RU5XUjRnT2tJY05mTk9zSjNYR21PY0lLN2RRd2FZeHE0ZVJENnNnQzRrSlhlMUxFODl6eXUtaHlHUEFGajNnM2R4Q2Vyd1IxOGlabUZzRGZMa1pjTDFET1dsNlYxejI0S29uZVFvYWl3U19DeWdCTk1VYmJNRldpUmtGelZUWjVVdUMwUGJ6bTFpYzB5SUl0WmNXb3JoSTFuRmUtSzRHckxYWDdJTlZJSEtQTnNPWU9JUzl1RV9mUkR2RlhzQXJDcFUza1JOY2t5M3Fr0gHkAUFVX3lxTE9WT2NmUFp1bWt5OTBuYktrSGVJd29INHNrbnNnc1UyMUt0WHJ1YXZUTjd6SHBadEZhaFRucFA3eW1IRXU5MjRkelpiVGt3NTdTT2t1ZENIcmxadmFsLXRvT0laYnhZUWIxMzBzMkl2MlFybWlrYWJWZEJIUVhZQWllZWRqOXNfc05KZmRGNU9OUW0wX1ZZY0QyeGQ5UEZ0NDBGcDBpbmxvdFdJdEJHMld5cTY3Z3JRdW1SVlJjVnJ2cXNDckFualltai1Wa3BKajRfSlBVcE11RmZFRWxacnp3QUFvbQ?oc=5",
-      "publishedAt": "2026-11-19T08:00:00Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-11-28T20:20:17Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Possible measurable claim — locate methodology and denominator",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-1c41eba793ef37ef",
-      "title": "Pilot-to-Scale Retail Innovation Case — Scaling Conversational AI, Omnichannel Deployment, and Regional Innovation",
-      "publisher": "Fast Company Middle East",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbjM5N2lsTFNfdHJCdkh2OW9KZ29fZ3NuemtHV1diQWNLRm9tbWtoZkpLbmVSZ1BpZnhnbE5wM0k4LUNLTHR0MXBYNWFmYmdMcGZUZEJsMmZYQ2cwaUE3dW5yVGItZDdfVG04NVVwclRiSWxudTgwdTU2eFRXQ3N3Y1ZrT2g4NnhkVnJZYWJSTVlNRW9NTWFmRmgzd3NHcDFHUnlWRGpfdjdUYzdJX2hWVnczNndySGhCRDBjOEpjTWNpNEY3ZENjZ2ZkOTVWTGo5SExr?oc=5",
-      "publishedAt": "2026-11-17T16:31:26Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-592b2bd50bbc26ce",
-      "title": "Teleperformance’s Latest Results Highlight Momentum in AI-Powered Business Services",
-      "publisher": "Markets Herald",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUTcwQm0yWVd6NGd5N0J3ZWQxODYwSUN1VmpaekV6c24zNkxhNms4RHlJRW93aXRRR0E1dmZiRThiUlNnUUVnMjVCMThmaW05VzVfekk4eU5penhjMlFIbUdBaTI0ZE16RlVldXdCVUh6VXVwa1FuZWVZbWRqMFc2MDgzbnBlM3RVRml1OXlSeWVWZDh2RGlhVjNTa1NqUkc1UXFxMTRDN2hPMEYyQUE?oc=5",
-      "publishedAt": "2026-11-11T17:09:03Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-270a38de94d4cafa",
-      "title": "Brennan named OpenAI Select Partner to boost AI deployment",
-      "publisher": "IT Brief Australia",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT2dLMlpVYXlLWHFWZDhPOU1tVDY3aVpwdmhNWEkwcUItVWJYc185R0hUSmIxQmplSHE2UWx5ampSMHl5dktpZl94LUJEa3EwYmVRTzFURExIZ0o5d2Fwa3hXXzU3RVBlRkdwckE2NVFXYm93UGstVE1ETjJHaVFDWjlvU295SmttV3pTQzNtZDQ?oc=5",
-      "publishedAt": "2026-11-05T08:00:00Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-a3185e0017c1eb57",
-      "title": "STN and ChronoScale Form Partnership to Develop Odessa AI Campus",
-      "publisher": "markets.businessinsider.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTjVmVjdwTzdlOXZuZGtpeEJDeDZvcGNUMXoybHdacHBvRjdwQXhycExpTUNnOWozYmV1RGZmd0ktdW4yeklPcDJNYkRsSVJidXE1MEhRdUp6ODhOeGdBVWJiWUNHMkl1dlg0UlhLWVBqNDd1WVNhNFUtenJTVkJYdmF6aDJ6MnBOWnY3RGd3VVFPNFFvUnRULXprSVJvbTBsaGhRWWEtLVh6YUVwU1lNQnk0MXZhWEhGWEdrMEJtVUo?oc=5",
-      "publishedAt": "2026-11-18T20:46:41Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-9fd16b68dd045d59",
-      "title": "India's Humyn Labs Raises $47M in Series A Funding to Expand Physical AI Training and Deployment Services",
-      "publisher": "AI Insider",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeHU3dDY1UE1Lb0s5ZEoxcDJJVmtGc3d5bHpOVFBRSVF5MEJ5MnI4eElORURWbnFZSFdFM2hLTXNRZ3hLY1NxS1BCQVdzNjZtTndXTkNJWVBQX2NLZUpHdnlPcU9oVVR2dXV5dnFWMnJDMHZvbXN2RHl4cWFBOFpxRWFRaFhLRFF5MWtGSExFcEJtN0xOQ3NEQlpfQzlKOERIbkZXNHFOWXd4MXF4VTFDQ3Z2T3o0UVRxVWlaZnNOdklsT1lUX1hxZkdSaEZXUzZmdDczM3R6ZGs?oc=5",
-      "publishedAt": "2026-11-18T21:07:39Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Possible measurable claim — locate methodology and denominator",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-e63a1f03de05818c",
-      "title": "Bleu Robotics Raises €5M in Funding to Speed Humanoid Robot Deployment in Factories",
-      "publisher": "AI Insider",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTndjMUNXQnFkWVJXZjQ1NS1MY01fLTlqX3huQnlZZHVYWmh3QmFBaVVsVkZOcUJ4LXV3Ymp3TWVGWmRWeGhRYkJ1OTl3ODJhaHBQVGNQdUNMWmxWeFF3alVWcHVuOWtUZnMxNkNWNWNiVWVfY3lUekpHaEh6dU5GRHRXNTJWTDdyQjBhNkQ5RFExclhPa0xzMHlmOTR2bXhUQ1A2UjM3WUwxTlFlX0FTckZfTThuZXE0eXgxUm9R?oc=5",
-      "publishedAt": "2026-10-30T07:00:00Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-11-28T20:20:17Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-69b1431a56e5d987",
-      "title": "Salem humanoid robotics company Agility goes public on stock market",
-      "publisher": "Statesman Journal",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcU94VTBpTW16MVRtNDBSZ2hnV3BqS3RIRXVFd0ZrazRyWFNpbnBGR0Q3bW5NRWt2ajV4NlJjRlMxWEF3YXFxeXZSUUFmTno1Und6MkN0UFdpZmUtQjRSUXFfcnhRVWNxMUxvcFhKVFFnQjFMN2M3aGV4bHZHWnpqbEYza05PMVN3R0kxOE1iai1DQklpYV91dWpVYjdVM2dOU1UtZGtRaDdwb2dvTEp3WXFDLVB2VV9vd1RYdw?oc=5",
-      "publishedAt": "2026-11-06T08:00:00Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-fef9aa5fdda936e6",
-      "title": "Noeri Raises $110M for Enterprise AI That Keeps Improving After Deployment",
-      "publisher": "Wowtale",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xcnVaWXlqaWtST2gwQTJESWZ2S1hVWmU1ZEtleDdYMzM4TGZpSWo2eDJCcEtDQWw1TEJ2U2F5VDVaemxyM1EwelBHY1Y5NzI0bFRV?oc=5",
-      "publishedAt": "2026-11-17T21:16:42Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Possible measurable claim — locate methodology and denominator",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-ca9baec197956094",
-      "title": "KIDZ AI Commences GPU Asset-Backed Lending Business to Finance AI Infrastructure",
-      "publisher": "TradingView",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcXJIT0JfblNBVG53dHByX0FVVi04MW11bkdmMk0zVVZIS1BlVDYtNHBTTk5jTHB3a3AyVi1Nd29TTjJwVVZfa2V5MlFsRGZ5N3o3bm4za19YQXpORklRc3lHSVN5VGdWUXhCVlpuUkpJdmtIY0ppWGZGLU9uVnJWbS1SWmM0eVpGV196ZHpGV3Z1S19USFBnemlfRTJQVXIxOXlwbXowNm1fU013WEFXYXZWcU5DOEc0WUlocXlrZml6WmpwQnl2VFFLU3FySEVTQ1RWX3ZUYw?oc=5",
-      "publishedAt": "2026-11-23T12:30:00Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-182168b69d2ebb23",
-      "title": "AI projects push Mphasis to deploy more talent onsite in early stages",
-      "publisher": "ETHRWorld.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQX1hLd1gtX09RRWRCTWpYNEh5Tm9xTU5vTXhyb1hPU01mcmhMZk9yWjdqMlNjSkRoVlZBd0Z5WmdZUXh2cGpOVEwzWV9EdnpPcFdQa0pyelh1d3Rja0lKVG9zX2hpdk40dkRwRXhJWlNQVjBicFVqckhfYTJ4SG4xOXBtWk1lX3ZTSm9fMktVZl9zTU9fWUR0c1NXc2lGVGZzeWhRdHBsNnhiQXFtWXZNY1FhN25HYjBOWkR6RzNURTdVLV80N0ttR19Xd0lmUdIB0wFBVV95cUxNdmdFZlFtUzdXazE4bzcyTFR1VGItaWRfRHJ6SXUyMFY4clI1ejVnOHJfVFEyaV9BQTYzTGRBTXJvOVFlaGFoN3d3UnlHU1M0ZDhPX1RqTjJSTXk0Zm1vQm1zbGpJeU1FZ2ZEcHRSdnFrVnprTDN2dHR1amdOODdzZVRQTkZVTWlXMVNLUUZqZXljd0JXeFQ5YU5saHRhV1Nmekw0a0c1ZWdtX3p1QWRIUnlMeDNZMDVrRHFNbVpDdndWZWJBMzF1WjFpbUdxNElXWUdR?oc=5",
-      "publishedAt": "2026-11-09T08:00:00Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-019be7f989b77f86",
-      "title": "NiCE Launches Next-Generation NiCE Cognigy to Accelerate Enterprise AI Agent Deployment and Orchestration",
-      "publisher": "Business Wire",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOeXZoVG84d29SMms5TE95eU9UV2l3SkVUNS1qclczSG9vQTc1RUhKaUlMZXdpT3RNSzVCU1cxSC00YVRTbkdyeGctUHltTGJmQ3NrdXhfRmZuSUhmWVBIcGdxUTlUcXhWMHYwdGFYdkRWbzJjV3U1LTh4ZERCREp6M3pKNGd2WkJFS2I2SmtfQnUzVUFJUG14VEFMekg5VkFoS0RGVENCX2JiemFDdnJjWnBQZWRtdUFaT0ctV1ZIMG1MdDEzQ2hqVEpsQnhpRk8tZ1hDQ3RDUC1WbkhyNi1VWTRuM3gyX0R5cnNHd0JieEVJRkxI?oc=5",
-      "publishedAt": "2026-11-12T08:00:00Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-3c5555b8122952b1",
-      "title": "Peter Sarlin's PostScriptum acquires majority stake in AI deployment company Brillian",
-      "publisher": "ePressi",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaXJjYkI1LVBIMVg1SmlubEFKYnl2ak02NlFJeVR3a250clFWbURYQ1hrLTF2WXhyeEFHNTgtWk9MaDBsVzcycEl6VU9SQTZtckdZNWtZMUVZUlFIcWdSdTNxTU81aXBQcF9PM2h0VG9MMXdxdUJKNFhIbEJDTkpzX1lHSjdBQWVtUjdVUU9mazVocE5ja2xKNEFXUHdsaDR4NlRCODQyaUxQZ0l1elRQWGJPWEJXM2YzV1luLVBtZTltaXo3N2NXbTllWQ?oc=5",
-      "publishedAt": "2026-11-13T08:00:00Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-12-01T02:37:38Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-62ed7e3ab27da613",
-      "title": "India set to become Krisp's largest voice AI deployment market: CEO",
-      "publisher": "Business Standard",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbGZXbmxGMTROSlVweDVsamFWYTZkOUhTS19CM3NDUmVNV3ZmR0JWMU9UZl9UX0s4Yzh1Q1hnX3kxU2d0bU14U2t4bzVTSGl0NFdWN29oSTVRVFBHd0pPc2JmMXN2eU9UMk91SUdfTFNaMEV6T1phZXhFdXNpMklaQ2ZDZE1iOG5nSjYtbHFRcXVOV2hKTEhvQXhmWW43U00yWnV3LTdaTjh4ZzBjZ0Vwa2FzQXEzLVVlZU4yNDdzYWR0UXN3QlVaN0ZlYVg0Yjg10gHWAUFVX3lxTE9KQ0QxRHhZWlpOTWk1MW1xSkwzaGpITk12cUgxamVJSG9hT3djSEhHLU5sTGV4REhwaDJVM1hTZHBGNktvUEpsSlpMcHdXV2xEeFVqajFkNHpxRVVQd1NKZnZqZXZjMU5xMk1GOHFhTll0UWpTN1JvTHd6LTRDOHY0dks2TlJiSm1JQzkwRWhTSWpXbGFEMW40Mno4UEVSRjYtZTNWOTlfc3RyakRkSFA3M092RzdDbDdyNTF5VFBHLTlXZEdTVFhGS05QLXlnWklDamMyUkE?oc=5",
-      "publishedAt": "2026-11-11T08:00:00Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-2d50c5af3a9c3445",
-      "title": "FCC authorizes SpaceX to deploy 1M satellites for orbital AI data centers",
-      "publisher": "TradingView",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObEdmZnEyOEtUUXdoXzdOMnpEa1dDUGlkeDlHaUt1a0NiOTZuYkd0ejNqUlVQOG1xak9jSDRsUVRiVU5QMXoyX3l2WDR0OWlQWm44RHc2WlRLdEdNN01Ua3JiYjBfOS0yYXhJdGhya2lXT3ZnMVlVaUNqX3hpdDRJZGxCaHAyTW0xOTBLclllMkhKcGdMbTgwanhyTklHYm0xQldVWXdXem9YZVQ2RGE0MmFGOTV4YVdjelBnSm05Vnc0MGJDMmhPOWU4SURlR3JkTkNn?oc=5",
-      "publishedAt": "2026-11-25T17:10:53Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-11-28T20:20:17Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-cbb6110de041f702",
-      "title": "Astribot Reaches RMB 15 Billion Valuation After Four Funding Rounds, Highlights Scaling Deliveries and Profitability at Hong Kong FinTech Week",
-      "publisher": "Plataforma Media",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPMml6NnQzTXpSVlJfR19PQk10Nlh0SlA5VDI4OHhvZ3pKSUlLakFBR2dGOFRmMVNiU3BOLVN6a0N6TGdLeS0wVnBOTWo3cmVRZGhhb1lscm9xWjlTOGRra0FZRTExRnZRQlh1cjNROFJxMXNfVzA3cE5BcEFocGVkT0V4SG1OeXF0akhyMU1OQml2WTZKNHBpdWZpVWZidG0yMm5lcFVzMl9SZHdRbUdyWnhlTy1ObmtSUnp1MmdRbEduNEpUNXM3ZkhWblNjX3VDQjJJUzduaXF4eUV1VTFxRkVEeGJoMXc0TGJHSUV4N3otUHFmMnItSXlPRC1UWFZ4TTZLMXRnUC1DZXJHelRobl8tc3F3ZDQ?oc=5",
-      "publishedAt": "2026-11-03T15:07:00Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Possible measurable claim — locate methodology and denominator",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-5c4de2b20cf8e0f3",
-      "title": "Peter Sarlin’s PostScriptum acquires majority stake in Brillian to accelerate global growth",
-      "publisher": "Tech.eu",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb1FtY2hES1Y1Y0NSSEVMakdfdzNOOFhfSFhlV1hFcmdoejVTQU1CNjZuazROWHpUN3RoeDZRMV9qY0NJUUxvSUkxQzE0c0dOVnRQb0d0VnEzaVYtZkQyN0FFNlpnODF3SVBsU1loNEVvQUI4N2laWXNfajNWVG1GSHVOR2pfRndZZ2VuWlIwUmN0ZVZmY1BzZ1FFUy13ZVVNU3hybGFEUjAxVHJvT3pyVkJCVThxOFVnb2c?oc=5",
-      "publishedAt": "2026-11-13T08:00:00Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-6a20ad25bc956a29",
-      "title": "AI startup Humyn Labs raises $47 million in Series A funding round",
-      "publisher": "Business Standard",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNXZSOGpKLWxTdFIzakN4c0JQS3BJdkM5MVNfRDA0QUZjVUdxMWZOSUdWbHROQ0ZYQmh6VjNSSm1xQmFXZnZGMVlyMHBSeTFtem1OTUhoMEtfZWZfRkZMdXduT2ZSQVNETV9rZGptWmJEckg4cU4yTVNES3hKU2NNY3gwaDR1Q0tESFRlSTZ3bTVUN1B5TTQtcFlhUHRrR2V5X2tlYkxJTTV4d2JvWjRMTnRnbHhMWkVHNWJPSFJTUWo0dlJpWGFEYjQxdTNodVnSAdQBQVVfeXFMUDBNU251cTZyY1huU29YVFhrd3lqUHNPNlBVRXNLR0I5T3d6aWpaazBPX1Q2NGcybjZ2ZTZoZG9lYjl3VnBLOHlRQkdHQzBmNWhyZmY2YTJPd1NiVk9zTjFYVXk4SXBodWotVlpQbTJlbUt6czliUzhDRlVqX1lNa29pZjl6SGx3dVFseFR3UUhXOXg2QllDMjdJM0xVZVM0OGpCVEFOQkFhbldrMmltRWdScXhWY0t6dTdCa3gxTWdFNVc0SmhGZG01cjB4SG9JQl9HRl8?oc=5",
-      "publishedAt": "2026-11-18T12:00:36Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Possible measurable claim — locate methodology and denominator",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-4139d9b6d0130b3c",
-      "title": "BluWave-ai Closes $8.1M Series A-2 to Accelerate Deployment of AI in Electricity Grids and Electrified Transport",
-      "publisher": "Newswire",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTnhySEVNNk9Ddnl0cmhTRV9VczRhcC1SWUdFTUxpcm1rRUhGY2VwZnJUMVVja00xYWpTcDlNU3cwSndRYzRJM2hSdkdsU1RZRHdqZl9qV3N5amJ5aWxSYVQ1Q2NhNE53dzI0Yy1MT3Jrc3JkdWhPMkhCcmVjX2lwVnRCX3JrLUpZMnBiNUc4Uk1NeGhLZGRrRXVtNWxOZTBBZ3FCTFN0UEk?oc=5",
-      "publishedAt": "2026-11-12T08:00:00Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Possible measurable claim — locate methodology and denominator",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-edea95cb1265a15e",
-      "title": "Romanian tech company Hyperfy implements AI and Computer Vision-based security project for lender BCR",
-      "publisher": "Romania Insider",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVU40UnFKd1hDWnBXS01VV294bkpsaVNVdEQxOXU2MU1MM0Raall6U1pzNFQ5NkNaRmdYSWdUZ3hJeWlvZnpwNlN5MWkydzc4Y1FOWl9MNy1GbERfbVcwdF9vV2NKamMwVVM1TXlvSXBXdTBzbW1pTG9MRzh6ZzM4UVM1d0hXeElyaWZrZ3NHZm5sbENraEhGbzFNVmxId08ySDRNbF9DSlZrUQ?oc=5",
-      "publishedAt": "2026-11-19T11:43:42Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-bfd5b4f2a63cc45a",
-      "title": "Helport AI Advances Transition to Autonomous AI Labor in Southeast Asian Fintech Market",
-      "publisher": "GlobeNewswire",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOM01SVkFCbzJKWHd6dVNZSms0dEdVZkUzYW9PaDBISldoLWZWNVl0RTlCQjI5dlBaZndDUFRvdGh4YXB4MmpsNEJPY0MtZEFSLVo1NHl2eVVtT29wOVNheDZsb1ZXWHJoX3REdjIwWUlJdmZZaEc5OTZnelhDU0FMQ2dWNHY0S2ZJQW52NTh3blRzcnp5ZXZiYktlSWoyeDE3QUtUTG1GRWdXZVlJc2NiSWpYUC1scURqTjRGOE00RkYyY2lfa1pYa1dqaFZBRk9wYmpGaHJaNFdMcHFjYVlCYUpDVHBxZDhhd1BMWjRDdGQ?oc=5",
-      "publishedAt": "2026-11-03T08:00:00Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-abc1a2d65d5ab5aa",
-      "title": "SambaNova Expands TACC Partnership, Tripling SambaStack Deployment to Accelerate Scientific AI",
-      "publisher": "Business Wire",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMXlJVHN3cFltRnU3SS01RnpFUFNBaHJ2ZC1LaE44WGVOWm5DZmh1ajFoblJJWFlLMjVNV1B0TGNwVVl3VjBPMDAzYld5azdjRi1Udzh4MDR0VVZVTXBPTGowUUN0elhkUHJad1BLRUlDeXBtdTIyQWsyMmpOQTd2MWUzN0JDV1kySGdxZlVDcGdaOEdIVnN5S2ZZWDJYT0VnRTVDUm44UE85LWlMUUdHZjhNODNqY3N2dWpyLWFqYjU2cWxNVzlSemhWMUxyRm1LblAybTVwekNpMFVGMFVqazlyX0Y?oc=5",
-      "publishedAt": "2026-11-18T14:00:00Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-364fce26a297ae2d",
-      "title": "Tutor Intelligence Raises $75 Million Series B Led by Andreessen Horowitz to Scale Frontier Robotics Model Training, Manufacturing and Deployment",
-      "publisher": "Business Wire",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNRzhydFA4MVhpZTBUc1hKbHZVLTVOTFB0ZkMtaVprS3VzLWdScmhLa3ZRSG9qdGppYlZUODE4RUZUQUl5OUtaRUt5OHJYbnZ4UjJnNndKTDlZZHZld25lbUJXdWY5QUwxc0dsRUpjaWZQcFJOcFUtQTE1WHN6QnFaYmZ0RTFxYl93eVlISkdHVlhEMjZrMFVPeWk1UERjaktqbVlzQ0xKWGo1bEhhdHdzc2hSVHJyV3lZMzZZZFJpOElGYWM5bFQ5Q3FfdkRSZ3ViWTZFRWJobmVXVGdUWUNlaWx4SE9Ua3haUFlrTENQdVFsQnE5aHlWRkkyTTZOSWpnSlBEQzlTdExoaTBiOVA4OUJZT1FfcWNzTVI3MVpNWnV2djdQOFFCOE53OA?oc=5",
-      "publishedAt": "2026-11-02T08:00:00Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Possible measurable claim — locate methodology and denominator",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-a270a533e7fee39b",
-      "title": "AI in Insurance Market Size, Share | Industry Report, 2034",
-      "publisher": "Fortune Business Insights",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lNm1JTUNCU1NKcTdvcldMU1NvUWJxMlRBYTREMklUWWl2Nzg2Tks1NXcybFZEVVZwM2pUSWhzODBsUkhaYjIxZmllYzFaN0JnZ3JPUk5IUF9XS0x1MTN5djlwcXYwcHkzVHY0aTdUZEVMYS0xSC11aA?oc=5",
-      "publishedAt": "2026-11-02T08:00:00Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-12-02T10:59:55Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-0406b84b684e04a3",
-      "title": "Former Tencent Cloud AI Executive Eric Muqing Li Appointed Co-CEO of Education AI Company Qimingdaren",
-      "publisher": "The Sun Malaysia",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcUpUdHJtLUdWZnpkRnJjbHNrSld2MW8tU1lRa3p2ZnpySGRXU2lSQjJJTGtDVUg5N2hFWUZBUUFnbUdLM1FzLWRyZ3JrMHZtSkNydktYbk5jRW4wTk5ob28yYXlZOWRPZDR6dGwyOU9fYWkzME1PVDg0eWdBeEcwVjFTZ1Q4bS1oa0dVT0ZDakp0OVVnb1dzRlp0Z21INUxOUkdBV1BIUlBTS2lnM3dWbzBYaHVyR3A2WVQ5LWstdks2eUJuR09feWpDY01ZOHFIRUlYYlhsWW5CYV9Z?oc=5",
-      "publishedAt": "2026-11-13T08:00:00Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-30968b898f98fdf7",
-      "title": "Humyn Labs raises $47 million led by Accel to scale physical AI research and real-world deployment",
-      "publisher": "Moneycontrol.com",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPaTNYS0RIMUtYaFhuTGV3UW95akV5aFB3Skw1Sk1ZcS1RLXhKTUFtTm4wMWVZX1prbWo0ZU1QMDNiNlN5T05FTWxISzR6LW1lOEtTclZvcVlQd19OOGZWMmlfNTRRR0pjOWRhSzNuOV9EdnZxWE9rU3dTX0dSOFZzN01jMV9CVzdyaGpPNWZWcFF1VVJwMUVDZkg4eHlFdC1jWGRmUnZ6SmpxZVJSX0tpc0Fkd2ZOUGMya0J6aXBBQlBLdmFTeXNaY2l2VlN2S0hPYlNRbDRtazY3NUZlMTBfWXpFSTNnUkhlS00wM2FTSzEzaGpj?oc=5",
-      "publishedAt": "2026-11-18T08:00:00Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Possible measurable claim — locate methodology and denominator",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-614f4fb10de63385",
-      "title": "How Do India's IT Act and DPDP Act Apply to Businesses Using AI?",
-      "publisher": "India Briefing",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTW9iMVBsczFfaXNSWUpiVFZ0VG9yZjFLNXhoZmIyZnlFTEEtU0kwRUVXYVVOY0VsMmgwN1B2MkNGcVctNUQwNk5JSlQ5dlNGMlFyT2h5X0VhalJtNU1PQWFQdzhnVV9pVkJxQnRLbWc2c3hTSXNra2dxbUQ3Wmlxc1QzUjAyRkFrZWJ3?oc=5",
-      "publishedAt": "2026-11-06T08:00:00Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-7e4b4d757a8b3db6",
-      "title": "Aevius Launches with $22 Million in Funding to Make Medicine Computable",
-      "publisher": "Business Wire",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQmROS0doTjBnd2dWNzlUZy1tRmFrNmVOSzFDbWlWZ254YnVScmtlbGlxWFdKWUswazhQaHNRWDQ1OFFyYTFJU3B4UEVJd21vSEVqbGdRSE84R3NpZktPaVRwa0JUeU1KdVFLVnJmUy1tLTE5Rzd4Vzc0QlU2akdwYkJsdm1kSzNheUd2Q0dWX2ZDYmx4Tnc1cEVEWFNrRGtObXY1MV9vc3B3aXBONFcwclk1TWlMSjVrdWltOTNKNjVIRlVIbUpSUkNR?oc=5",
-      "publishedAt": "2026-11-17T08:00:00Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Possible measurable claim — locate methodology and denominator",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-33c8530785e45f5d",
-      "title": "Anthropic CEO pledges to slow AI development and deployment until safety confirmed",
-      "publisher": "디지털투데이",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS0hzU1RBZjJzTWhKd0pfSlhmRERGRzNEb0M2emJYVnIzendmU1ZhdmREcFNEMkZlYWdfajIxc0trVUJFZzFnN3Rrb3BENG5JM0YtY2ZVejU4NHN6MlJVbzJsaHZvMFdDVXJzYTllbk9uTFBLVDlIU3ozdjB1YlZkTF81aFhZMEJPdnhzX3l2OTFCWUJaS1lGOG5mQVhHNjlLbDhqTHZlcTZkVFRDUEhDb21BZHpyU3JJcVNVUjFQSE9yQWVYelVz?oc=5",
-      "publishedAt": "2026-11-20T02:08:11Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
-      "sourceQueries": [
-        "enterprise-deployments"
-      ],
-      "status": "needs_review",
-      "evidenceStatus": "unverified",
-      "suggestedReview": "Unclassified — identify actual business workflow and deployment status",
-      "note": "Discovery pointer only. Full article, primary sources, deployment, metrics and permissions have NOT been verified."
-    },
-    {
-      "id": "candidate-777897f61e4274e0",
-      "title": "Half of UK firms fear staff are feeding company secrets to AI",
-      "publisher": "HR News",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd1FpNy11V1VIaUMxVTJpSk5oLVo5MWhhMmVLc2hCQTFmMzZaMnhtRmlmXzlmRzktZGhvMkxRbVNOZ2JwbUE3Y0liYUJ3UUlDVUtSdTBRZkRLeHpaRzRBOHNrWjgwMnN1MXdWaWhZeG40dWRTLVplOVZaa00yd2c1ZUtMTnE5MWdKZDBF?oc=5",
-      "publishedAt": "2026-11-27T15:20:03Z",
-      "firstSeen": "2026-11-28T20:20:17Z",
-      "lastSeen": "2026-11-29T20:41:50Z",
+      "lastSeen": "2026-12-03T15:08:29Z",
       "sourceQueries": [
         "enterprise-deployments"
       ],
