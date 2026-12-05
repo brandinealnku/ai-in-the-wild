@@ -1,7 +1,139 @@
 {
   "schemaVersion": 1,
-  "lastAssessmentAt": "2026-12-04T20:59:56Z",
+  "lastAssessmentAt": "2026-12-05T20:42:26Z",
   "drafts": [
+    {
+      "candidateId": "candidate-0efba256201f4e41",
+      "title": "From improvisation to strategy: where next for AI in business?",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONlNBdl9KY1l3WGg0OVhRZFpTQkFCcTZGUFdCWXUteS1CalJ4SEM0Nzg0OFNBQVBLVzh2dTI4akhXQllSX204aHE2VkUtbS1Edk5teUJVMDhMcU12bWNQZkt2RXVQaWJsWGRMeEp5d0g5U05lNUZvRTBLa29NQW1fNGE1Z2FYSFlqZy1tYkFtMVpXNzZmMTEwTGQxQ1czMWNGd0l5RXNGMmRfckxQ?oc=5",
+      "assessedAt": "2026-12-05T20:42:26Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-0efba256201f4e41",
+        "company": "",
+        "title": "From improvisation to strategy: where next for AI in business?",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-02",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONlNBdl9KY1l3WGg0OVhRZFpTQkFCcTZGUFdCWXUteS1CalJ4SEM0Nzg0OFNBQVBLVzh2dTI4akhXQllSX204aHE2VkUtbS1Edk5teUJVMDhMcU12bWNQZkt2RXVQaWJsWGRMeEp5d0g5U05lNUZvRTBLa29NQW1fNGE1Z2FYSFlqZy1tYkFtMVpXNzZmMTEwTGQxQ1czMWNGd0l5RXNGMmRfckxQ?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
+    {
+      "candidateId": "candidate-f1899fbb2852c3d5",
+      "title": "Palo Alto Networks to buy AI startup Applied Compute in $4.5 billion deal",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZWJmY2pBOU4yOUU3RU5XUjRnT2tJY05mTk9zSjNYR21PY0lLN2RRd2FZeHE0ZVJENnNnQzRrSlhlMUxFODl6eXUtaHlHUEFGajNnM2R4Q2Vyd1IxOGlabUZzRGZMa1pjTDFET1dsNlYxejI0S29uZVFvYWl3U19DeWdCTk1VYmJNRldpUmtGelZUWjVVdUMwUGJ6bTFpYzB5SUl0WmNXb3JoSTFuRmUtSzRHckxYWDdJTlZJSEtQTnNPWU9JUzl1RV9mUkR2RlhzQXJDcFUza1JOY2t5M3Fr0gHkAUFVX3lxTE9WT2NmUFp1bWt5OTBuYktrSGVJd29INHNrbnNnc1UyMUt0WHJ1YXZUTjd6SHBadEZhaFRucFA3eW1IRXU5MjRkelpiVGt3NTdTT2t1ZENIcmxadmFsLXRvT0laYnhZUWIxMzBzMkl2MlFybWlrYWJWZEJIUVhZQWllZWRqOXNfc05KZmRGNU9OUW0wX1ZZY0QyeGQ5UEZ0NDBGcDBpbmxvdFdJdEJHMld5cTY3Z3JRdW1SVlJjVnJ2cXNDckFualltai1Wa3BKajRfSlBVcE11RmZFRWxacnp3QUFvbQ?oc=5",
+      "assessedAt": "2026-12-05T20:42:26Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-f1899fbb2852c3d5",
+        "company": "",
+        "title": "Palo Alto Networks to buy AI startup Applied Compute in $4.5 billion deal",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-11-19",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZWJmY2pBOU4yOUU3RU5XUjRnT2tJY05mTk9zSjNYR21PY0lLN2RRd2FZeHE0ZVJENnNnQzRrSlhlMUxFODl6eXUtaHlHUEFGajNnM2R4Q2Vyd1IxOGlabUZzRGZMa1pjTDFET1dsNlYxejI0S29uZVFvYWl3U19DeWdCTk1VYmJNRldpUmtGelZUWjVVdUMwUGJ6bTFpYzB5SUl0WmNXb3JoSTFuRmUtSzRHckxYWDdJTlZJSEtQTnNPWU9JUzl1RV9mUkR2RlhzQXJDcFUza1JOY2t5M3Fr0gHkAUFVX3lxTE9WT2NmUFp1bWt5OTBuYktrSGVJd29INHNrbnNnc1UyMUt0WHJ1YXZUTjd6SHBadEZhaFRucFA3eW1IRXU5MjRkelpiVGt3NTdTT2t1ZENIcmxadmFsLXRvT0laYnhZUWIxMzBzMkl2MlFybWlrYWJWZEJIUVhZQWllZWRqOXNfc05KZmRGNU9OUW0wX1ZZY0QyeGQ5UEZ0NDBGcDBpbmxvdFdJdEJHMld5cTY3Z3JRdW1SVlJjVnJ2cXNDckFualltai1Wa3BKajRfSlBVcE11RmZFRWxacnp3QUFvbQ?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
     {
       "candidateId": "candidate-9099ab3f9d67ac82",
       "title": "The Early Scale: McKinsey expects Physical AI value to shift to deployment",
