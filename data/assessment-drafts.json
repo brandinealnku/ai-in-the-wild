@@ -1,7 +1,139 @@
 {
   "schemaVersion": 1,
-  "lastAssessmentAt": "2026-12-05T20:42:26Z",
+  "lastAssessmentAt": "2026-12-06T20:43:21Z",
   "drafts": [
+    {
+      "candidateId": "candidate-ad9c0ebdf48fe67e",
+      "title": "South Korea's Crewn AI Teams Up with Motif Technologies to Target Enterprise AI for Security-Conscious Industries",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Zd3BPLXluNWgyS0V4UTVORVV3VmM1OU0zamVFcC1VMlVMbDlTaXlxZlJsMHRxekluM091WGRleXVST29jeE5VQzUzclkwZGdPeDI4TDVzOGZTbVpDMS1FcGNQeVE0WU1KRnlCYUVhbTZVSElRX2c?oc=5",
+      "assessedAt": "2026-12-06T20:43:21Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-ad9c0ebdf48fe67e",
+        "company": "",
+        "title": "South Korea's Crewn AI Teams Up with Motif Technologies to Target Enterprise AI for Security-Conscious Industries",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-01",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Zd3BPLXluNWgyS0V4UTVORVV3VmM1OU0zamVFcC1VMlVMbDlTaXlxZlJsMHRxekluM091WGRleXVST29jeE5VQzUzclkwZGdPeDI4TDVzOGZTbVpDMS1FcGNQeVE0WU1KRnlCYUVhbTZVSElRX2c?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
+    {
+      "candidateId": "candidate-65322d0935ad9d5c",
+      "title": "Aries Global Secures $500 Million To Buy Technology Companies And Expand AI Deployment",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaWl5SGNOTGRvWVZwZ05kUmVzZnhWSDIxQV9zeTJTbEpFZE9DLTV6SUhZdzIyY210R1UxM1NQcXhJS3pXYUdicjMwcmFiVDFEZ2ZqbU4zdVdYM21aRGJJLU1QYjRveldNZkpFdk8teVktTDZWZ2lzZkJrV0swRFBremNvNkFOdXA4LWhlR3FUd1JpcXRRdC16Zmt2MDRWeE9nQzVFdGxLRU4?oc=5",
+      "assessedAt": "2026-12-06T20:43:21Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-65322d0935ad9d5c",
+        "company": "",
+        "title": "Aries Global Secures $500 Million To Buy Technology Companies And Expand AI Deployment",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-01",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaWl5SGNOTGRvWVZwZ05kUmVzZnhWSDIxQV9zeTJTbEpFZE9DLTV6SUhZdzIyY210R1UxM1NQcXhJS3pXYUdicjMwcmFiVDFEZ2ZqbU4zdVdYM21aRGJJLU1QYjRveldNZkpFdk8teVktTDZWZ2lzZkJrV0swRFBremNvNkFOdXA4LWhlR3FUd1JpcXRRdC16Zmt2MDRWeE9nQzVFdGxLRU4?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
     {
       "candidateId": "candidate-0efba256201f4e41",
       "title": "From improvisation to strategy: where next for AI in business?",
