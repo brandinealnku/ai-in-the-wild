@@ -1,59 +1,59 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-06T20:43:19Z",
+  "checkedAt": "2026-12-08T02:19:27Z",
   "status": "healthy",
   "sourceSuccessCount": 6,
   "sourceTotal": 6,
-  "newCandidates": 86,
+  "newCandidates": 113,
   "totalCandidates": 300,
   "pendingReview": 300,
   "sources": {
     "enterprise-deployments": {
       "success": true,
-      "checkedAt": "2026-12-06T20:43:19Z",
-      "lastSuccessAt": "2026-12-06T20:43:19Z",
-      "recordsSeen": 60,
-      "newCandidates": 9,
-      "note": "Google News RSS discovery; not primary evidence."
-    },
-    "measurable-results": {
-      "success": true,
-      "checkedAt": "2026-12-06T20:43:19Z",
-      "lastSuccessAt": "2026-12-06T20:43:19Z",
-      "recordsSeen": 60,
-      "newCandidates": 19,
-      "note": "Google News RSS discovery; not primary evidence."
-    },
-    "failures-incidents": {
-      "success": true,
-      "checkedAt": "2026-12-06T20:43:19Z",
-      "lastSuccessAt": "2026-12-06T20:43:19Z",
-      "recordsSeen": 35,
-      "newCandidates": 18,
-      "note": "Google News RSS discovery; not primary evidence."
-    },
-    "health-finance": {
-      "success": true,
-      "checkedAt": "2026-12-06T20:43:19Z",
-      "lastSuccessAt": "2026-12-06T20:43:19Z",
+      "checkedAt": "2026-12-08T02:19:27Z",
+      "lastSuccessAt": "2026-12-08T02:19:27Z",
       "recordsSeen": 60,
       "newCandidates": 20,
       "note": "Google News RSS discovery; not primary evidence."
     },
+    "measurable-results": {
+      "success": true,
+      "checkedAt": "2026-12-08T02:19:27Z",
+      "lastSuccessAt": "2026-12-08T02:19:27Z",
+      "recordsSeen": 60,
+      "newCandidates": 13,
+      "note": "Google News RSS discovery; not primary evidence."
+    },
+    "failures-incidents": {
+      "success": true,
+      "checkedAt": "2026-12-08T02:19:27Z",
+      "lastSuccessAt": "2026-12-08T02:19:27Z",
+      "recordsSeen": 43,
+      "newCandidates": 11,
+      "note": "Google News RSS discovery; not primary evidence."
+    },
+    "health-finance": {
+      "success": true,
+      "checkedAt": "2026-12-08T02:19:27Z",
+      "lastSuccessAt": "2026-12-08T02:19:27Z",
+      "recordsSeen": 60,
+      "newCandidates": 6,
+      "note": "Google News RSS discovery; not primary evidence."
+    },
     "manufacturing-retail": {
       "success": true,
-      "checkedAt": "2026-12-06T20:43:19Z",
-      "lastSuccessAt": "2026-12-06T20:43:19Z",
+      "checkedAt": "2026-12-08T02:19:27Z",
+      "lastSuccessAt": "2026-12-08T02:19:27Z",
       "recordsSeen": 60,
-      "newCandidates": 14,
+      "newCandidates": 43,
       "note": "Google News RSS discovery; not primary evidence."
     },
     "agentic-workflows": {
       "success": true,
-      "checkedAt": "2026-12-06T20:43:19Z",
-      "lastSuccessAt": "2026-12-06T20:43:19Z",
-      "recordsSeen": 58,
-      "newCandidates": 6,
+      "checkedAt": "2026-12-08T02:19:27Z",
+      "lastSuccessAt": "2026-12-08T02:19:27Z",
+      "recordsSeen": 55,
+      "newCandidates": 20,
       "note": "Google News RSS discovery; not primary evidence."
     }
   },

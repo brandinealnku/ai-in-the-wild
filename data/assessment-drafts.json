@@ -1,7 +1,139 @@
 {
   "schemaVersion": 1,
-  "lastAssessmentAt": "2026-12-06T20:43:21Z",
+  "lastAssessmentAt": "2026-12-08T02:19:30Z",
   "drafts": [
+    {
+      "candidateId": "candidate-af6c3bbb1a9d47b5",
+      "title": "Artificio Introduces SAP AI Agent Readiness Program to Help Enterprises Move from AI Pilots to Production",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPT3VLOEZXTkFGc21XVW1KQm1Jb0EwcEh3MFR3SzJBcWZrdU1Mb0JKY3luOHctVE5OYTJqblhYN05yTXlVcUR6ZkQwS0RfVW9fWXIyOFI0SkptR3VLdkg5QnF0STJLUWZtYkIyYUo3VVh5U3BqNklCT055U2RmTjZzak1xS2s1Mk9ZbDJWVHhKN2ppU2dPaU00OGxMSi1TWFcxRVdXelJiVUNwMlRQVEZuSG05VWFrRVo1TmFWMVhiSEg0SUp1NzRCN3RIOUl2a04tM0k4cnFxaF9oZHV1TC1fbWVBSHBQSmNENzUyMHdyZlVyVjlPN2dCeXpJOA?oc=5",
+      "assessedAt": "2026-12-08T02:19:30Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-af6c3bbb1a9d47b5",
+        "company": "",
+        "title": "Artificio Introduces SAP AI Agent Readiness Program to Help Enterprises Move from AI Pilots to Production",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-02",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPT3VLOEZXTkFGc21XVW1KQm1Jb0EwcEh3MFR3SzJBcWZrdU1Mb0JKY3luOHctVE5OYTJqblhYN05yTXlVcUR6ZkQwS0RfVW9fWXIyOFI0SkptR3VLdkg5QnF0STJLUWZtYkIyYUo3VVh5U3BqNklCT055U2RmTjZzak1xS2s1Mk9ZbDJWVHhKN2ppU2dPaU00OGxMSi1TWFcxRVdXelJiVUNwMlRQVEZuSG05VWFrRVo1TmFWMVhiSEg0SUp1NzRCN3RIOUl2a04tM0k4cnFxaF9oZHV1TC1fbWVBSHBQSmNENzUyMHdyZlVyVjlPN2dCeXpJOA?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
+    {
+      "candidateId": "candidate-34df68d5b10666c0",
+      "title": "Teleperformance's latest results spotlight Africa's AI opportunity",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQb1hrb2d2VE1nSFUtNEN5cnNBZHdFY1BGR0pUNW45R090UXFoZUxhYzRBVy1Fd2lkaXFCaDk1em9sWkNxMFVmdFh5bVYyWnBDQ1U1VmtscG92dmZYNWZpRGNXNUNiakl4Y1FMbkg1YUpEY0xieDM0QVM2dEVpNE9xVGtNa05fTTlBODg0MnZKOVo5Tnk3RDFBcm1LdElVVmRaWnBkcV9NS2lKTGZNTWUzODRfNA?oc=5",
+      "assessedAt": "2026-12-08T02:19:30Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-34df68d5b10666c0",
+        "company": "",
+        "title": "Teleperformance's latest results spotlight Africa's AI opportunity",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-11-10",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQb1hrb2d2VE1nSFUtNEN5cnNBZHdFY1BGR0pUNW45R090UXFoZUxhYzRBVy1Fd2lkaXFCaDk1em9sWkNxMFVmdFh5bVYyWnBDQ1U1VmtscG92dmZYNWZpRGNXNUNiakl4Y1FMbkg1YUpEY0xieDM0QVM2dEVpNE9xVGtNa05fTTlBODg0MnZKOVo5Tnk3RDFBcm1LdElVVmRaWnBkcV9NS2lKTGZNTWUzODRfNA?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
     {
       "candidateId": "candidate-ad9c0ebdf48fe67e",
       "title": "South Korea's Crewn AI Teams Up with Motif Technologies to Target Enterprise AI for Security-Conscious Industries",
