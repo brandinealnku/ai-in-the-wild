@@ -1,59 +1,59 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-08T02:19:27Z",
-  "status": "healthy",
-  "sourceSuccessCount": 6,
+  "checkedAt": "2026-12-08T23:38:11Z",
+  "status": "degraded",
+  "sourceSuccessCount": 3,
   "sourceTotal": 6,
-  "newCandidates": 113,
+  "newCandidates": 50,
   "totalCandidates": 300,
   "pendingReview": 300,
   "sources": {
     "enterprise-deployments": {
-      "success": true,
-      "checkedAt": "2026-12-08T02:19:27Z",
+      "success": false,
+      "checkedAt": "2026-12-08T23:38:11Z",
       "lastSuccessAt": "2026-12-08T02:19:27Z",
-      "recordsSeen": 60,
-      "newCandidates": 20,
-      "note": "Google News RSS discovery; not primary evidence."
+      "recordsSeen": 0,
+      "newCandidates": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "measurable-results": {
       "success": true,
-      "checkedAt": "2026-12-08T02:19:27Z",
-      "lastSuccessAt": "2026-12-08T02:19:27Z",
+      "checkedAt": "2026-12-08T23:38:11Z",
+      "lastSuccessAt": "2026-12-08T23:38:11Z",
       "recordsSeen": 60,
-      "newCandidates": 13,
+      "newCandidates": 22,
       "note": "Google News RSS discovery; not primary evidence."
     },
     "failures-incidents": {
-      "success": true,
-      "checkedAt": "2026-12-08T02:19:27Z",
+      "success": false,
+      "checkedAt": "2026-12-08T23:38:11Z",
       "lastSuccessAt": "2026-12-08T02:19:27Z",
-      "recordsSeen": 43,
-      "newCandidates": 11,
-      "note": "Google News RSS discovery; not primary evidence."
+      "recordsSeen": 0,
+      "newCandidates": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "health-finance": {
-      "success": true,
-      "checkedAt": "2026-12-08T02:19:27Z",
+      "success": false,
+      "checkedAt": "2026-12-08T23:38:11Z",
       "lastSuccessAt": "2026-12-08T02:19:27Z",
-      "recordsSeen": 60,
-      "newCandidates": 6,
-      "note": "Google News RSS discovery; not primary evidence."
+      "recordsSeen": 0,
+      "newCandidates": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "manufacturing-retail": {
       "success": true,
-      "checkedAt": "2026-12-08T02:19:27Z",
-      "lastSuccessAt": "2026-12-08T02:19:27Z",
+      "checkedAt": "2026-12-08T23:38:11Z",
+      "lastSuccessAt": "2026-12-08T23:38:11Z",
       "recordsSeen": 60,
-      "newCandidates": 43,
+      "newCandidates": 9,
       "note": "Google News RSS discovery; not primary evidence."
     },
     "agentic-workflows": {
       "success": true,
-      "checkedAt": "2026-12-08T02:19:27Z",
-      "lastSuccessAt": "2026-12-08T02:19:27Z",
-      "recordsSeen": 55,
-      "newCandidates": 20,
+      "checkedAt": "2026-12-08T23:38:11Z",
+      "lastSuccessAt": "2026-12-08T23:38:11Z",
+      "recordsSeen": 52,
+      "newCandidates": 19,
       "note": "Google News RSS discovery; not primary evidence."
     }
   },
