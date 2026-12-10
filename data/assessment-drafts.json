@@ -1,7 +1,139 @@
 {
   "schemaVersion": 1,
-  "lastAssessmentAt": "2026-12-08T23:38:13Z",
+  "lastAssessmentAt": "2026-12-10T03:21:10Z",
   "drafts": [
+    {
+      "candidateId": "candidate-cf16834477e52795",
+      "title": "Physical AI is breaking out of the box",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNazhDQlQtVGRadVpPVHg3ZlgxVTBIeU9LREQzMkZWQUNxdXh0MTdkbEtiYWlFZzJiVzdTYmRYejVfN1hKZG1TZlJqdkxIMU5HNnNBUTdwNW53NjMtUVEwTHRFeXhXdjB6dC1ISHFrR19ROXpzNGxaRnJCUGh4cWJuZ1gtUFR6QUdLQ182dndvLXk3ZnhHaHI3blMtd29FT3hT?oc=5",
+      "assessedAt": "2026-12-10T03:21:10Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-cf16834477e52795",
+        "company": "",
+        "title": "Physical AI is breaking out of the box",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-11-20",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNazhDQlQtVGRadVpPVHg3ZlgxVTBIeU9LREQzMkZWQUNxdXh0MTdkbEtiYWlFZzJiVzdTYmRYejVfN1hKZG1TZlJqdkxIMU5HNnNBUTdwNW53NjMtUVEwTHRFeXhXdjB6dC1ISHFrR19ROXpzNGxaRnJCUGh4cWJuZ1gtUFR6QUdLQ182dndvLXk3ZnhHaHI3blMtd29FT3hT?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
+    {
+      "candidateId": "candidate-d2eab0480adf4447",
+      "title": "Open-source models gain ground across Asia-Pacific",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQckxJbGp1Y1BRMmE2U2FUb1pqZWUxMFd3LUp3ZFVnTzNGS2JCQW5UTU5fbmxKZlo2ZGJnNlFucEVLQVlLOUs4dENnLTJvTXhQQlN2VFdYMnZqS0V2Nmx1STJzNlk4SUotckloWjgtd2J2dVJBNGFQUzZnOFp3UTN3Ymp3?oc=5",
+      "assessedAt": "2026-12-10T03:21:10Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-d2eab0480adf4447",
+        "company": "",
+        "title": "Open-source models gain ground across Asia-Pacific",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-11-16",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQckxJbGp1Y1BRMmE2U2FUb1pqZWUxMFd3LUp3ZFVnTzNGS2JCQW5UTU5fbmxKZlo2ZGJnNlFucEVLQVlLOUs4dENnLTJvTXhQQlN2VFdYMnZqS0V2Nmx1STJzNlk4SUotckloWjgtd2J2dVJBNGFQUzZnOFp3UTN3Ymp3?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
     {
       "candidateId": "candidate-1775f63e8bec0e9a",
       "title": "AI productivity gains to slow headcount, SAP CFO predicts",
