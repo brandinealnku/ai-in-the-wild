@@ -1,7 +1,139 @@
 {
   "schemaVersion": 1,
-  "lastAssessmentAt": "2026-12-10T03:21:10Z",
+  "lastAssessmentAt": "2026-12-11T05:58:57Z",
   "drafts": [
+    {
+      "candidateId": "candidate-592b2bd50bbc26ce",
+      "title": "Teleperformance’s Latest Results Highlight Momentum in AI-Powered Business Services",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUTcwQm0yWVd6NGd5N0J3ZWQxODYwSUN1VmpaekV6c24zNkxhNms4RHlJRW93aXRRR0E1dmZiRThiUlNnUUVnMjVCMThmaW05VzVfekk4eU5penhjMlFIbUdBaTI0ZE16RlVldXdCVUh6VXVwa1FuZWVZbWRqMFc2MDgzbnBlM3RVRml1OXlSeWVWZDh2RGlhVjNTa1NqUkc1UXFxMTRDN2hPMEYyQUE?oc=5",
+      "assessedAt": "2026-12-11T05:58:57Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-592b2bd50bbc26ce",
+        "company": "",
+        "title": "Teleperformance’s Latest Results Highlight Momentum in AI-Powered Business Services",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-11-11",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUTcwQm0yWVd6NGd5N0J3ZWQxODYwSUN1VmpaekV6c24zNkxhNms4RHlJRW93aXRRR0E1dmZiRThiUlNnUUVnMjVCMThmaW05VzVfekk4eU5penhjMlFIbUdBaTI0ZE16RlVldXdCVUh6VXVwa1FuZWVZbWRqMFc2MDgzbnBlM3RVRml1OXlSeWVWZDh2RGlhVjNTa1NqUkc1UXFxMTRDN2hPMEYyQUE?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
+    {
+      "candidateId": "candidate-b5e733d242d01e1d",
+      "title": "Nio forecasts 10-point gross margin boost from AI deployment",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc1paX1hJcnFvdVlvbU9RZ0hFbHpSMTlueWYwbGxiZVBMYk01VlI4UWZGNmpxZXQ5T211eWNVWUhXemFfXzlGUHZpanprNDNNb2NOOF95VjZacTN2RHZiODJsbnZ1UkRpdGxpSWhJc09zU0JVMkNwcmh1bXg5bm9XcUk5cU93WlAtbUNxR2ItbXpEX3Bpa1VvR3NMR1kyYkRxM0xfMXpBVVlpVjB4NUFRRVdjNA?oc=5",
+      "assessedAt": "2026-12-11T05:58:57Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-b5e733d242d01e1d",
+        "company": "",
+        "title": "Nio forecasts 10-point gross margin boost from AI deployment",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-11-25",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc1paX1hJcnFvdVlvbU9RZ0hFbHpSMTlueWYwbGxiZVBMYk01VlI4UWZGNmpxZXQ5T211eWNVWUhXemFfXzlGUHZpanprNDNNb2NOOF95VjZacTN2RHZiODJsbnZ1UkRpdGxpSWhJc09zU0JVMkNwcmh1bXg5bm9XcUk5cU93WlAtbUNxR2ItbXpEX3Bpa1VvR3NMR1kyYkRxM0xfMXpBVVlpVjB4NUFRRVdjNA?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
     {
       "candidateId": "candidate-cf16834477e52795",
       "title": "Physical AI is breaking out of the box",
