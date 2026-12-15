@@ -1,7 +1,139 @@
 {
   "schemaVersion": 1,
-  "lastAssessmentAt": "2026-12-13T04:41:29Z",
+  "lastAssessmentAt": "2026-12-15T10:10:22Z",
   "drafts": [
+    {
+      "candidateId": "candidate-28f419ca2cc1428b",
+      "title": "SpaceX Sells $32 Bil Of Debt For AI Chips. But Yields, Orbital Deployment Raise Concerns.",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdnpWWjMyRktmbkp0QXYyWnBRNnJDU0hOZXoxeG9oQmw4QUFDVll5WnVQbklIZzFTdXZyeFFXdE5PWjdzcU1NLUhjSExHWHRwSXNXb1FyX0cwcEFQal9OUm4zUG96SFZtZzN4UlpFdjQwYlgwWmJPOWNBQi1aaEkzRjgyVFhxdkRHazRoX0Q4SkRoRHhqUzNqQVlPamFTYW1tem9TT0l5LVhhMWE2SjhWUEZkdTlYS0ttYkd5dQ?oc=5",
+      "assessedAt": "2026-12-15T10:10:22Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-28f419ca2cc1428b",
+        "company": "",
+        "title": "SpaceX Sells $32 Bil Of Debt For AI Chips. But Yields, Orbital Deployment Raise Concerns.",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-11-20",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdnpWWjMyRktmbkp0QXYyWnBRNnJDU0hOZXoxeG9oQmw4QUFDVll5WnVQbklIZzFTdXZyeFFXdE5PWjdzcU1NLUhjSExHWHRwSXNXb1FyX0cwcEFQal9OUm4zUG96SFZtZzN4UlpFdjQwYlgwWmJPOWNBQi1aaEkzRjgyVFhxdkRHazRoX0Q4SkRoRHhqUzNqQVlPamFTYW1tem9TT0l5LVhhMWE2SjhWUEZkdTlYS0ttYkd5dQ?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
+    {
+      "candidateId": "candidate-6e3e533df189436d",
+      "title": "Blackstone hires BCG's Gaurav Jindal to lead AI deployment in Asia",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNFJkVEMya211eUZBclhkVmZJR0pZVFY3R2JfQ08xZ3NQYjZROGhBYmNEaF9CcVMySkczYml1T1hfUDZibno2b1ZpMDQtNUU5RW5WRjZWWk02Rm56VV9Jek45S2hlWjc0TlRuU095OGJ1bFJ6R215bnhKc2V4dGVOWm5TQnRDQ2lfTHViUUl2bkZibjdJYlV5SmR4bjEyWXp5ZVpYNW9qbXVGY0h5MGI2Z2NrNlhzSEtxRVA5NHZtdVFzMVEyWGZPU0QzM2tiOUVU0gHWAUFVX3lxTE9zcDF1YXI1bGhGbmZST3hQU2FneEhST0p5N1hCTGRxWjRTRGlHVFQ3cVdvTU85V1hQM1JOanp5RU9aZ3QxV01DanV0eHFYX3QzQkJNb2FBd1l1dWFKRml5Z0NTQUhMRGFjWUlsblRnX2VvQUFidGpDcnhMeGFXaFNsTnZTSENmNXBiaERlVUNIdTNFbFNyTDdvSmx2NEVueEN4SUxzTlRrNVdzQlZ4cVA0WC1kazB4UE1tTXlmOXFhbU95RjJ6VHFJaEQyUS02dUVfSlk0RlE?oc=5",
+      "assessedAt": "2026-12-15T10:10:22Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-6e3e533df189436d",
+        "company": "",
+        "title": "Blackstone hires BCG's Gaurav Jindal to lead AI deployment in Asia",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-14",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNFJkVEMya211eUZBclhkVmZJR0pZVFY3R2JfQ08xZ3NQYjZROGhBYmNEaF9CcVMySkczYml1T1hfUDZibno2b1ZpMDQtNUU5RW5WRjZWWk02Rm56VV9Jek45S2hlWjc0TlRuU095OGJ1bFJ6R215bnhKc2V4dGVOWm5TQnRDQ2lfTHViUUl2bkZibjdJYlV5SmR4bjEyWXp5ZVpYNW9qbXVGY0h5MGI2Z2NrNlhzSEtxRVA5NHZtdVFzMVEyWGZPU0QzM2tiOUVU0gHWAUFVX3lxTE9zcDF1YXI1bGhGbmZST3hQU2FneEhST0p5N1hCTGRxWjRTRGlHVFQ3cVdvTU85V1hQM1JOanp5RU9aZ3QxV01DanV0eHFYX3QzQkJNb2FBd1l1dWFKRml5Z0NTQUhMRGFjWUlsblRnX2VvQUFidGpDcnhMeGFXaFNsTnZTSENmNXBiaERlVUNIdTNFbFNyTDdvSmx2NEVueEN4SUxzTlRrNVdzQlZ4cVA0WC1kazB4UE1tTXlmOXFhbU95RjJ6VHFJaEQyUS02dUVfSlk0RlE?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
     {
       "candidateId": "candidate-d6b100ec97a5807f",
       "title": "ACTAVA Launches Agent Cloud to Accelerate Enterprise AI Deployment",
