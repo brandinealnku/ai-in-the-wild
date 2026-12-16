@@ -1,7 +1,139 @@
 {
   "schemaVersion": 1,
-  "lastAssessmentAt": "2026-12-16T06:00:13Z",
+  "lastAssessmentAt": "2026-12-16T21:14:37Z",
   "drafts": [
+    {
+      "candidateId": "candidate-79a7131c44f8b561",
+      "title": "AM Markets Need to Know: Warren Buffett dies at 96, OpenAI plans major AI chip deployment, and more",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNakFxWmFOV0pncTdtSThTTEE4akRjVkYtcXhHTEhHdURlMVRXTURrZV95bzNWanlYX2lBcmluZ0JYUGxuSk9oSGREdHJWb3R1RjlubjVzU0t2aUExZlNXdWtuWHVFeld5czRvNjhuMkxJdVl2YmJtNWY5UFVFakZfUUZuMktwR19qNEI5VTdDODVWb0RISlcxcnBuX24zbXZZQmFGUG9PUDNWUno1SHdCQjc0X1d4YkFKYXZ1cXdSS1NlOEhtRTVvUmtQTTR3ajg4ejE5VXRvdHBPUDgtUUV4OUxoZmhlTkdwM2lVbEZlTmM?oc=5",
+      "assessedAt": "2026-12-16T21:14:37Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-79a7131c44f8b561",
+        "company": "",
+        "title": "AM Markets Need to Know: Warren Buffett dies at 96, OpenAI plans major AI chip deployment, and more",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-02",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNakFxWmFOV0pncTdtSThTTEE4akRjVkYtcXhHTEhHdURlMVRXTURrZV95bzNWanlYX2lBcmluZ0JYUGxuSk9oSGREdHJWb3R1RjlubjVzU0t2aUExZlNXdWtuWHVFeld5czRvNjhuMkxJdVl2YmJtNWY5UFVFakZfUUZuMktwR19qNEI5VTdDODVWb0RISlcxcnBuX24zbXZZQmFGUG9PUDNWUno1SHdCQjc0X1d4YkFKYXZ1cXdSS1NlOEhtRTVvUmtQTTR3ajg4ejE5VXRvdHBPUDgtUUV4OUxoZmhlTkdwM2lVbEZlTmM?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
+    {
+      "candidateId": "candidate-8db1ba74ef87d939",
+      "title": "SCX.ai to deploy second sovereign AI compute node in Melbourne",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZ3FhcG5YR0ZMenNpVUJ5VkJFMDdvT3dzTE0tV1hqTjJjSnFPMUEtUGdLZ0NNdkhHVFhYTVQwNXdFZ0RKMFZjZDlCZDlpLURKNmM2LXhMdVp1VWxKdUR6dFJ1Sk5XRGwzSzRpZW1sbFhKRS11OGxtNXlHTGtRR0J3VFI0ZjdtNzdpMTZrc3hpTlgwRi13c3FDU1BNVjRjeERuSk5weTY4Ql9yYmI0VVg3N0xDN0dES21ISkRYRkVPelF4NkFIUFE4VTNLUWdwdWUzVDA2d285YXZhZXM3MDhrVjhZSnpJcHRHZ050X9IB8gFBVV95cUxQb2twYzQ2QkdSQXVobHNLOW84MFpqWWdPSXkzY0xvRE5xS1h2cUxtM1daV3YyX2RqRm03ZWc1MjRjaGpEXzZKRkFCb1V3VXdmcmx3VG54UkRfZVlwR1ZTc3JFMTFGSkZJQmNhLUtOd3RUVVVEYmNjaXE2NkxDSldLdFZlUV92d19DN1lmV3RaZERrZVJJMGxOMjhwR21xUEJ2SFBDU0Y4OWhYLW5oOTN1aDh6Y0NDX2czUXpROC1GZGVaM2RGZW13Yy12dS1WRERnVUN0Z2ZzQWxRR3FTU1VmSkw1VUxJVEw0VFE0dUxxTFRRQQ?oc=5",
+      "assessedAt": "2026-12-16T21:14:37Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-8db1ba74ef87d939",
+        "company": "",
+        "title": "SCX.ai to deploy second sovereign AI compute node in Melbourne",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-09",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZ3FhcG5YR0ZMenNpVUJ5VkJFMDdvT3dzTE0tV1hqTjJjSnFPMUEtUGdLZ0NNdkhHVFhYTVQwNXdFZ0RKMFZjZDlCZDlpLURKNmM2LXhMdVp1VWxKdUR6dFJ1Sk5XRGwzSzRpZW1sbFhKRS11OGxtNXlHTGtRR0J3VFI0ZjdtNzdpMTZrc3hpTlgwRi13c3FDU1BNVjRjeERuSk5weTY4Ql9yYmI0VVg3N0xDN0dES21ISkRYRkVPelF4NkFIUFE4VTNLUWdwdWUzVDA2d285YXZhZXM3MDhrVjhZSnpJcHRHZ050X9IB8gFBVV95cUxQb2twYzQ2QkdSQXVobHNLOW84MFpqWWdPSXkzY0xvRE5xS1h2cUxtM1daV3YyX2RqRm03ZWc1MjRjaGpEXzZKRkFCb1V3VXdmcmx3VG54UkRfZVlwR1ZTc3JFMTFGSkZJQmNhLUtOd3RUVVVEYmNjaXE2NkxDSldLdFZlUV92d19DN1lmV3RaZERrZVJJMGxOMjhwR21xUEJ2SFBDU0Y4OWhYLW5oOTN1aDh6Y0NDX2czUXpROC1GZGVaM2RGZW13Yy12dS1WRERnVUN0Z2ZzQWxRR3FTU1VmSkw1VUxJVEw0VFE0dUxxTFRRQQ?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
     {
       "candidateId": "candidate-228a7a7473f12d4b",
       "title": "Three lessons from century-old companies on delivering AI transformation",
