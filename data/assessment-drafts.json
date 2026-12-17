@@ -1,7 +1,139 @@
 {
   "schemaVersion": 1,
-  "lastAssessmentAt": "2026-12-16T21:14:37Z",
+  "lastAssessmentAt": "2026-12-17T17:57:48Z",
   "drafts": [
+    {
+      "candidateId": "candidate-8678568c14b21dbb",
+      "title": "Agility Robotics Highlights Growing Commercial Momentum and Advances in Physical AI",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdkJ2Zjcybk5OT19UWi1JVmlmazJfaXZFMDBQZmRJSzFQSnp5WWh1S0NSUDNpUGhoY1VUXzA4bHVwZFdwcmw2UWpadXljRG9ZcDVuRTgwUEQ1N2NYejBLeVFwbndEMktMQ09VMjV6OTZ6bmF0cVlfX285dGoyNkozWHRIVzdGQk56RlNrbXJMamtPYnlkT1loUzJDNGVuYTZDRmMxdC1ZN1FodXF3UG9md2NBVlhnWDhvOHRZZXZhTTFKWWZTTFpvUg?oc=5",
+      "assessedAt": "2026-12-17T17:57:48Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-8678568c14b21dbb",
+        "company": "",
+        "title": "Agility Robotics Highlights Growing Commercial Momentum and Advances in Physical AI",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-17",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdkJ2Zjcybk5OT19UWi1JVmlmazJfaXZFMDBQZmRJSzFQSnp5WWh1S0NSUDNpUGhoY1VUXzA4bHVwZFdwcmw2UWpadXljRG9ZcDVuRTgwUEQ1N2NYejBLeVFwbndEMktMQ09VMjV6OTZ6bmF0cVlfX285dGoyNkozWHRIVzdGQk56RlNrbXJMamtPYnlkT1loUzJDNGVuYTZDRmMxdC1ZN1FodXF3UG9md2NBVlhnWDhvOHRZZXZhTTFKWWZTTFpvUg?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
+    {
+      "candidateId": "candidate-2f90909333d2d8ac",
+      "title": "IREN Stock Surges Premarket – Neocloud Firm’s First Nvidia B300-Powered Managed AI Cloud Deployment Goes Live",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSE5odndrNUtTcUZrd3l2LVV1RVV5TUVsMFZZLTJnVnZoeG5DNEE4LUNDZ1JKNmk3N0V4Y1hCcXY1WDQ2dXZ2TGtzdDNqQmpqc1dSb0ZBNVFBem14TkdvUVRoRGRYdnU3TzUwYmk4M2tzZjBBUFNwVDFacWJPdjNGYnBqSTBSMFBMYVdMa1ZVOXpWbUhXc0tWNzRQWjZoMV94bWVpUVc4Tl9CLURIc0R1dk94QzJJaFZiaE1zc2hBdUU5TFBweXhveS1fb2tJeGhOaEl2a25RczlkNXVSU0hXUEZLdzJpb2JpY0xSLWRJMFpvNWhJWUFZa1ZadUM?oc=5",
+      "assessedAt": "2026-12-17T17:57:48Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-2f90909333d2d8ac",
+        "company": "",
+        "title": "IREN Stock Surges Premarket – Neocloud Firm’s First Nvidia B300-Powered Managed AI Cloud Deployment Goes Live",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-17",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSE5odndrNUtTcUZrd3l2LVV1RVV5TUVsMFZZLTJnVnZoeG5DNEE4LUNDZ1JKNmk3N0V4Y1hCcXY1WDQ2dXZ2TGtzdDNqQmpqc1dSb0ZBNVFBem14TkdvUVRoRGRYdnU3TzUwYmk4M2tzZjBBUFNwVDFacWJPdjNGYnBqSTBSMFBMYVdMa1ZVOXpWbUhXc0tWNzRQWjZoMV94bWVpUVc4Tl9CLURIc0R1dk94QzJJaFZiaE1zc2hBdUU5TFBweXhveS1fb2tJeGhOaEl2a25RczlkNXVSU0hXUEZLdzJpb2JpY0xSLWRJMFpvNWhJWUFZa1ZadUM?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
     {
       "candidateId": "candidate-79a7131c44f8b561",
       "title": "AM Markets Need to Know: Warren Buffett dies at 96, OpenAI plans major AI chip deployment, and more",
