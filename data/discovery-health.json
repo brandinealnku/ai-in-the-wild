@@ -1,59 +1,59 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T17:57:46Z",
+  "checkedAt": "2026-12-18T17:46:27Z",
   "status": "healthy",
   "sourceSuccessCount": 6,
   "sourceTotal": 6,
-  "newCandidates": 79,
+  "newCandidates": 89,
   "totalCandidates": 300,
   "pendingReview": 300,
   "sources": {
     "enterprise-deployments": {
       "success": true,
-      "checkedAt": "2026-12-17T17:57:46Z",
-      "lastSuccessAt": "2026-12-17T17:57:46Z",
-      "recordsSeen": 54,
-      "newCandidates": 15,
+      "checkedAt": "2026-12-18T17:46:27Z",
+      "lastSuccessAt": "2026-12-18T17:46:27Z",
+      "recordsSeen": 52,
+      "newCandidates": 16,
       "note": "Google News RSS discovery; not primary evidence."
     },
     "measurable-results": {
       "success": true,
-      "checkedAt": "2026-12-17T17:57:46Z",
-      "lastSuccessAt": "2026-12-17T17:57:46Z",
+      "checkedAt": "2026-12-18T17:46:27Z",
+      "lastSuccessAt": "2026-12-18T17:46:27Z",
       "recordsSeen": 60,
-      "newCandidates": 14,
+      "newCandidates": 16,
       "note": "Google News RSS discovery; not primary evidence."
     },
     "failures-incidents": {
       "success": true,
-      "checkedAt": "2026-12-17T17:57:46Z",
-      "lastSuccessAt": "2026-12-17T17:57:46Z",
-      "recordsSeen": 17,
+      "checkedAt": "2026-12-18T17:46:27Z",
+      "lastSuccessAt": "2026-12-18T17:46:27Z",
+      "recordsSeen": 20,
       "newCandidates": 5,
       "note": "Google News RSS discovery; not primary evidence."
     },
     "health-finance": {
       "success": true,
-      "checkedAt": "2026-12-17T17:57:46Z",
-      "lastSuccessAt": "2026-12-17T17:57:46Z",
+      "checkedAt": "2026-12-18T17:46:27Z",
+      "lastSuccessAt": "2026-12-18T17:46:27Z",
       "recordsSeen": 60,
-      "newCandidates": 14,
+      "newCandidates": 16,
       "note": "Google News RSS discovery; not primary evidence."
     },
     "manufacturing-retail": {
       "success": true,
-      "checkedAt": "2026-12-17T17:57:46Z",
-      "lastSuccessAt": "2026-12-17T17:57:46Z",
+      "checkedAt": "2026-12-18T17:46:27Z",
+      "lastSuccessAt": "2026-12-18T17:46:27Z",
       "recordsSeen": 60,
-      "newCandidates": 21,
+      "newCandidates": 22,
       "note": "Google News RSS discovery; not primary evidence."
     },
     "agentic-workflows": {
       "success": true,
-      "checkedAt": "2026-12-17T17:57:46Z",
-      "lastSuccessAt": "2026-12-17T17:57:46Z",
-      "recordsSeen": 42,
-      "newCandidates": 10,
+      "checkedAt": "2026-12-18T17:46:27Z",
+      "lastSuccessAt": "2026-12-18T17:46:27Z",
+      "recordsSeen": 47,
+      "newCandidates": 14,
       "note": "Google News RSS discovery; not primary evidence."
     }
   },

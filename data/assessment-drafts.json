@@ -1,7 +1,139 @@
 {
   "schemaVersion": 1,
-  "lastAssessmentAt": "2026-12-17T17:57:48Z",
+  "lastAssessmentAt": "2026-12-18T17:46:30Z",
   "drafts": [
+    {
+      "candidateId": "candidate-5c9824ab832d016a",
+      "title": "Appier Advances AI Model Development and Deployment with Three Papers Accepted at ICLR",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWVl5VUVWcDA2X3BfaWJnanZLTm0wd3pzaWNsYXRRMGxYRTNvdks0MFNPc2ppWmZwS2JmaHZwRzhDdC1DYUw5S1lDb3Rfcnc5V3lrYklXVTVyc2xxY21TaFlrTUh4eGFmMlRiWDhFSi1ncEgweVo4aHJQVzI3RmR3RHlzOWoxWlVUUmthcjlTaXpFYTBRNkZTczNOc0sxRkJlckwtb1dfQjdDcTVaaGtTYnl6ZFhmampLa3FYdHBWQVpsbFJ2NUtfa0p2d0hNY2dSUUhPbXRsRnBWbHNPbzVicQ?oc=5",
+      "assessedAt": "2026-12-18T17:46:30Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-5c9824ab832d016a",
+        "company": "",
+        "title": "Appier Advances AI Model Development and Deployment with Three Papers Accepted at ICLR",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-18",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWVl5VUVWcDA2X3BfaWJnanZLTm0wd3pzaWNsYXRRMGxYRTNvdks0MFNPc2ppWmZwS2JmaHZwRzhDdC1DYUw5S1lDb3Rfcnc5V3lrYklXVTVyc2xxY21TaFlrTUh4eGFmMlRiWDhFSi1ncEgweVo4aHJQVzI3RmR3RHlzOWoxWlVUUmthcjlTaXpFYTBRNkZTczNOc0sxRkJlckwtb1dfQjdDcTVaaGtTYnl6ZFhmampLa3FYdHBWQVpsbFJ2NUtfa0p2d0hNY2dSUUhPbXRsRnBWbHNPbzVicQ?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
+    {
+      "candidateId": "candidate-fd630df43a5e3830",
+      "title": "Phenom Launches AI Tools to Speed Up Enterprise Deployment",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWXJMVDUzREN5a3N6dTRwbUJDdGxWWXVGYXV5ZmF5NG9QN3VFU0VoTzdvdmQ3WkhEUDRLbnB4UjVsdU00RTREdlNxRlUtYnhGU3AyZlhhdjNnYW9TU2ZGZm5aNnlDTjVlOFlZQ0ZVWXpLeFlkM2hPMzNaM1NheWYtbXlpdm5NWGJjaWloR2d5Y3hCeXM5aHE1Sld1STZ3SEVhMmZqZVdYNF92QkgxdXBncElYTUZUTlVH0gG-AUFVX3lxTFBOaE4teEJLclFHZ0o1RFQwZ01UTW5qb05vaHpINGNJZXNPMEwxNFRtMjM3WUJYaUJPSENGd2ZJUGg4bGlHemdpcm1CTVBqOTBtVVdmYWEtazN2b2tqN3Q3UU1uUGFIVXBrT2dTR1lIZFI1M09VUlpyY1RSamJIQkxoSXRyR0hyenFKR2FTWGl0d3hLbXBfOHN6SVhqaFFibk40azY3dXVzR3l0OXhyOFlCUk1kdVN2eDdYYlRvRnc?oc=5",
+      "assessedAt": "2026-12-18T17:46:30Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-fd630df43a5e3830",
+        "company": "",
+        "title": "Phenom Launches AI Tools to Speed Up Enterprise Deployment",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-18",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWXJMVDUzREN5a3N6dTRwbUJDdGxWWXVGYXV5ZmF5NG9QN3VFU0VoTzdvdmQ3WkhEUDRLbnB4UjVsdU00RTREdlNxRlUtYnhGU3AyZlhhdjNnYW9TU2ZGZm5aNnlDTjVlOFlZQ0ZVWXpLeFlkM2hPMzNaM1NheWYtbXlpdm5NWGJjaWloR2d5Y3hCeXM5aHE1Sld1STZ3SEVhMmZqZVdYNF92QkgxdXBncElYTUZUTlVH0gG-AUFVX3lxTFBOaE4teEJLclFHZ0o1RFQwZ01UTW5qb05vaHpINGNJZXNPMEwxNFRtMjM3WUJYaUJPSENGd2ZJUGg4bGlHemdpcm1CTVBqOTBtVVdmYWEtazN2b2tqN3Q3UU1uUGFIVXBrT2dTR1lIZFI1M09VUlpyY1RSamJIQkxoSXRyR0hyenFKR2FTWGl0d3hLbXBfOHN6SVhqaFFibk40azY3dXVzR3l0OXhyOFlCUk1kdVN2eDdYYlRvRnc?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
     {
       "candidateId": "candidate-8678568c14b21dbb",
       "title": "Agility Robotics Highlights Growing Commercial Momentum and Advances in Physical AI",
