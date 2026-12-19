@@ -1,7 +1,139 @@
 {
   "schemaVersion": 1,
-  "lastAssessmentAt": "2026-12-18T17:46:30Z",
+  "lastAssessmentAt": "2026-12-19T17:11:58Z",
   "drafts": [
+    {
+      "candidateId": "candidate-9f99b700cdc8b594",
+      "title": "EnBW Goes Live with NiCE Cognigy, Transforming How Energy Providers Engage with Customers",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOERlUnNXWDhqOG5JUTVoNG12Mzk4X1pqaVgtOFpqbV9PdHBjV2JvR1Y5LVFQWmdPbG5Dby1EaHFIMjNKTDEyUGpsUGt5NW5pVURvOHFOX3R4dUMtcXVhVDlTNmVqVXoxQXRzT05QeXM1ZXlmSGg4dURRYmNSelNQaVZVdnpVQ2VtOGltM0NSV3ZDRktqVEt6SWtNR3YzN3dicWVXNXV2cml1cUxmSVBCNnFrZHJTbDBGWG5FeG1FeTdsYXhzLW9Nb3BwYUs0RUxWOWhnZmNJMnpDS0V1a3c?oc=5",
+      "assessedAt": "2026-12-19T17:11:58Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-9f99b700cdc8b594",
+        "company": "",
+        "title": "EnBW Goes Live with NiCE Cognigy, Transforming How Energy Providers Engage with Customers",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-01",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOERlUnNXWDhqOG5JUTVoNG12Mzk4X1pqaVgtOFpqbV9PdHBjV2JvR1Y5LVFQWmdPbG5Dby1EaHFIMjNKTDEyUGpsUGt5NW5pVURvOHFOX3R4dUMtcXVhVDlTNmVqVXoxQXRzT05QeXM1ZXlmSGg4dURRYmNSelNQaVZVdnpVQ2VtOGltM0NSV3ZDRktqVEt6SWtNR3YzN3dicWVXNXV2cml1cUxmSVBCNnFrZHJTbDBGWG5FeG1FeTdsYXhzLW9Nb3BwYUs0RUxWOWhnZmNJMnpDS0V1a3c?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
+    {
+      "candidateId": "candidate-34c40e9b50cb069a",
+      "title": "AI Agents Should Be Our First Employees, Says Cars24 CEO Vikram Chopra",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTWhBaG9JUE93aUs2YW04VzNRZHNiTmFYUUVFZHJvSEo2ckJIcFFoWmpvVVFfSkpXb1BpWFp3Z0JvUDJSb1B3X1FQdDZhdkQ5NThGQWFqMWt5UTFfeVV6Sl9sWUJBcGxDdTRGLXJtVHpCRkhfdjJVR1EtQlhtVGVuM2YwVDZYdHBCOVJtcjEzdktPTXZnczF6T0Z2TzhDVWFELUFuQkkwMmZjd3dk?oc=5",
+      "assessedAt": "2026-12-19T17:11:58Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-34c40e9b50cb069a",
+        "company": "",
+        "title": "AI Agents Should Be Our First Employees, Says Cars24 CEO Vikram Chopra",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-01",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTWhBaG9JUE93aUs2YW04VzNRZHNiTmFYUUVFZHJvSEo2ckJIcFFoWmpvVVFfSkpXb1BpWFp3Z0JvUDJSb1B3X1FQdDZhdkQ5NThGQWFqMWt5UTFfeVV6Sl9sWUJBcGxDdTRGLXJtVHpCRkhfdjJVR1EtQlhtVGVuM2YwVDZYdHBCOVJtcjEzdktPTXZnczF6T0Z2TzhDVWFELUFuQkkwMmZjd3dk?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
     {
       "candidateId": "candidate-5c9824ab832d016a",
       "title": "Appier Advances AI Model Development and Deployment with Three Papers Accepted at ICLR",
