@@ -1,7 +1,139 @@
 {
   "schemaVersion": 1,
-  "lastAssessmentAt": "2026-12-19T17:11:58Z",
+  "lastAssessmentAt": "2026-12-20T17:24:46Z",
   "drafts": [
+    {
+      "candidateId": "candidate-34a12aa2d38b3eb4",
+      "title": "The Early Scale: McKinsey sees opportunity in deploying physical AI",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbjd6SDZjd3haV09GSl9uVHpnbFIxOFNoNDA5LWxPZ2twTXZDYnU3UV9xdDF1TktYRUp4R21EY21ndjlfa2hwVFlVYzlzaWFIMjZwYTUtNzFDVjJMTVk2bGVrWldVeW1RMmxnelRPREs5VWVSclVwanFFR3JLOUEtbGhDcTltYTFwekpR?oc=5",
+      "assessedAt": "2026-12-20T17:24:46Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-34a12aa2d38b3eb4",
+        "company": "",
+        "title": "The Early Scale: McKinsey sees opportunity in deploying physical AI",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-11-22",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbjd6SDZjd3haV09GSl9uVHpnbFIxOFNoNDA5LWxPZ2twTXZDYnU3UV9xdDF1TktYRUp4R21EY21ndjlfa2hwVFlVYzlzaWFIMjZwYTUtNzFDVjJMTVk2bGVrWldVeW1RMmxnelRPREs5VWVSclVwanFFR3JLOUEtbGhDcTltYTFwekpR?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
+    {
+      "candidateId": "candidate-b113d0a0dd35dda0",
+      "title": "The NineHertz Joins OpenAI Partner Network to Support Enterprise AI Adoption",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdE9MNDJJdFgtWTM1bGpiSUU3N3R5U2lvUUcxR243cUdKVnVId1piZXNQLWF1c2taMGlVanFiR1V6cHdQMzRJdHU5b3hiUXZvaEgtY0Q1NzBqV3JTRkNLVmhDYmZYS0p2dnpHdEFhOWVEVEx5bUNobDlSMTZzVENUcmtrVktuU0hCODg2NThqblNGZzNpb1lUUkFFMmFOcXNGbTFGUjFDb28yZU1DZl9GeGtSQVB0Ym9VcVNQX0xLcUhndzdSd2F5SA?oc=5",
+      "assessedAt": "2026-12-20T17:24:46Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-b113d0a0dd35dda0",
+        "company": "",
+        "title": "The NineHertz Joins OpenAI Partner Network to Support Enterprise AI Adoption",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-11-23",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdE9MNDJJdFgtWTM1bGpiSUU3N3R5U2lvUUcxR243cUdKVnVId1piZXNQLWF1c2taMGlVanFiR1V6cHdQMzRJdHU5b3hiUXZvaEgtY0Q1NzBqV3JTRkNLVmhDYmZYS0p2dnpHdEFhOWVEVEx5bUNobDlSMTZzVENUcmtrVktuU0hCODg2NThqblNGZzNpb1lUUkFFMmFOcXNGbTFGUjFDb28yZU1DZl9GeGtSQVB0Ym9VcVNQX0xLcUhndzdSd2F5SA?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
     {
       "candidateId": "candidate-9f99b700cdc8b594",
       "title": "EnBW Goes Live with NiCE Cognigy, Transforming How Energy Providers Engage with Customers",
