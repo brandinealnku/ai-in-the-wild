@@ -1,7 +1,139 @@
 {
   "schemaVersion": 1,
-  "lastAssessmentAt": "2026-12-20T17:24:46Z",
+  "lastAssessmentAt": "2026-12-21T21:10:12Z",
   "drafts": [
+    {
+      "candidateId": "candidate-bb366e17d4af8e64",
+      "title": "Aries Global Secures $500 Million for Acquisitions and AI Deployment",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVDhpTVVSSHJTYjRwX1MyTk1KRktBdzJkUkhGTC1aNnVaMWNOS2Jya29mWmdnb0ZaYjR6eXdycE9fRUNQYTBPRjFwVEIzQ2s0NV96S3o5M2tBY1NGX0VpaUllNlJGdFlNRTBic2h0VHRESUVTU2J3Z3pzSTdiWkVCNXRVSFpCd2tEVDAwYTB0Vy1ES2ZhUmRzTHp3?oc=5",
+      "assessedAt": "2026-12-21T21:10:12Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-bb366e17d4af8e64",
+        "company": "",
+        "title": "Aries Global Secures $500 Million for Acquisitions and AI Deployment",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-01",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVDhpTVVSSHJTYjRwX1MyTk1KRktBdzJkUkhGTC1aNnVaMWNOS2Jya29mWmdnb0ZaYjR6eXdycE9fRUNQYTBPRjFwVEIzQ2s0NV96S3o5M2tBY1NGX0VpaUllNlJGdFlNRTBic2h0VHRESUVTU2J3Z3pzSTdiWkVCNXRVSFpCd2tEVDAwYTB0Vy1ES2ZhUmRzTHp3?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
+    {
+      "candidateId": "candidate-f8bc0b79d8c8bbbe",
+      "title": "Golden Sun Technology Group (GSUN) Announces Receipt of $30 Million in Strategic Private Placement Proceeds, Accelerating DreamMirror Commercialization and Global Business Expansion",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNUVZBRXJqRmVjUlMySTJxdm5NZjJsRU41M2RYLXl2MjZzNmdZT1dkNXBOQzA2NGhkRTlINjFDbFp1UEM4bjBIQlhTdXBCVlVyOEtPYjZDWDExSkJ6Y2gxN0FCc3VEWTNra0JkdE56SnVkZ2JaTi1PZ0xYQjV2eFZqMjZ6Y1pvSG4tMGRpSGpIS1RCZXdKRUwzYVRNZFhINGJOYXdkd2VrNllscEFWZU8ycExuRnhXZHA0YUFVZ0JDRkQtTGNYNG9kOEdDbDQ1U0VtVjZ6MFZFZGFJS3dHemtZYmR5Tm5LRG1wU1JZQ0dNUGZ3SzZsbXQtbU1xSm1xTlVBejNlVEpmeHlzaFhwM2szWW9MbFFuRnRiS3F4aVh0dFRBSGYwZzRIb0JfSjlEVE1NZU03dVRQUERYOGxTS3l5OU4zYWotbU8tRDBaa2E5aGtrVmtuNG1OdTNEb0ZpQWtlVXpQVQ?oc=5",
+      "assessedAt": "2026-12-21T21:10:12Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-f8bc0b79d8c8bbbe",
+        "company": "",
+        "title": "Golden Sun Technology Group (GSUN) Announces Receipt of $30 Million in Strategic Private Placement Proceeds, Accelerating DreamMirror Commercialization and Global Business Expansion",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-21",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNUVZBRXJqRmVjUlMySTJxdm5NZjJsRU41M2RYLXl2MjZzNmdZT1dkNXBOQzA2NGhkRTlINjFDbFp1UEM4bjBIQlhTdXBCVlVyOEtPYjZDWDExSkJ6Y2gxN0FCc3VEWTNra0JkdE56SnVkZ2JaTi1PZ0xYQjV2eFZqMjZ6Y1pvSG4tMGRpSGpIS1RCZXdKRUwzYVRNZFhINGJOYXdkd2VrNllscEFWZU8ycExuRnhXZHA0YUFVZ0JDRkQtTGNYNG9kOEdDbDQ1U0VtVjZ6MFZFZGFJS3dHemtZYmR5Tm5LRG1wU1JZQ0dNUGZ3SzZsbXQtbU1xSm1xTlVBejNlVEpmeHlzaFhwM2szWW9MbFFuRnRiS3F4aVh0dFRBSGYwZzRIb0JfSjlEVE1NZU03dVRQUERYOGxTS3l5OU4zYWotbU8tRDBaa2E5aGtrVmtuNG1OdTNEb0ZpQWtlVXpQVQ?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
     {
       "candidateId": "candidate-34a12aa2d38b3eb4",
       "title": "The Early Scale: McKinsey sees opportunity in deploying physical AI",
