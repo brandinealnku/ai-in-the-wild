@@ -1,7 +1,139 @@
 {
   "schemaVersion": 1,
-  "lastAssessmentAt": "2026-12-22T19:28:05Z",
+  "lastAssessmentAt": "2026-12-23T19:08:59Z",
   "drafts": [
+    {
+      "candidateId": "candidate-7f0ebc2e308d18af",
+      "title": "The SaaS Era Is Ending. The AI Deployment Era Has Arrived",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcEhNdW53QzAxY2tjaWVpUnItTzZubWV5bnl3VUdReGJFejFiWWtMTWJtc2o5QS1vTDdFV2QzdFlCTXZGckx5ZTdMaEc4d2NVSThKa2h0Nmx5ZUFncmFVRm5nS2swdXhxR0VUS1h6ZWJIQnZzWElkMXFIb25hekl6SVpncXh2ZzQ2RzNrT0Y3Y2w2Tzh2QnNDVWFucUF3NG1NUXBhRzNDbm52YUdWb1E?oc=5",
+      "assessedAt": "2026-12-23T19:08:59Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-7f0ebc2e308d18af",
+        "company": "",
+        "title": "The SaaS Era Is Ending. The AI Deployment Era Has Arrived",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-22",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcEhNdW53QzAxY2tjaWVpUnItTzZubWV5bnl3VUdReGJFejFiWWtMTWJtc2o5QS1vTDdFV2QzdFlCTXZGckx5ZTdMaEc4d2NVSThKa2h0Nmx5ZUFncmFVRm5nS2swdXhxR0VUS1h6ZWJIQnZzWElkMXFIb25hekl6SVpncXh2ZzQ2RzNrT0Y3Y2w2Tzh2QnNDVWFucUF3NG1NUXBhRzNDbm52YUdWb1E?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
+    {
+      "candidateId": "candidate-a70c08a3cf34ea8b",
+      "title": "Lyzr Introduces a New Brand Identity as It Advances Its Vision for Enterprise AI - Daytona Beach News-Journal",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQR2U0aWZzY3lRcUtvTVhLMW1GcmdOZ3p6VnI4OVlEOFBjUlcxcjcwVmRLOTh2WUFwaXhxUi02ZkZOTElDZVZOZnlaVklueVJVeFNPUHoyelgzQ2NVUVNodUs3TE1JRVpVMmpWQndTU1JOQTRaSXlkcll2UDBaUmFFT2stb0VESWItbHZtVXZiWTZxb1MyZFQtQTNMeVk3eVY1MEVsODZ2NlJVRGJnZy1yWklEelFXYlBvZXJuMlJrcVBsN2dxZXZnTTdUdHhOZ28ybldYMU9yV1ZjYWc?oc=5",
+      "assessedAt": "2026-12-23T19:08:59Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-a70c08a3cf34ea8b",
+        "company": "",
+        "title": "Lyzr Introduces a New Brand Identity as It Advances Its Vision for Enterprise AI - Daytona Beach News-Journal",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-11-25",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQR2U0aWZzY3lRcUtvTVhLMW1GcmdOZ3p6VnI4OVlEOFBjUlcxcjcwVmRLOTh2WUFwaXhxUi02ZkZOTElDZVZOZnlaVklueVJVeFNPUHoyelgzQ2NVUVNodUs3TE1JRVpVMmpWQndTU1JOQTRaSXlkcll2UDBaUmFFT2stb0VESWItbHZtVXZiWTZxb1MyZFQtQTNMeVk3eVY1MEVsODZ2NlJVRGJnZy1yWklEelFXYlBvZXJuMlJrcVBsN2dxZXZnTTdUdHhOZ28ybldYMU9yV1ZjYWc?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
     {
       "candidateId": "candidate-c59cf58b6463dfd7",
       "title": "Cars24’s AI venture Deployment Inc. explores $5-20 million external fundraise",
