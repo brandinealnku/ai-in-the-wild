@@ -1,7 +1,139 @@
 {
   "schemaVersion": 1,
-  "lastAssessmentAt": "2026-12-23T19:08:59Z",
+  "lastAssessmentAt": "2026-12-24T18:57:36Z",
   "drafts": [
+    {
+      "candidateId": "candidate-11769cf2965485e5",
+      "title": "Saudi Arabia moving toward full-scale AI deployment as AWS expands cloud investment, executive confirms",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMWNNVXZ5R2hlUElYbC1mQ0lJTW9CaDlGSjFrZjFTdGNVN2dzcjU1enRXWUQ5WnpSQ2VOVDdjRmdtZGZfX3gxQUgwQVA3T2dYcWJieVBFV3I4amRXcG4tU0VodjR0c2h5TFhlVkQ0YXZhM3huUkRMbWFkMzFTc014OEVFa3dBdTI4akxGLVBlSG0xWW1EMXR4LWcyd25SOE9fOGZDYzNDZFBETjJhdjBlelBsSC1jd2FCU0VZNFN1M2dnMFItTWptSDZyTkpUN2tER0lCUm5YenlQYl9O?oc=5",
+      "assessedAt": "2026-12-24T18:57:36Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-11769cf2965485e5",
+        "company": "",
+        "title": "Saudi Arabia moving toward full-scale AI deployment as AWS expands cloud investment, executive confirms",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-18",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMWNNVXZ5R2hlUElYbC1mQ0lJTW9CaDlGSjFrZjFTdGNVN2dzcjU1enRXWUQ5WnpSQ2VOVDdjRmdtZGZfX3gxQUgwQVA3T2dYcWJieVBFV3I4amRXcG4tU0VodjR0c2h5TFhlVkQ0YXZhM3huUkRMbWFkMzFTc014OEVFa3dBdTI4akxGLVBlSG0xWW1EMXR4LWcyd25SOE9fOGZDYzNDZFBETjJhdjBlelBsSC1jd2FCU0VZNFN1M2dnMFItTWptSDZyTkpUN2tER0lCUm5YenlQYl9O?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
+    {
+      "candidateId": "candidate-e51caa658010e941",
+      "title": "Hitachi Digital launches HARC Compose, which transforms companies’ business objectives into reliable results at AI speed",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRFFacUxhRE50LUh6V015cS1iejBReVFWTnBTMTQ1blkxVVUtNEczWko0NXVoaVNvT2JydEsxSm5YUW9QWGhoVjR4eVc5WWR6UnBiRWNOWEpZb1dITnVWYWprd21fMXFMRDN1dk1xX0VFNG5LWUhqLWg5dU5lYmFTdXkxOExEWHJxWldpejJZbkZFY2Q2Zm5Fbkx1UFhoQmVaZXdDd3Fkc2VQcHJ3bmVuUC1fQjRlME9XTkF5Tm1aRGFWYmZfdHRGbDgzTWF0V2hvSUtNWU5OZTRkS1M2dlh3d0lSOUhHcWxlRFJzYWRpc1BkUQ?oc=5",
+      "assessedAt": "2026-12-24T18:57:36Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-e51caa658010e941",
+        "company": "",
+        "title": "Hitachi Digital launches HARC Compose, which transforms companies’ business objectives into reliable results at AI speed",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-08",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRFFacUxhRE50LUh6V015cS1iejBReVFWTnBTMTQ1blkxVVUtNEczWko0NXVoaVNvT2JydEsxSm5YUW9QWGhoVjR4eVc5WWR6UnBiRWNOWEpZb1dITnVWYWprd21fMXFMRDN1dk1xX0VFNG5LWUhqLWg5dU5lYmFTdXkxOExEWHJxWldpejJZbkZFY2Q2Zm5Fbkx1UFhoQmVaZXdDd3Fkc2VQcHJ3bmVuUC1fQjRlME9XTkF5Tm1aRGFWYmZfdHRGbDgzTWF0V2hvSUtNWU5OZTRkS1M2dlh3d0lSOUhHcWxlRFJzYWRpc1BkUQ?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
     {
       "candidateId": "candidate-7f0ebc2e308d18af",
       "title": "The SaaS Era Is Ending. The AI Deployment Era Has Arrived",
