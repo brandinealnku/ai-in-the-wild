@@ -1,7 +1,139 @@
 {
   "schemaVersion": 1,
-  "lastAssessmentAt": "2026-12-25T18:51:07Z",
+  "lastAssessmentAt": "2026-12-26T17:45:11Z",
   "drafts": [
+    {
+      "candidateId": "candidate-afc33f5590c6b9cf",
+      "title": "Cloudflare signs $7.9 billion CPU compute deal with AI company, SEC filing shows",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdXhDamp0RGJEYVVWVEpaMEtYcDlFT0syQzNDYmNYczJxVi1wbXBxTGZ5QjBNYnN4b3dKZnN4V1h5SkZlMXF1NkZiMUpaZEhzZU1xQ1VwaVQwMnd5cmRVQnlPN1JyeXJzMVZ5M1lWNWE2bEdxUVAxN1BPaHlmSW9VQ2NHQlBKSWZEOEVrV2lwcmdteVdYN1ZBQ3BXaUc5d2R0cWpZ?oc=5",
+      "assessedAt": "2026-12-26T17:45:11Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-afc33f5590c6b9cf",
+        "company": "",
+        "title": "Cloudflare signs $7.9 billion CPU compute deal with AI company, SEC filing shows",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-14",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdXhDamp0RGJEYVVWVEpaMEtYcDlFT0syQzNDYmNYczJxVi1wbXBxTGZ5QjBNYnN4b3dKZnN4V1h5SkZlMXF1NkZiMUpaZEhzZU1xQ1VwaVQwMnd5cmRVQnlPN1JyeXJzMVZ5M1lWNWE2bEdxUVAxN1BPaHlmSW9VQ2NHQlBKSWZEOEVrV2lwcmdteVdYN1ZBQ3BXaUc5d2R0cWpZ?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
+    {
+      "candidateId": "candidate-68b27c5f07aa0a86",
+      "title": "Eternal opens its internally developed enterprise AI platform Ether to external companies",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQOUtYMTVOQkwzRm9PWG14UU14enZXRklURUxtbzFZb3FEMUVFa3FrZ2dIbk85bU5aSXkyelhrS0xoTG5qZmJ5YndRbERGZ1ktQXJMTzNJX0hlMURUODJVbDd4TFBxZWVYS2ZicVR4akIwMFdLbGh1d1NpRVA3eVNDVEZCUkJLd0t1WlI2ZDNXTHJHTEJ0TUMzOWFHeDVBU3lxSXFvd25ldjk1c2ZHSFhZRGs1Z0R2eDF0R2RTZ04yNURuYUJsRzZGOFpNOTFCbFllc19GVFpHUDByTS1uT041Rko2M0NiY0x3a1HSAe8BQVVfeXFMT2JmY0xURTRpQy1BNnU2SklpY1QyQlREWVh0TlI0WVNkcl9qOHFQUlZ4U1FKckJybGZzTzdxVUpsanMySTNvamNNY3lsWWdTamwzUHg1TWRoYVhuUVNYWXIwdUdnU1cyc1UxTFJyVm5GUFRuNWN0ZkFyQUVkTE1DbkY1RUZTUWtJMUN4RmxvNDRpZkVIVlBOVGNWQnQ4QUJKMFhCNG1YcDdxUUw0cmFvaUlPQXI2SC1WR1d0bWZaMy04bThiMC10VUgybENjSDloei1zYWhUeWZYOEJ0OFhvazY0RWNDNWREX01ZVHBLeGs?oc=5",
+      "assessedAt": "2026-12-26T17:45:11Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-68b27c5f07aa0a86",
+        "company": "",
+        "title": "Eternal opens its internally developed enterprise AI platform Ether to external companies",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-03",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQOUtYMTVOQkwzRm9PWG14UU14enZXRklURUxtbzFZb3FEMUVFa3FrZ2dIbk85bU5aSXkyelhrS0xoTG5qZmJ5YndRbERGZ1ktQXJMTzNJX0hlMURUODJVbDd4TFBxZWVYS2ZicVR4akIwMFdLbGh1d1NpRVA3eVNDVEZCUkJLd0t1WlI2ZDNXTHJHTEJ0TUMzOWFHeDVBU3lxSXFvd25ldjk1c2ZHSFhZRGs1Z0R2eDF0R2RTZ04yNURuYUJsRzZGOFpNOTFCbFllc19GVFpHUDByTS1uT041Rko2M0NiY0x3a1HSAe8BQVVfeXFMT2JmY0xURTRpQy1BNnU2SklpY1QyQlREWVh0TlI0WVNkcl9qOHFQUlZ4U1FKckJybGZzTzdxVUpsanMySTNvamNNY3lsWWdTamwzUHg1TWRoYVhuUVNYWXIwdUdnU1cyc1UxTFJyVm5GUFRuNWN0ZkFyQUVkTE1DbkY1RUZTUWtJMUN4RmxvNDRpZkVIVlBOVGNWQnQ4QUJKMFhCNG1YcDdxUUw0cmFvaUlPQXI2SC1WR1d0bWZaMy04bThiMC10VUgybENjSDloei1zYWhUeWZYOEJ0OFhvazY0RWNDNWREX01ZVHBLeGs?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
     {
       "candidateId": "candidate-974f1686ea87bea0",
       "title": "The AI race will be won after deployment",
