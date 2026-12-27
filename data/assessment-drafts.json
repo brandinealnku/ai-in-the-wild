@@ -1,7 +1,139 @@
 {
   "schemaVersion": 1,
-  "lastAssessmentAt": "2026-12-26T17:45:11Z",
+  "lastAssessmentAt": "2026-12-27T18:08:09Z",
   "drafts": [
+    {
+      "candidateId": "candidate-53fd652afbdfa540",
+      "title": "Meet the humans behind agentic AI companies",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQWlYzZkF0UXRaUHNNbEVUS25ETXhnYzJzNldGbTBHc2pDYWszdnlUanRMdU1oYmwyaVR6a3pMODJBYlcwam5wMGZ1WVBxV2RNNktmRGhKYkREdFJzUEcyY0RWZGtCS1gzc1hHX0hhei0?oc=5",
+      "assessedAt": "2026-12-27T18:08:09Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-53fd652afbdfa540",
+        "company": "",
+        "title": "Meet the humans behind agentic AI companies",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-22",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQWlYzZkF0UXRaUHNNbEVUS25ETXhnYzJzNldGbTBHc2pDYWszdnlUanRMdU1oYmwyaVR6a3pMODJBYlcwam5wMGZ1WVBxV2RNNktmRGhKYkREdFJzUEcyY0RWZGtCS1gzc1hHX0hhei0?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
+    {
+      "candidateId": "candidate-b99fb9bf732cf91a",
+      "title": "Is insurance the answer?",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01Y1lGaDJrMmlkVUx4dlBzTFhuNzJyaFJzWndkdVo1a0xzVWkteFNjN0pfQlp2em01RHZRWWloRXctaWhMYl9HMFdESTZJUDBCSExNQlVsRVloN3dNeVE?oc=5",
+      "assessedAt": "2026-12-27T18:08:09Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-b99fb9bf732cf91a",
+        "company": "",
+        "title": "Is insurance the answer?",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-14",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01Y1lGaDJrMmlkVUx4dlBzTFhuNzJyaFJzWndkdVo1a0xzVWkteFNjN0pfQlp2em01RHZRWWloRXctaWhMYl9HMFdESTZJUDBCSExNQlVsRVloN3dNeVE?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
     {
       "candidateId": "candidate-afc33f5590c6b9cf",
       "title": "Cloudflare signs $7.9 billion CPU compute deal with AI company, SEC filing shows",
