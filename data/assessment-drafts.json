@@ -1,7 +1,139 @@
 {
   "schemaVersion": 1,
-  "lastAssessmentAt": "2026-12-27T18:08:09Z",
+  "lastAssessmentAt": "2026-12-28T22:43:56Z",
   "drafts": [
+    {
+      "candidateId": "candidate-cee4a185e6fbd11d",
+      "title": "Why AI Deployment Fails in Its First Application Scenario: It’s Not Caused by Poor Model Performance",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85MDUtdUdSNmNTdFVRRWFJOGJxY3d0bnAzdkkxY05jOUJJeWlvVWc3WllxV2pONGs0VmZQcEdVQ3N4WlUtSEgxTmdnMDVhR1dwTzlj?oc=5",
+      "assessedAt": "2026-12-28T22:43:56Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-cee4a185e6fbd11d",
+        "company": "",
+        "title": "Why AI Deployment Fails in Its First Application Scenario: It’s Not Caused by Poor Model Performance",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-28",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85MDUtdUdSNmNTdFVRRWFJOGJxY3d0bnAzdkkxY05jOUJJeWlvVWc3WllxV2pONGs0VmZQcEdVQ3N4WlUtSEgxTmdnMDVhR1dwTzlj?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
+    {
+      "candidateId": "candidate-c6bc8cc868ea151c",
+      "title": "Radiology Leads Mexico's Clinical AI Deployment Ranking",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR2I0MzdGWlJqZzFUSzJFei15TlN1cHJoVVhUemc2THpfMlVRTldURVJLZFJYTTUwbEdpUU5oNXg4SnRGNlFLMjZTdG5BUWpnc0FoeW9oR29TdVpyTmh6VGluOURnME1tZGZ0WC1YZ285Y0g2NFVHWVZSQ2tvQ3hBUnRZMGFjOTBWWHN6dEVtNWoyZEcxcDZPYU1n?oc=5",
+      "assessedAt": "2026-12-28T22:43:56Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-c6bc8cc868ea151c",
+        "company": "",
+        "title": "Radiology Leads Mexico's Clinical AI Deployment Ranking",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-01",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR2I0MzdGWlJqZzFUSzJFei15TlN1cHJoVVhUemc2THpfMlVRTldURVJLZFJYTTUwbEdpUU5oNXg4SnRGNlFLMjZTdG5BUWpnc0FoeW9oR29TdVpyTmh6VGluOURnME1tZGZ0WC1YZ285Y0g2NFVHWVZSQ2tvQ3hBUnRZMGFjOTBWWHN6dEVtNWoyZEcxcDZPYU1n?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
     {
       "candidateId": "candidate-53fd652afbdfa540",
       "title": "Meet the humans behind agentic AI companies",
