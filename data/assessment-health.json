@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-28T22:43:56Z",
+  "checkedAt": "2026-12-29T20:10:23Z",
   "aiConfigured": false,
   "model": null,
   "newDrafts": 2,
-  "draftCount": 88,
+  "draftCount": 90,
   "statusCounts": {
     "needs_human_review": 0,
-    "needs_configuration": 88,
+    "needs_configuration": 90,
     "insufficient_source_access": 0,
     "assessment_error": 0
   },

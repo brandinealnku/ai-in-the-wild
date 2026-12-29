@@ -1,7 +1,139 @@
 {
   "schemaVersion": 1,
-  "lastAssessmentAt": "2026-12-28T22:43:56Z",
+  "lastAssessmentAt": "2026-12-29T20:10:23Z",
   "drafts": [
+    {
+      "candidateId": "candidate-886bab9687b1737d",
+      "title": "Department of Justice Super Intelligence Task Force Issues Guidance on Corporate AI Compliance Programs",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQclh1Zldwbld2MWhRZV9WUENwRmJ2QWpJN3hGdUpCdkM5VVZnWFQ4QWpfYUdxM3dON1BCaTAxeGItM2szd25ETFU3T3RzXzZCOXpwS0M5NXV0Wi1sQjNHaldYcUdQaWZpMWFTUHVOa2tPV2RkOHdhM0tPY29UNms2anJ0ZV9XbW9TbUUyaVdPaHRONnVCR2t2UUM3bk1sbzVDRW9UelBkcEhxbnRlM0hOUWpHYzhXUFBSMnloZHBZUDZkZThkUFdXRnlrbGtzaElhTTJ3R0ZwaG55MEpkcWJ5QTVPQ1NleEtwTndvU213aW0xaW0wREdEZQ?oc=5",
+      "assessedAt": "2026-12-29T20:10:23Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-886bab9687b1737d",
+        "company": "",
+        "title": "Department of Justice Super Intelligence Task Force Issues Guidance on Corporate AI Compliance Programs",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-07",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQclh1Zldwbld2MWhRZV9WUENwRmJ2QWpJN3hGdUpCdkM5VVZnWFQ4QWpfYUdxM3dON1BCaTAxeGItM2szd25ETFU3T3RzXzZCOXpwS0M5NXV0Wi1sQjNHaldYcUdQaWZpMWFTUHVOa2tPV2RkOHdhM0tPY29UNms2anJ0ZV9XbW9TbUUyaVdPaHRONnVCR2t2UUM3bk1sbzVDRW9UelBkcEhxbnRlM0hOUWpHYzhXUFBSMnloZHBZUDZkZThkUFdXRnlrbGtzaElhTTJ3R0ZwaG55MEpkcWJ5QTVPQ1NleEtwTndvU213aW0xaW0wREdEZQ?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
+    {
+      "candidateId": "candidate-ac6bb130f82700d5",
+      "title": "Gasgoo Daily: XPENG Takes Turing AI Chips Beyond Cars; Leapmotor Hits 1 Million Annual Sales; Ant-backed Robbyant Raises $898 Million",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOMERRV1hVZTVPTzBzbUMxUFJCRUstMzhhajhuTUJVM0I4QXJBRTZhRGNBS29YZjdNS09yUzZ3YzVfcmpGcGVKeUpER2E3VzFHNnktOW8yajV6Y0dsS1lCRDN2a1RkU1VEWnlIMnR2RUxNZ3lrVDhZRWY2dUw2RjR2VHhBU1hNZFJjSlloZDFnRXJ2N0lFRHFuX1FYRklpTzBMQlRFZlRUMXVjSEc3QVFOd19GMGtIQTNrY2l2d1VQdUU3WFF4U3ZVZUltaVdCQ19XVTNvMVdrMHF2MFdvVlNUM1BsU2REMEtyWFFBTkZwN1JiRGZuNWY2bHJjSVMtaVZfSDctd1JPdWo2ZzA0WDRobldZZ3JKNTZ0a21F?oc=5",
+      "assessedAt": "2026-12-29T20:10:23Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-ac6bb130f82700d5",
+        "company": "",
+        "title": "Gasgoo Daily: XPENG Takes Turing AI Chips Beyond Cars; Leapmotor Hits 1 Million Annual Sales; Ant-backed Robbyant Raises $898 Million",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-29",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOMERRV1hVZTVPTzBzbUMxUFJCRUstMzhhajhuTUJVM0I4QXJBRTZhRGNBS29YZjdNS09yUzZ3YzVfcmpGcGVKeUpER2E3VzFHNnktOW8yajV6Y0dsS1lCRDN2a1RkU1VEWnlIMnR2RUxNZ3lrVDhZRWY2dUw2RjR2VHhBU1hNZFJjSlloZDFnRXJ2N0lFRHFuX1FYRklpTzBMQlRFZlRUMXVjSEc3QVFOd19GMGtIQTNrY2l2d1VQdUU3WFF4U3ZVZUltaVdCQ19XVTNvMVdrMHF2MFdvVlNUM1BsU2REMEtyWFFBTkZwN1JiRGZuNWY2bHJjSVMtaVZfSDctd1JPdWo2ZzA0WDRobldZZ3JKNTZ0a21F?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
     {
       "candidateId": "candidate-cee4a185e6fbd11d",
       "title": "Why AI Deployment Fails in Its First Application Scenario: It’s Not Caused by Poor Model Performance",
