@@ -1,7 +1,139 @@
 {
   "schemaVersion": 1,
-  "lastAssessmentAt": "2026-12-29T20:10:23Z",
+  "lastAssessmentAt": "2026-12-30T23:19:45Z",
   "drafts": [
+    {
+      "candidateId": "candidate-810a5ac5be7b8e40",
+      "title": "ACTAVA Launches Agent Cloud to Accelerate Enterprise AI Deployment - The Courier-Journal",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeC1jYm1PWHNZV0loS3h4ZkJkSnlFQ2xnLTNNN3E2eGM2T29MREFNNGtNelF2V3pxVE4xY0FIandBZXU1TzRoUVhIUURQaHRwUmFXdmRUMmszYUNEWmlqTzFTd2gyUHhITUtYMHVYLThXVUFsZGpjZzZzdWdvNFpOTUJQTXh3VGdLZ0FHXzVoTXF0SFEwNWN6cjM3cTZQM0h3bEQ4V0VuOG9yRFduZWNPeUZOcUdYbzhwVENISXdlbmU4R0NW?oc=5",
+      "assessedAt": "2026-12-30T23:19:45Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-810a5ac5be7b8e40",
+        "company": "",
+        "title": "ACTAVA Launches Agent Cloud to Accelerate Enterprise AI Deployment - The Courier-Journal",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-08",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeC1jYm1PWHNZV0loS3h4ZkJkSnlFQ2xnLTNNN3E2eGM2T29MREFNNGtNelF2V3pxVE4xY0FIandBZXU1TzRoUVhIUURQaHRwUmFXdmRUMmszYUNEWmlqTzFTd2gyUHhITUtYMHVYLThXVUFsZGpjZzZzdWdvNFpOTUJQTXh3VGdLZ0FHXzVoTXF0SFEwNWN6cjM3cTZQM0h3bEQ4V0VuOG9yRFduZWNPeUZOcUdYbzhwVENISXdlbmU4R0NW?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
+    {
+      "candidateId": "candidate-e45bb3cfa8ae7d16",
+      "title": "Snet Group Restructures to Focus on AI and Security",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81M3pYTUREOV9lSEJ5VzNXZmJJal9GSUZ2UW45WXhTa3hHdXZFTWE4d0hBRTJodUFnMlZoMS1DSF9MUnFJc2dvX2VqM2xIZ3dTay1HcEhJQ2pBNlFybFBBUEdWTFI1eEk?oc=5",
+      "assessedAt": "2026-12-30T23:19:45Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-e45bb3cfa8ae7d16",
+        "company": "",
+        "title": "Snet Group Restructures to Focus on AI and Security",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-29",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81M3pYTUREOV9lSEJ5VzNXZmJJal9GSUZ2UW45WXhTa3hHdXZFTWE4d0hBRTJodUFnMlZoMS1DSF9MUnFJc2dvX2VqM2xIZ3dTay1HcEhJQ2pBNlFybFBBUEdWTFI1eEk?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
     {
       "candidateId": "candidate-886bab9687b1737d",
       "title": "Department of Justice Super Intelligence Task Force Issues Guidance on Corporate AI Compliance Programs",
