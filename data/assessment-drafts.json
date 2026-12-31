@@ -1,7 +1,139 @@
 {
   "schemaVersion": 1,
-  "lastAssessmentAt": "2026-12-30T23:19:45Z",
+  "lastAssessmentAt": "2026-12-31T19:59:14Z",
   "drafts": [
+    {
+      "candidateId": "candidate-cea03cffc49243c3",
+      "title": "The AI Debate Is Really About Business Models. Follow the Money, Not the Slogans.",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcHZ2UGVlQ25kcDFVZWwydnI3d0t2Uk5TNWJlRUFadXdfUDJDdVdNREJXRGhycFd5M1F6SVE2VHYwRlRnTEViSzhmMUhROWE0bWNuM3pleUhYVzNJSVBiZlA2al9QUFJocUZrQ2xWV0RMNTY3WGZ1eG5aT0JlWDFJUnBFZ1JYY2RHVEhNdUMtY3Q0a3RHSTRocmFWQmxtbGNWc240?oc=5",
+      "assessedAt": "2026-12-31T19:59:14Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-cea03cffc49243c3",
+        "company": "",
+        "title": "The AI Debate Is Really About Business Models. Follow the Money, Not the Slogans.",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-13",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcHZ2UGVlQ25kcDFVZWwydnI3d0t2Uk5TNWJlRUFadXdfUDJDdVdNREJXRGhycFd5M1F6SVE2VHYwRlRnTEViSzhmMUhROWE0bWNuM3pleUhYVzNJSVBiZlA2al9QUFJocUZrQ2xWV0RMNTY3WGZ1eG5aT0JlWDFJUnBFZ1JYY2RHVEhNdUMtY3Q0a3RHSTRocmFWQmxtbGNWc240?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
+    {
+      "candidateId": "candidate-79f94b23603f0816",
+      "title": "Can SoundHound Lift Margins as Its AI Business Scales Up in 2027?",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdlFSNm5SUUNYTnozUzhpY0VpUV93eTB0Q2xSdkJOQ3RnQUlfM1l4VWtfbVVtUVkwMUlldU96NERnMHI5aWM4V2U0ZTNJUFVSel9lWWQ3LVFhTGtEcVNMWF9wQXJ5a1FPR2Z1eGNiWVM4M3VQRFU4cVJFdFptMkxqTmNXZWJjNU1OcUFaVDZfWkpLa0Z4MlFpZENBT1RyejBoUjROUVRwaUliU0I2Yy10RHJDU0N6SUF0MUhkMA?oc=5",
+      "assessedAt": "2026-12-31T19:59:14Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-79f94b23603f0816",
+        "company": "",
+        "title": "Can SoundHound Lift Margins as Its AI Business Scales Up in 2027?",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-18",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdlFSNm5SUUNYTnozUzhpY0VpUV93eTB0Q2xSdkJOQ3RnQUlfM1l4VWtfbVVtUVkwMUlldU96NERnMHI5aWM4V2U0ZTNJUFVSel9lWWQ3LVFhTGtEcVNMWF9wQXJ5a1FPR2Z1eGNiWVM4M3VQRFU4cVJFdFptMkxqTmNXZWJjNU1OcUFaVDZfWkpLa0Z4MlFpZENBT1RyejBoUjROUVRwaUliU0I2Yy10RHJDU0N6SUF0MUhkMA?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
     {
       "candidateId": "candidate-810a5ac5be7b8e40",
       "title": "ACTAVA Launches Agent Cloud to Accelerate Enterprise AI Deployment - The Courier-Journal",
