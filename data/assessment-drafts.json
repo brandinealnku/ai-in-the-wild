@@ -1,7 +1,139 @@
 {
   "schemaVersion": 1,
-  "lastAssessmentAt": "2026-12-31T19:59:14Z",
+  "lastAssessmentAt": "2027-01-01T20:04:53Z",
   "drafts": [
+    {
+      "candidateId": "candidate-1802a56fe5ac69da",
+      "title": "Microsoft Commits $2.5 Billion to New AI Deployment Business",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6T0hXUmlaa3RVN1M3dmEzeG5kSGZQNTB1aFdnTlNjdmR1SnU5MXFMT1hpSTRLRWZVbXh6QWg3a3JDQmpzZUktY2U5Tlpab1hKY3dMM1E3QXB0MERjM2pvZk45R3dhcmlVd2ZKQWJLczMwdw?oc=5",
+      "assessedAt": "2027-01-01T20:04:53Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-1802a56fe5ac69da",
+        "company": "",
+        "title": "Microsoft Commits $2.5 Billion to New AI Deployment Business",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-23",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6T0hXUmlaa3RVN1M3dmEzeG5kSGZQNTB1aFdnTlNjdmR1SnU5MXFMT1hpSTRLRWZVbXh6QWg3a3JDQmpzZUktY2U5Tlpab1hKY3dMM1E3QXB0MERjM2pvZk45R3dhcmlVd2ZKQWJLczMwdw?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
+    {
+      "candidateId": "candidate-cec583f1b7a77e99",
+      "title": "Accenture Invests in Within to Support Enterprise AI Agent Deployment",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb2hib0NMSDJMOHRVdGZUbU9sVkhjVUxQSmRaWVlIX2t4Q0RKSWxmMU4yNTVxc1VHMlBVLWpHbU5oNEpmSFBiOUpjVjVfVnZRMlZxQzcwOElta3BOZVdybTZsRTd1TE5oamdmcHNCMlc5Zmpkc2k3Q0ZRWF9BcVhiLUd1ekxBb08yS0V0NEwwS1pBQzZoX1ljUmNtOXd3UnR0MFRDR29iVDlaeUp1WjJyRENEUWdiemlhVGc4?oc=5",
+      "assessedAt": "2027-01-01T20:04:53Z",
+      "status": "needs_configuration",
+      "reviewStatus": "unapproved",
+      "model": null,
+      "accessibleSourceCount": 0,
+      "sourceReferences": [],
+      "relatedResearchLeads": [],
+      "retrievalWarnings": [],
+      "assessment": {
+        "organization": "",
+        "businessProblem": "",
+        "aiWorkflow": "",
+        "deploymentStatus": "unknown",
+        "reportedOutcome": "Unknown",
+        "sourceAssessment": "AI extraction disabled: configure GEMINI_API_KEY.",
+        "numericClaims": [],
+        "supportingEvidence": [],
+        "contradictoryEvidence": [],
+        "unresolvedQuestions": [
+          "Locate and read the primary source",
+          "Verify deployment status and outcome metrics",
+          "Look for independent corroboration or contradiction"
+        ],
+        "riskFlags": [
+          "Discovery headline not independently verified"
+        ],
+        "suggestedCaseSummary": "",
+        "studentLesson": "",
+        "professionalApplication": ""
+      },
+      "proposedCase": {
+        "id": "draft-candidate-cec583f1b7a77e99",
+        "company": "",
+        "title": "Accenture Invests in Within to Support Enterprise AI Agent Deployment",
+        "industry": "Needs reviewer classification",
+        "function": "Needs reviewer classification",
+        "outcome": "Unknown",
+        "confidence": "UNVERIFIED — AI-generated proposal",
+        "date": "2026-12-04",
+        "metric": "",
+        "metric_label": "",
+        "summary": "",
+        "evidence": "AI not configured",
+        "risk": "Discovery headline not independently verified",
+        "apply": "",
+        "question": "",
+        "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb2hib0NMSDJMOHRVdGZUbU9sVkhjVUxQSmRaWVlIX2t4Q0RKSWxmMU4yNTVxc1VHMlBVLWpHbU5oNEpmSFBiOUpjVjVfVnZRMlZxQzcwOElta3BOZVdybTZsRTd1TE5oamdmcHNCMlc5Zmpkc2k3Q0ZRWF9BcVhiLUd1ekxBb08yS0V0NEwwS1pBQzZoX1ljUmNtOXd3UnR0MFRDR29iVDlaeUp1WjJyRENEUWdiemlhVGc4?oc=5",
+        "source_type": "Unverified research sources",
+        "review_status": "pending_human_review",
+        "reviewed_at": "",
+        "requires": [
+          "Review sources and exact excerpts",
+          "Find independent evidence or document its absence",
+          "Verify all metrics and denominators",
+          "Confirm deployment status and business relevance",
+          "Check licensing and editorial accuracy",
+          "Manually approve before publication"
+        ]
+      },
+      "publicationBlocked": true,
+      "disclaimer": "Unapproved research draft; no evidence assessment was performed."
+    },
     {
       "candidateId": "candidate-cea03cffc49243c3",
       "title": "The AI Debate Is Really About Business Models. Follow the Money, Not the Slogans.",
